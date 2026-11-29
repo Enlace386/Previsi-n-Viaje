@@ -1,26 +1,26 @@
 {
   "source": "AEMET OpenData",
-  "generatedAt": "2026-11-28T21:07:26.853089+00:00",
+  "generatedAt": "2026-11-29T02:22:00.612034+00:00",
   "status": "ok",
-  "count": 193,
+  "count": 192,
   "alerts": [
     {
-      "id": "2.49.0.0.724.0.ES.20261127105331.659303PRP128151795776811",
+      "id": "2.49.0.0.724.0.ES.20261128172556.681603NINI29091795886756",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T10:53:31+00:00",
+      "sent": "2026-11-28T17:25:56+00:00",
       "status": "Actual",
-      "messageType": "Update",
+      "messageType": "Alert",
       "language": "es-ES",
-      "event": "Aviso de lluvias de nivel amarillo",
+      "event": "Aviso de nieblas de nivel amarillo",
       "urgency": "Future",
       "severity": "Moderate",
       "certainty": "Likely",
-      "effective": "2026-11-27T10:53:31+00:00",
-      "onset": "2026-11-28T00:00:00+00:00",
-      "expires": "2026-11-28T14:59:59+00:00",
+      "effective": "2026-11-28T18:25:56+01:00",
+      "onset": "2026-11-29T00:00:00+01:00",
+      "expires": "2026-11-29T09:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
-      "headline": "Aviso de lluvias de nivel amarillo. Este de La Palma",
-      "description": "Precipitación acumulada en una hora: 15 mm.",
+      "headline": "Aviso de nieblas de nivel amarillo. La Mancha conquense",
+      "description": "Visibilidad: 200 m.",
       "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
       "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
       "level": "amarillo",
@@ -32,77 +32,570 @@
       },
       "areas": [
         {
-          "name": "Este de La Palma",
-          "zoneCode": "659303",
+          "name": "La Mancha conquense",
+          "zoneCode": "681603",
           "polygons": [
             [
               [
-                28.56,
-                -17.84
+                40.07,
+                -3.16
               ],
               [
-                28.61,
-                -17.84
+                40.07,
+                -3.09
               ],
               [
-                28.64,
-                -17.82
+                40.1,
+                -3.05
               ],
               [
-                28.68,
-                -17.83
+                40.08,
+                -3.0
               ],
               [
-                28.7,
-                -17.84
+                40.09,
+                -2.97
               ],
               [
-                28.74,
-                -17.83
+                40.06,
+                -2.91
               ],
               [
-                28.76,
-                -17.86
+                40.08,
+                -2.87
               ],
               [
-                28.83,
-                -17.85
+                40.1,
+                -2.76
               ],
               [
-                28.84,
-                -17.78
+                40.15,
+                -2.76
               ],
               [
-                28.79,
-                -17.76
+                40.17,
+                -2.74
               ],
               [
-                28.73,
-                -17.72
+                40.26,
+                -2.7
               ],
               [
-                28.67,
-                -17.77
+                40.3,
+                -2.68
               ],
               [
-                28.62,
-                -17.75
+                40.28,
+                -2.65
               ],
               [
-                28.59,
-                -17.75
+                40.25,
+                -2.58
               ],
               [
-                28.52,
-                -17.79
+                40.23,
+                -2.59
               ],
               [
-                28.54,
-                -17.84
+                40.21,
+                -2.54
               ],
               [
-                28.56,
-                -17.84
+                40.18,
+                -2.51
+              ],
+              [
+                40.17,
+                -2.46
+              ],
+              [
+                40.13,
+                -2.46
+              ],
+              [
+                40.14,
+                -2.5
+              ],
+              [
+                40.11,
+                -2.52
+              ],
+              [
+                40.11,
+                -2.56
+              ],
+              [
+                40.07,
+                -2.57
+              ],
+              [
+                40.07,
+                -2.53
+              ],
+              [
+                40.09,
+                -2.49
+              ],
+              [
+                40.09,
+                -2.44
+              ],
+              [
+                40.06,
+                -2.4
+              ],
+              [
+                40.04,
+                -2.45
+              ],
+              [
+                40.01,
+                -2.44
+              ],
+              [
+                39.95,
+                -2.39
+              ],
+              [
+                39.96,
+                -2.38
+              ],
+              [
+                39.89,
+                -2.31
+              ],
+              [
+                39.88,
+                -2.28
+              ],
+              [
+                39.9,
+                -2.26
+              ],
+              [
+                39.9,
+                -2.19
+              ],
+              [
+                39.88,
+                -2.13
+              ],
+              [
+                39.89,
+                -2.08
+              ],
+              [
+                39.87,
+                -2.05
+              ],
+              [
+                39.83,
+                -2.01
+              ],
+              [
+                39.79,
+                -1.99
+              ],
+              [
+                39.79,
+                -1.94
+              ],
+              [
+                39.76,
+                -1.92
+              ],
+              [
+                39.75,
+                -1.85
+              ],
+              [
+                39.72,
+                -1.85
+              ],
+              [
+                39.67,
+                -1.79
+              ],
+              [
+                39.66,
+                -1.72
+              ],
+              [
+                39.61,
+                -1.68
+              ],
+              [
+                39.57,
+                -1.61
+              ],
+              [
+                39.55,
+                -1.59
+              ],
+              [
+                39.55,
+                -1.52
+              ],
+              [
+                39.5,
+                -1.5
+              ],
+              [
+                39.45,
+                -1.53
+              ],
+              [
+                39.42,
+                -1.5
+              ],
+              [
+                39.4,
+                -1.55
+              ],
+              [
+                39.36,
+                -1.62
+              ],
+              [
+                39.32,
+                -1.74
+              ],
+              [
+                39.28,
+                -1.77
+              ],
+              [
+                39.29,
+                -1.84
+              ],
+              [
+                39.31,
+                -1.89
+              ],
+              [
+                39.29,
+                -1.99
+              ],
+              [
+                39.36,
+                -2.04
+              ],
+              [
+                39.35,
+                -2.09
+              ],
+              [
+                39.29,
+                -2.06
+              ],
+              [
+                39.27,
+                -2.07
+              ],
+              [
+                39.28,
+                -2.17
+              ],
+              [
+                39.23,
+                -2.29
+              ],
+              [
+                39.28,
+                -2.32
+              ],
+              [
+                39.28,
+                -2.35
+              ],
+              [
+                39.23,
+                -2.37
+              ],
+              [
+                39.32,
+                -2.48
+              ],
+              [
+                39.34,
+                -2.62
+              ],
+              [
+                39.33,
+                -2.63
+              ],
+              [
+                39.32,
+                -2.74
+              ],
+              [
+                39.4,
+                -2.79
+              ],
+              [
+                39.35,
+                -2.84
+              ],
+              [
+                39.37,
+                -2.9
+              ],
+              [
+                39.41,
+                -2.88
+              ],
+              [
+                39.47,
+                -2.93
+              ],
+              [
+                39.56,
+                -2.92
+              ],
+              [
+                39.6,
+                -2.92
+              ],
+              [
+                39.64,
+                -2.91
+              ],
+              [
+                39.72,
+                -3.0
+              ],
+              [
+                39.76,
+                -3.01
+              ],
+              [
+                39.79,
+                -3.04
+              ],
+              [
+                39.84,
+                -3.06
+              ],
+              [
+                39.88,
+                -3.12
+              ],
+              [
+                39.93,
+                -3.1
+              ],
+              [
+                39.99,
+                -3.1
+              ],
+              [
+                39.99,
+                -3.14
+              ],
+              [
+                40.05,
+                -3.17
+              ],
+              [
+                40.07,
+                -3.16
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.49.0.0.724.0.ES.20261128172556.722802NINI29091795886756",
+      "sender": "http://www.aemet.es",
+      "sent": "2026-11-28T17:25:56+00:00",
+      "status": "Actual",
+      "messageType": "Alert",
+      "language": "es-ES",
+      "event": "Aviso de nieblas de nivel amarillo",
+      "urgency": "Future",
+      "severity": "Moderate",
+      "certainty": "Likely",
+      "effective": "2026-11-28T18:25:56+01:00",
+      "onset": "2026-11-29T00:00:00+01:00",
+      "expires": "2026-11-29T09:59:59+01:00",
+      "senderName": "AEMET. Agencia Estatal de Meteorología",
+      "headline": "Aviso de nieblas de nivel amarillo. Metropolitana y Henares",
+      "description": "Visibilidad: 200 m.",
+      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
+      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
+      "level": "amarillo",
+      "phenomenon": null,
+      "probability": {
+        "min": 40,
+        "max": 70,
+        "text": "40%-70%"
+      },
+      "areas": [
+        {
+          "name": "Metropolitana y Henares",
+          "zoneCode": "722802",
+          "polygons": [
+            [
+              [
+                40.51,
+                -3.94
+              ],
+              [
+                40.55,
+                -3.94
+              ],
+              [
+                40.59,
+                -3.88
+              ],
+              [
+                40.6,
+                -3.81
+              ],
+              [
+                40.62,
+                -3.78
+              ],
+              [
+                40.61,
+                -3.74
+              ],
+              [
+                40.65,
+                -3.72
+              ],
+              [
+                40.62,
+                -3.63
+              ],
+              [
+                40.67,
+                -3.52
+              ],
+              [
+                40.67,
+                -3.48
+              ],
+              [
+                40.69,
+                -3.47
+              ],
+              [
+                40.67,
+                -3.4
+              ],
+              [
+                40.64,
+                -3.34
+              ],
+              [
+                40.6,
+                -3.33
+              ],
+              [
+                40.52,
+                -3.2
+              ],
+              [
+                40.44,
+                -3.2
+              ],
+              [
+                40.4,
+                -3.22
+              ],
+              [
+                40.39,
+                -3.28
+              ],
+              [
+                40.36,
+                -3.27
+              ],
+              [
+                40.33,
+                -3.29
+              ],
+              [
+                40.32,
+                -3.33
+              ],
+              [
+                40.27,
+                -3.35
+              ],
+              [
+                40.26,
+                -3.41
+              ],
+              [
+                40.26,
+                -3.48
+              ],
+              [
+                40.29,
+                -3.52
+              ],
+              [
+                40.3,
+                -3.55
+              ],
+              [
+                40.27,
+                -3.62
+              ],
+              [
+                40.29,
+                -3.65
+              ],
+              [
+                40.27,
+                -3.69
+              ],
+              [
+                40.27,
+                -3.74
+              ],
+              [
+                40.25,
+                -3.76
+              ],
+              [
+                40.25,
+                -3.8
+              ],
+              [
+                40.28,
+                -3.81
+              ],
+              [
+                40.3,
+                -3.94
+              ],
+              [
+                40.33,
+                -4.0
+              ],
+              [
+                40.36,
+                -4.0
+              ],
+              [
+                40.38,
+                -3.94
+              ],
+              [
+                40.44,
+                -3.95
+              ],
+              [
+                40.46,
+                -3.94
+              ],
+              [
+                40.51,
+                -3.94
               ]
             ]
           ]
@@ -3964,604 +4457,6 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261128172556.681603NINI29091795886756",
-      "sender": "http://www.aemet.es",
-      "sent": "2026-11-28T17:25:56+00:00",
-      "status": "Actual",
-      "messageType": "Alert",
-      "language": "es-ES",
-      "event": "Aviso de nieblas de nivel amarillo",
-      "urgency": "Future",
-      "severity": "Moderate",
-      "certainty": "Likely",
-      "effective": "2026-11-28T18:25:56+01:00",
-      "onset": "2026-11-29T00:00:00+01:00",
-      "expires": "2026-11-29T09:59:59+01:00",
-      "senderName": "AEMET. Agencia Estatal de Meteorología",
-      "headline": "Aviso de nieblas de nivel amarillo. La Mancha conquense",
-      "description": "Visibilidad: 200 m.",
-      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-      "level": "amarillo",
-      "phenomenon": null,
-      "probability": {
-        "min": 40,
-        "max": 70,
-        "text": "40%-70%"
-      },
-      "areas": [
-        {
-          "name": "La Mancha conquense",
-          "zoneCode": "681603",
-          "polygons": [
-            [
-              [
-                40.07,
-                -3.16
-              ],
-              [
-                40.07,
-                -3.09
-              ],
-              [
-                40.1,
-                -3.05
-              ],
-              [
-                40.08,
-                -3.0
-              ],
-              [
-                40.09,
-                -2.97
-              ],
-              [
-                40.06,
-                -2.91
-              ],
-              [
-                40.08,
-                -2.87
-              ],
-              [
-                40.1,
-                -2.76
-              ],
-              [
-                40.15,
-                -2.76
-              ],
-              [
-                40.17,
-                -2.74
-              ],
-              [
-                40.26,
-                -2.7
-              ],
-              [
-                40.3,
-                -2.68
-              ],
-              [
-                40.28,
-                -2.65
-              ],
-              [
-                40.25,
-                -2.58
-              ],
-              [
-                40.23,
-                -2.59
-              ],
-              [
-                40.21,
-                -2.54
-              ],
-              [
-                40.18,
-                -2.51
-              ],
-              [
-                40.17,
-                -2.46
-              ],
-              [
-                40.13,
-                -2.46
-              ],
-              [
-                40.14,
-                -2.5
-              ],
-              [
-                40.11,
-                -2.52
-              ],
-              [
-                40.11,
-                -2.56
-              ],
-              [
-                40.07,
-                -2.57
-              ],
-              [
-                40.07,
-                -2.53
-              ],
-              [
-                40.09,
-                -2.49
-              ],
-              [
-                40.09,
-                -2.44
-              ],
-              [
-                40.06,
-                -2.4
-              ],
-              [
-                40.04,
-                -2.45
-              ],
-              [
-                40.01,
-                -2.44
-              ],
-              [
-                39.95,
-                -2.39
-              ],
-              [
-                39.96,
-                -2.38
-              ],
-              [
-                39.89,
-                -2.31
-              ],
-              [
-                39.88,
-                -2.28
-              ],
-              [
-                39.9,
-                -2.26
-              ],
-              [
-                39.9,
-                -2.19
-              ],
-              [
-                39.88,
-                -2.13
-              ],
-              [
-                39.89,
-                -2.08
-              ],
-              [
-                39.87,
-                -2.05
-              ],
-              [
-                39.83,
-                -2.01
-              ],
-              [
-                39.79,
-                -1.99
-              ],
-              [
-                39.79,
-                -1.94
-              ],
-              [
-                39.76,
-                -1.92
-              ],
-              [
-                39.75,
-                -1.85
-              ],
-              [
-                39.72,
-                -1.85
-              ],
-              [
-                39.67,
-                -1.79
-              ],
-              [
-                39.66,
-                -1.72
-              ],
-              [
-                39.61,
-                -1.68
-              ],
-              [
-                39.57,
-                -1.61
-              ],
-              [
-                39.55,
-                -1.59
-              ],
-              [
-                39.55,
-                -1.52
-              ],
-              [
-                39.5,
-                -1.5
-              ],
-              [
-                39.45,
-                -1.53
-              ],
-              [
-                39.42,
-                -1.5
-              ],
-              [
-                39.4,
-                -1.55
-              ],
-              [
-                39.36,
-                -1.62
-              ],
-              [
-                39.32,
-                -1.74
-              ],
-              [
-                39.28,
-                -1.77
-              ],
-              [
-                39.29,
-                -1.84
-              ],
-              [
-                39.31,
-                -1.89
-              ],
-              [
-                39.29,
-                -1.99
-              ],
-              [
-                39.36,
-                -2.04
-              ],
-              [
-                39.35,
-                -2.09
-              ],
-              [
-                39.29,
-                -2.06
-              ],
-              [
-                39.27,
-                -2.07
-              ],
-              [
-                39.28,
-                -2.17
-              ],
-              [
-                39.23,
-                -2.29
-              ],
-              [
-                39.28,
-                -2.32
-              ],
-              [
-                39.28,
-                -2.35
-              ],
-              [
-                39.23,
-                -2.37
-              ],
-              [
-                39.32,
-                -2.48
-              ],
-              [
-                39.34,
-                -2.62
-              ],
-              [
-                39.33,
-                -2.63
-              ],
-              [
-                39.32,
-                -2.74
-              ],
-              [
-                39.4,
-                -2.79
-              ],
-              [
-                39.35,
-                -2.84
-              ],
-              [
-                39.37,
-                -2.9
-              ],
-              [
-                39.41,
-                -2.88
-              ],
-              [
-                39.47,
-                -2.93
-              ],
-              [
-                39.56,
-                -2.92
-              ],
-              [
-                39.6,
-                -2.92
-              ],
-              [
-                39.64,
-                -2.91
-              ],
-              [
-                39.72,
-                -3.0
-              ],
-              [
-                39.76,
-                -3.01
-              ],
-              [
-                39.79,
-                -3.04
-              ],
-              [
-                39.84,
-                -3.06
-              ],
-              [
-                39.88,
-                -3.12
-              ],
-              [
-                39.93,
-                -3.1
-              ],
-              [
-                39.99,
-                -3.1
-              ],
-              [
-                39.99,
-                -3.14
-              ],
-              [
-                40.05,
-                -3.17
-              ],
-              [
-                40.07,
-                -3.16
-              ]
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2.49.0.0.724.0.ES.20261128172556.722802NINI29091795886756",
-      "sender": "http://www.aemet.es",
-      "sent": "2026-11-28T17:25:56+00:00",
-      "status": "Actual",
-      "messageType": "Alert",
-      "language": "es-ES",
-      "event": "Aviso de nieblas de nivel amarillo",
-      "urgency": "Future",
-      "severity": "Moderate",
-      "certainty": "Likely",
-      "effective": "2026-11-28T18:25:56+01:00",
-      "onset": "2026-11-29T00:00:00+01:00",
-      "expires": "2026-11-29T09:59:59+01:00",
-      "senderName": "AEMET. Agencia Estatal de Meteorología",
-      "headline": "Aviso de nieblas de nivel amarillo. Metropolitana y Henares",
-      "description": "Visibilidad: 200 m.",
-      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-      "level": "amarillo",
-      "phenomenon": null,
-      "probability": {
-        "min": 40,
-        "max": 70,
-        "text": "40%-70%"
-      },
-      "areas": [
-        {
-          "name": "Metropolitana y Henares",
-          "zoneCode": "722802",
-          "polygons": [
-            [
-              [
-                40.51,
-                -3.94
-              ],
-              [
-                40.55,
-                -3.94
-              ],
-              [
-                40.59,
-                -3.88
-              ],
-              [
-                40.6,
-                -3.81
-              ],
-              [
-                40.62,
-                -3.78
-              ],
-              [
-                40.61,
-                -3.74
-              ],
-              [
-                40.65,
-                -3.72
-              ],
-              [
-                40.62,
-                -3.63
-              ],
-              [
-                40.67,
-                -3.52
-              ],
-              [
-                40.67,
-                -3.48
-              ],
-              [
-                40.69,
-                -3.47
-              ],
-              [
-                40.67,
-                -3.4
-              ],
-              [
-                40.64,
-                -3.34
-              ],
-              [
-                40.6,
-                -3.33
-              ],
-              [
-                40.52,
-                -3.2
-              ],
-              [
-                40.44,
-                -3.2
-              ],
-              [
-                40.4,
-                -3.22
-              ],
-              [
-                40.39,
-                -3.28
-              ],
-              [
-                40.36,
-                -3.27
-              ],
-              [
-                40.33,
-                -3.29
-              ],
-              [
-                40.32,
-                -3.33
-              ],
-              [
-                40.27,
-                -3.35
-              ],
-              [
-                40.26,
-                -3.41
-              ],
-              [
-                40.26,
-                -3.48
-              ],
-              [
-                40.29,
-                -3.52
-              ],
-              [
-                40.3,
-                -3.55
-              ],
-              [
-                40.27,
-                -3.62
-              ],
-              [
-                40.29,
-                -3.65
-              ],
-              [
-                40.27,
-                -3.69
-              ],
-              [
-                40.27,
-                -3.74
-              ],
-              [
-                40.25,
-                -3.76
-              ],
-              [
-                40.25,
-                -3.8
-              ],
-              [
-                40.28,
-                -3.81
-              ],
-              [
-                40.3,
-                -3.94
-              ],
-              [
-                40.33,
-                -4.0
-              ],
-              [
-                40.36,
-                -4.0
-              ],
-              [
-                40.38,
-                -3.94
-              ],
-              [
-                40.44,
-                -3.95
-              ],
-              [
-                40.46,
-                -3.94
-              ],
-              [
-                40.51,
-                -3.94
-              ]
-            ]
-          ]
-        }
-      ]
-    },
-    {
       "id": "2.49.0.0.724.0.ES.20261128102714.681303NINI30091795861634",
       "sender": "http://www.aemet.es",
       "sent": "2026-11-28T10:27:14+00:00",
@@ -5769,9 +5664,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.65VV65ATTA01001795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.65VV65ATTA02001795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -5779,9 +5674,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T22:50:01+00:00",
-      "onset": "2026-11-30T00:00:00+00:00",
-      "expires": "2026-11-30T23:59:59+00:00",
+      "effective": "2026-11-28T22:50:02+00:00",
+      "onset": "2026-12-01T00:00:00+00:00",
+      "expires": "2026-12-01T23:59:59+00:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas máximas de nivel verde. CCAA",
       "description": null,
@@ -7048,9 +6943,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.65VV65BTTI01001795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.65VV65BTTI02001795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -7058,9 +6953,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T22:50:01+00:00",
-      "onset": "2026-11-30T00:00:00+00:00",
-      "expires": "2026-11-30T23:59:59+00:00",
+      "effective": "2026-11-28T22:50:02+00:00",
+      "onset": "2026-12-01T00:00:00+00:00",
+      "expires": "2026-12-01T23:59:59+00:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas mínimas de nivel verde. CCAA",
       "description": null,
@@ -8327,9 +8222,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.65VV65COCO01001795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.65VV65COCO02001795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -8337,9 +8232,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T22:50:01+00:00",
-      "onset": "2026-11-30T00:00:00+00:00",
-      "expires": "2026-11-30T23:59:59+00:00",
+      "effective": "2026-11-28T22:50:02+00:00",
+      "onset": "2026-12-01T00:00:00+00:00",
+      "expires": "2026-12-01T23:59:59+00:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de costeros de nivel verde. CCAA",
       "description": null,
@@ -10376,9 +10271,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.65VV65NENV01001795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.65VV65NENV02001795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -10386,9 +10281,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T22:50:01+00:00",
-      "onset": "2026-11-30T00:00:00+00:00",
-      "expires": "2026-11-30T23:59:59+00:00",
+      "effective": "2026-11-28T22:50:02+00:00",
+      "onset": "2026-12-01T00:00:00+00:00",
+      "expires": "2026-12-01T23:59:59+00:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nevadas de nivel verde. CCAA",
       "description": null,
@@ -11655,9 +11550,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.65VV65NINI01001795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.65VV65NINI02001795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -11665,9 +11560,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T22:50:01+00:00",
-      "onset": "2026-11-30T00:00:00+00:00",
-      "expires": "2026-11-30T23:59:59+00:00",
+      "effective": "2026-11-28T22:50:02+00:00",
+      "onset": "2026-12-01T00:00:00+00:00",
+      "expires": "2026-12-01T23:59:59+00:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nieblas de nivel verde. CCAA",
       "description": null,
@@ -12934,9 +12829,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.65VV65PRP101001795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.65VV65PRP102001795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -12944,9 +12839,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T22:50:01+00:00",
-      "onset": "2026-11-30T00:00:00+00:00",
-      "expires": "2026-11-30T23:59:59+00:00",
+      "effective": "2026-11-28T22:50:02+00:00",
+      "onset": "2026-12-01T00:00:00+00:00",
+      "expires": "2026-12-01T23:59:59+00:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de lluvias de nivel verde. CCAA",
       "description": null,
@@ -14213,9 +14108,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.65VV65TOTO01001795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.65VV65TOTO02001795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -14223,9 +14118,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T22:50:01+00:00",
-      "onset": "2026-11-30T00:00:00+00:00",
-      "expires": "2026-11-30T23:59:59+00:00",
+      "effective": "2026-11-28T22:50:02+00:00",
+      "onset": "2026-12-01T00:00:00+00:00",
+      "expires": "2026-12-01T23:59:59+00:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de tormentas de nivel verde. CCAA",
       "description": null,
@@ -15492,9 +15387,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.65VV65VIRM01001795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.65VV65VIRM02001795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -15502,9 +15397,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T22:50:01+00:00",
-      "onset": "2026-11-30T00:00:00+00:00",
-      "expires": "2026-11-30T23:59:59+00:00",
+      "effective": "2026-11-28T22:50:02+00:00",
+      "onset": "2026-12-01T00:00:00+00:00",
+      "expires": "2026-12-01T23:59:59+00:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de vientos de nivel verde. CCAA",
       "description": null,
@@ -16771,9 +16666,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.65VV65VSVI01001795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.65VV65VSVI02001795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -16781,9 +16676,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T22:50:01+00:00",
-      "onset": "2026-11-30T00:00:00+00:00",
-      "expires": "2026-11-30T23:59:59+00:00",
+      "effective": "2026-11-28T22:50:02+00:00",
+      "onset": "2026-12-01T00:00:00+00:00",
+      "expires": "2026-12-01T23:59:59+00:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de polvo en suspensión de nivel verde. CCAA",
       "description": null,
@@ -18050,9 +17945,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.61VV61ATTA30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.61VV61ATTA01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -18060,9 +17955,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas máximas de nivel verde. CCAA",
       "description": null,
@@ -24545,9 +24440,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.61VV61BTTI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.61VV61BTTI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -24555,9 +24450,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas mínimas de nivel verde. CCAA",
       "description": null,
@@ -31040,9 +30935,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.61VV61COCO30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.61VV61COCO01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -31050,9 +30945,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de costeros de nivel verde. CCAA",
       "description": null,
@@ -32069,9 +31964,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.61VV61NENV30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.61VV61NENV01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -32079,9 +31974,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nevadas de nivel verde. CCAA",
       "description": null,
@@ -38564,9 +38459,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.61VV61NINI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.61VV61NINI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -38574,9 +38469,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nieblas de nivel verde. CCAA",
       "description": null,
@@ -45059,9 +44954,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.61VV61PRP130231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.61VV61PRP101231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -45069,9 +44964,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de lluvias de nivel verde. CCAA",
       "description": null,
@@ -51554,9 +51449,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.61VV61TOTO30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.61VV61TOTO01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -51564,9 +51459,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de tormentas de nivel verde. CCAA",
       "description": null,
@@ -58049,9 +57944,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.61VV61VIRM30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.61VV61VIRM01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -58059,9 +57954,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de vientos de nivel verde. CCAA",
       "description": null,
@@ -64544,9 +64439,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.61VV61VSVI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.61VV61VSVI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -64554,9 +64449,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de polvo en suspensión de nivel verde. CCAA",
       "description": null,
@@ -71039,9 +70934,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.62VV62ALAL30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.62VV62ALAL01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -71049,9 +70944,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de aludes de nivel verde. CCAA",
       "description": null,
@@ -71440,9 +71335,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.62VV62ATTA30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.62VV62ATTA01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -71450,9 +71345,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas máximas de nivel verde. CCAA",
       "description": null,
@@ -74541,9 +74436,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.62VV62BTTI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.62VV62BTTI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -74551,9 +74446,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas mínimas de nivel verde. CCAA",
       "description": null,
@@ -77642,9 +77537,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.62VV62DHDH30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.62VV62DHDH01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -77652,9 +77547,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de deshielos de nivel verde. CCAA",
       "description": null,
@@ -80743,9 +80638,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.62VV62NENV30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.62VV62NENV01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -80753,9 +80648,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nevadas de nivel verde. CCAA",
       "description": null,
@@ -83844,9 +83739,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.62VV62NINI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.62VV62NINI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -83854,9 +83749,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nieblas de nivel verde. CCAA",
       "description": null,
@@ -86945,9 +86840,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.62VV62PRP130231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.62VV62PRP101231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -86955,9 +86850,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de lluvias de nivel verde. CCAA",
       "description": null,
@@ -90046,9 +89941,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.62VV62TOTO30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.62VV62TOTO01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -90056,9 +89951,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de tormentas de nivel verde. CCAA",
       "description": null,
@@ -93147,9 +93042,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.62VV62VIRM30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.62VV62VIRM01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -93157,9 +93052,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de vientos de nivel verde. CCAA",
       "description": null,
@@ -96248,9 +96143,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.62VV62VSVI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.62VV62VSVI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -96258,9 +96153,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de polvo en suspensión de nivel verde. CCAA",
       "description": null,
@@ -99349,9 +99244,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.63VV63ATTA30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.63VV63ATTA01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -99359,9 +99254,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas máximas de nivel verde. CCAA",
       "description": null,
@@ -100526,9 +100421,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.63VV63BTTI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.63VV63BTTI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -100536,9 +100431,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas mínimas de nivel verde. CCAA",
       "description": null,
@@ -101703,9 +101598,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.63VV63COCO30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.63VV63COCO01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -101713,9 +101608,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de costeros de nivel verde. CCAA",
       "description": null,
@@ -102000,9 +101895,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.63VV63GAGA30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.63VV63GAGA01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -102010,9 +101905,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de galernas de nivel verde. CCAA",
       "description": null,
@@ -102297,9 +102192,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.63VV63NENV30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.63VV63NENV01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -102307,9 +102202,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nevadas de nivel verde. CCAA",
       "description": null,
@@ -103474,9 +103369,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.63VV63NINI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.63VV63NINI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -103484,9 +103379,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nieblas de nivel verde. CCAA",
       "description": null,
@@ -104651,9 +104546,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.63VV63PRP130231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.63VV63PRP101231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -104661,9 +104556,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de lluvias de nivel verde. CCAA",
       "description": null,
@@ -105828,9 +105723,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.63VV63TOTO30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.63VV63TOTO01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -105838,9 +105733,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de tormentas de nivel verde. CCAA",
       "description": null,
@@ -107005,9 +106900,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.63VV63VIRM30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.63VV63VIRM01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -107015,9 +106910,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de vientos de nivel verde. CCAA",
       "description": null,
@@ -108182,9 +108077,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.63VV63VSVI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.63VV63VSVI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -108192,9 +108087,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de polvo en suspensión de nivel verde. CCAA",
       "description": null,
@@ -109359,9 +109254,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.64VV64ATTA30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.64VV64ATTA01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -109369,9 +109264,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas máximas de nivel verde. CCAA",
       "description": null,
@@ -110266,9 +110161,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.64VV64BTTI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.64VV64BTTI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -110276,9 +110171,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas mínimas de nivel verde. CCAA",
       "description": null,
@@ -111173,9 +111068,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.64VV64COCO30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.64VV64COCO01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -111183,9 +111078,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de costeros de nivel verde. CCAA",
       "description": null,
@@ -112306,9 +112201,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.64VV64NENV30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.64VV64NENV01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -112316,9 +112211,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nevadas de nivel verde. CCAA",
       "description": null,
@@ -113213,9 +113108,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.64VV64NINI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.64VV64NINI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -113223,9 +113118,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nieblas de nivel verde. CCAA",
       "description": null,
@@ -114120,9 +114015,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.64VV64PRP130231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.64VV64PRP101231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -114130,9 +114025,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de lluvias de nivel verde. CCAA",
       "description": null,
@@ -115027,9 +114922,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.64VV64RIRI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.64VV64RIRI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -115037,9 +114932,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de rissagas de nivel verde. CCAA",
       "description": null,
@@ -115292,9 +115187,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.64VV64TOTO30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.64VV64TOTO01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -115302,9 +115197,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de tormentas de nivel verde. CCAA",
       "description": null,
@@ -116199,9 +116094,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.64VV64VIRM30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.64VV64VIRM01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -116209,9 +116104,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de vientos de nivel verde. CCAA",
       "description": null,
@@ -117106,9 +117001,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.64VV64VSVI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.64VV64VSVI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -117116,9 +117011,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de polvo en suspensión de nivel verde. CCAA",
       "description": null,
@@ -118013,9 +117908,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.66VV66ATTA30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.66VV66ATTA01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -118023,9 +117918,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas máximas de nivel verde. CCAA",
       "description": null,
@@ -118780,9 +118675,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.66VV66BTTI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.66VV66BTTI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -118790,9 +118685,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas mínimas de nivel verde. CCAA",
       "description": null,
@@ -119547,9 +119442,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.66VV66COCO30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.66VV66COCO01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -119557,9 +119452,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de costeros de nivel verde. CCAA",
       "description": null,
@@ -119744,9 +119639,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.66VV66DHDH30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.66VV66DHDH01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -119754,9 +119649,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de deshielos de nivel verde. CCAA",
       "description": null,
@@ -119909,9 +119804,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.66VV66GAGA30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.66VV66GAGA01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -119919,9 +119814,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de galernas de nivel verde. CCAA",
       "description": null,
@@ -120106,9 +120001,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.66VV66NENV30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.66VV66NENV01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -120116,9 +120011,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nevadas de nivel verde. CCAA",
       "description": null,
@@ -120873,9 +120768,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.66VV66NINI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.66VV66NINI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -120883,9 +120778,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nieblas de nivel verde. CCAA",
       "description": null,
@@ -121640,9 +121535,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.66VV66PRP130231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.66VV66PRP101231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -121650,9 +121545,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de lluvias de nivel verde. CCAA",
       "description": null,
@@ -122407,9 +122302,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.66VV66TOTO30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.66VV66TOTO01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -122417,9 +122312,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de tormentas de nivel verde. CCAA",
       "description": null,
@@ -123174,9 +123069,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.66VV66VIRM30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.66VV66VIRM01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -123184,9 +123079,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de vientos de nivel verde. CCAA",
       "description": null,
@@ -123941,9 +123836,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.66VV66VSVI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.66VV66VSVI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -123951,9 +123846,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de polvo en suspensión de nivel verde. CCAA",
       "description": null,
@@ -124708,9 +124603,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.67VV67ATTA30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.67VV67ATTA01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -124718,9 +124613,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas máximas de nivel verde. CCAA",
       "description": null,
@@ -132229,9 +132124,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.67VV67BTTI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.67VV67BTTI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -132239,9 +132134,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas mínimas de nivel verde. CCAA",
       "description": null,
@@ -139750,9 +139645,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.67VV67DHDH30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.67VV67DHDH01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -139760,9 +139655,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de deshielos de nivel verde. CCAA",
       "description": null,
@@ -147271,9 +147166,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.67VV67NENV30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.67VV67NENV01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -147281,9 +147176,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nevadas de nivel verde. CCAA",
       "description": null,
@@ -154792,9 +154687,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.67VV67NINI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.67VV67NINI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -154802,9 +154697,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nieblas de nivel verde. CCAA",
       "description": null,
@@ -162313,9 +162208,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.67VV67PRP130231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.67VV67PRP101231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -162323,9 +162218,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de lluvias de nivel verde. CCAA",
       "description": null,
@@ -169834,9 +169729,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.67VV67TOTO30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.67VV67TOTO01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -169844,9 +169739,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de tormentas de nivel verde. CCAA",
       "description": null,
@@ -177355,9 +177250,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.67VV67VIRM30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.67VV67VIRM01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -177365,9 +177260,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de vientos de nivel verde. CCAA",
       "description": null,
@@ -184876,9 +184771,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.67VV67VSVI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.67VV67VSVI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -184886,9 +184781,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de polvo en suspensión de nivel verde. CCAA",
       "description": null,
@@ -192397,9 +192292,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.68VV68ATTA30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.68VV68ATTA01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -192407,9 +192302,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas máximas de nivel verde. CCAA",
       "description": null,
@@ -197494,9 +197389,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.68VV68BTTI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.68VV68BTTI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -197504,9 +197399,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas mínimas de nivel verde. CCAA",
       "description": null,
@@ -202591,9 +202486,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.68VV68NENV30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.68VV68NENV01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -202601,9 +202496,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nevadas de nivel verde. CCAA",
       "description": null,
@@ -207688,9 +207583,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.68VV68NINI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.68VV68NINI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -207698,9 +207593,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nieblas de nivel verde. CCAA",
       "description": null,
@@ -212785,9 +212680,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.68VV68PRP130231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.68VV68PRP101231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -212795,9 +212690,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de lluvias de nivel verde. CCAA",
       "description": null,
@@ -217882,9 +217777,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.68VV68TOTO30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.68VV68TOTO01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -217892,9 +217787,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de tormentas de nivel verde. CCAA",
       "description": null,
@@ -222979,9 +222874,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.68VV68VIRM30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.68VV68VIRM01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -222989,9 +222884,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de vientos de nivel verde. CCAA",
       "description": null,
@@ -228076,9 +227971,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.68VV68VSVI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.68VV68VSVI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -228086,9 +227981,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de polvo en suspensión de nivel verde. CCAA",
       "description": null,
@@ -233173,9 +233068,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.69VV69ALAL30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.69VV69ALAL01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -233183,9 +233078,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de aludes de nivel verde. CCAA",
       "description": null,
@@ -234070,9 +233965,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.69VV69ATTA30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.69VV69ATTA01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -234080,9 +233975,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas máximas de nivel verde. CCAA",
       "description": null,
@@ -237401,9 +237296,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.69VV69BTTI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.69VV69BTTI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -237411,9 +237306,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas mínimas de nivel verde. CCAA",
       "description": null,
@@ -240732,9 +240627,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.69VV69COCO30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.69VV69COCO01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -240742,9 +240637,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de costeros de nivel verde. CCAA",
       "description": null,
@@ -241269,9 +241164,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.69VV69NENV30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.69VV69NENV01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -241279,9 +241174,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nevadas de nivel verde. CCAA",
       "description": null,
@@ -244600,9 +244495,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.69VV69NINI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.69VV69NINI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -244610,9 +244505,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nieblas de nivel verde. CCAA",
       "description": null,
@@ -247931,9 +247826,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.69VV69PRP130231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.69VV69PRP101231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -247941,9 +247836,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de lluvias de nivel verde. CCAA",
       "description": null,
@@ -251262,9 +251157,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.69VV69TOTO30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.69VV69TOTO01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -251272,9 +251167,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de tormentas de nivel verde. CCAA",
       "description": null,
@@ -254593,9 +254488,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.69VV69VIRM30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.69VV69VIRM01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -254603,9 +254498,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de vientos de nivel verde. CCAA",
       "description": null,
@@ -257924,9 +257819,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.69VV69VSVI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.69VV69VSVI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -257934,9 +257829,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de polvo en suspensión de nivel verde. CCAA",
       "description": null,
@@ -261255,9 +261150,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.70VV70ATTA30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.70VV70ATTA01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -261265,9 +261160,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas máximas de nivel verde. CCAA",
       "description": null,
@@ -264168,9 +264063,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.70VV70BTTI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.70VV70BTTI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -264178,9 +264073,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas mínimas de nivel verde. CCAA",
       "description": null,
@@ -267081,9 +266976,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.70VV70NENV30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.70VV70NENV01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -267091,9 +266986,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nevadas de nivel verde. CCAA",
       "description": null,
@@ -269994,9 +269889,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.70VV70NINI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.70VV70NINI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -270004,9 +269899,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nieblas de nivel verde. CCAA",
       "description": null,
@@ -272907,9 +272802,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.70VV70PRP130231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.70VV70PRP101231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -272917,9 +272812,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de lluvias de nivel verde. CCAA",
       "description": null,
@@ -275820,9 +275715,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.70VV70TOTO30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.70VV70TOTO01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -275830,9 +275725,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de tormentas de nivel verde. CCAA",
       "description": null,
@@ -278733,9 +278628,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.70VV70VIRM30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.70VV70VIRM01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -278743,9 +278638,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de vientos de nivel verde. CCAA",
       "description": null,
@@ -281646,9 +281541,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.70VV70VSVI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.70VV70VSVI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -281656,9 +281551,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de polvo en suspensión de nivel verde. CCAA",
       "description": null,
@@ -284559,9 +284454,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.71VV71ATTA30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.71VV71ATTA01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -284569,9 +284464,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas máximas de nivel verde. CCAA",
       "description": null,
@@ -287860,9 +287755,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.71VV71BTTI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.71VV71BTTI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -287870,9 +287765,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas mínimas de nivel verde. CCAA",
       "description": null,
@@ -291161,9 +291056,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.71VV71COCO30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.71VV71COCO01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -291171,9 +291066,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de costeros de nivel verde. CCAA",
       "description": null,
@@ -292082,9 +291977,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.71VV71GAGA30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.71VV71GAGA01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -292092,9 +291987,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de galernas de nivel verde. CCAA",
       "description": null,
@@ -292471,9 +292366,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.71VV71NENV30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.71VV71NENV01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -292481,9 +292376,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nevadas de nivel verde. CCAA",
       "description": null,
@@ -295772,9 +295667,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.71VV71NINI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.71VV71NINI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -295782,9 +295677,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nieblas de nivel verde. CCAA",
       "description": null,
@@ -299073,9 +298968,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.71VV71PRP130231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.71VV71PRP101231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -299083,9 +298978,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de lluvias de nivel verde. CCAA",
       "description": null,
@@ -302374,9 +302269,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.71VV71TOTO30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.71VV71TOTO01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -302384,9 +302279,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de tormentas de nivel verde. CCAA",
       "description": null,
@@ -305675,9 +305570,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.71VV71VIRM30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.71VV71VIRM01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -305685,9 +305580,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de vientos de nivel verde. CCAA",
       "description": null,
@@ -308976,9 +308871,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.71VV71VSVI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.71VV71VSVI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -308986,9 +308881,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de polvo en suspensión de nivel verde. CCAA",
       "description": null,
@@ -312277,9 +312172,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.72VV72ATTA30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.72VV72ATTA01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -312287,9 +312182,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas máximas de nivel verde. CCAA",
       "description": null,
@@ -313108,9 +313003,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.72VV72BTTI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.72VV72BTTI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -313118,9 +313013,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas mínimas de nivel verde. CCAA",
       "description": null,
@@ -313939,9 +313834,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.72VV72NENV30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.72VV72NENV01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -313949,9 +313844,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nevadas de nivel verde. CCAA",
       "description": null,
@@ -314770,9 +314665,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.72VV72NINI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.72VV72NINI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -314780,9 +314675,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nieblas de nivel verde. CCAA",
       "description": null,
@@ -315601,9 +315496,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.72VV72PRP130231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.72VV72PRP101231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -315611,9 +315506,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de lluvias de nivel verde. CCAA",
       "description": null,
@@ -316432,9 +316327,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.72VV72TOTO30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.72VV72TOTO01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -316442,9 +316337,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de tormentas de nivel verde. CCAA",
       "description": null,
@@ -317263,9 +317158,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.72VV72VIRM30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.72VV72VIRM01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -317273,9 +317168,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de vientos de nivel verde. CCAA",
       "description": null,
@@ -318094,9 +317989,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.72VV72VSVI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.72VV72VSVI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -318104,9 +317999,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de polvo en suspensión de nivel verde. CCAA",
       "description": null,
@@ -318925,9 +318820,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.73VV73ATTA30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.73VV73ATTA01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -318935,9 +318830,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas máximas de nivel verde. CCAA",
       "description": null,
@@ -319768,9 +319663,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.73VV73BTTI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.73VV73BTTI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -319778,9 +319673,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas mínimas de nivel verde. CCAA",
       "description": null,
@@ -320611,9 +320506,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.73VV73COCO30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.73VV73COCO01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -320621,9 +320516,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de costeros de nivel verde. CCAA",
       "description": null,
@@ -320852,9 +320747,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.73VV73NENV30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.73VV73NENV01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -320862,9 +320757,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nevadas de nivel verde. CCAA",
       "description": null,
@@ -321695,9 +321590,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.73VV73NINI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.73VV73NINI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -321705,9 +321600,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nieblas de nivel verde. CCAA",
       "description": null,
@@ -322538,9 +322433,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.73VV73PRP130231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.73VV73PRP101231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -322548,9 +322443,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de lluvias de nivel verde. CCAA",
       "description": null,
@@ -323381,9 +323276,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.73VV73TOTO30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.73VV73TOTO01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -323391,9 +323286,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de tormentas de nivel verde. CCAA",
       "description": null,
@@ -324224,9 +324119,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.73VV73VIRM30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.73VV73VIRM01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -324234,9 +324129,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de vientos de nivel verde. CCAA",
       "description": null,
@@ -325067,9 +324962,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.73VV73VSVI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.73VV73VSVI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -325077,9 +324972,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de polvo en suspensión de nivel verde. CCAA",
       "description": null,
@@ -325910,9 +325805,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.74VV74ALAL30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.74VV74ALAL01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -325920,9 +325815,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de aludes de nivel verde. CCAA",
       "description": null,
@@ -326087,9 +325982,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.74VV74ATTA30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.74VV74ATTA01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -326097,9 +325992,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas máximas de nivel verde. CCAA",
       "description": null,
@@ -327046,9 +326941,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.74VV74BTTI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.74VV74BTTI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -327056,9 +326951,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas mínimas de nivel verde. CCAA",
       "description": null,
@@ -328005,9 +327900,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.74VV74DHDH30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.74VV74DHDH01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -328015,9 +327910,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de deshielos de nivel verde. CCAA",
       "description": null,
@@ -328832,9 +328727,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.74VV74NENV30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.74VV74NENV01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -328842,9 +328737,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nevadas de nivel verde. CCAA",
       "description": null,
@@ -329791,9 +329686,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.74VV74NINI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.74VV74NINI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -329801,9 +329696,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nieblas de nivel verde. CCAA",
       "description": null,
@@ -330750,9 +330645,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.74VV74PRP130231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.74VV74PRP101231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -330760,9 +330655,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de lluvias de nivel verde. CCAA",
       "description": null,
@@ -331709,9 +331604,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.74VV74TOTO30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.74VV74TOTO01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -331719,9 +331614,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de tormentas de nivel verde. CCAA",
       "description": null,
@@ -332668,9 +332563,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.74VV74VIRM30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.74VV74VIRM01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -332678,9 +332573,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de vientos de nivel verde. CCAA",
       "description": null,
@@ -333627,9 +333522,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.74VV74VSVI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.74VV74VSVI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -333637,9 +333532,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de polvo en suspensión de nivel verde. CCAA",
       "description": null,
@@ -334586,9 +334481,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.75VV75ATTA30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.75VV75ATTA01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -334596,9 +334491,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas máximas de nivel verde. CCAA",
       "description": null,
@@ -335753,9 +335648,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.75VV75BTTI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.75VV75BTTI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -335763,9 +335658,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas mínimas de nivel verde. CCAA",
       "description": null,
@@ -336920,9 +336815,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.75VV75COCO30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.75VV75COCO01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -336930,9 +336825,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de costeros de nivel verde. CCAA",
       "description": null,
@@ -337169,9 +337064,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.75VV75GAGA30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.75VV75GAGA01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -337179,9 +337074,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de galernas de nivel verde. CCAA",
       "description": null,
@@ -337418,9 +337313,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.75VV75NENV30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.75VV75NENV01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -337428,9 +337323,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nevadas de nivel verde. CCAA",
       "description": null,
@@ -338585,9 +338480,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.75VV75NINI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.75VV75NINI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -338595,9 +338490,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nieblas de nivel verde. CCAA",
       "description": null,
@@ -339752,9 +339647,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.75VV75PRP130231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.75VV75PRP101231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -339762,9 +339657,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de lluvias de nivel verde. CCAA",
       "description": null,
@@ -340919,9 +340814,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.75VV75TOTO30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.75VV75TOTO01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -340929,9 +340824,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de tormentas de nivel verde. CCAA",
       "description": null,
@@ -342086,9 +341981,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.75VV75VIRM30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.75VV75VIRM01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -342096,9 +341991,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de vientos de nivel verde. CCAA",
       "description": null,
@@ -343253,9 +343148,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.75VV75VSVI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.75VV75VSVI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -343263,9 +343158,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de polvo en suspensión de nivel verde. CCAA",
       "description": null,
@@ -344420,9 +344315,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.76VV76ATTA30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.76VV76ATTA01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -344430,9 +344325,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas máximas de nivel verde. CCAA",
       "description": null,
@@ -345005,9 +344900,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.76VV76BTTI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.76VV76BTTI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -345015,9 +344910,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas mínimas de nivel verde. CCAA",
       "description": null,
@@ -345590,9 +345485,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.76VV76DHDH30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.76VV76DHDH01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -345600,9 +345495,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de deshielos de nivel verde. CCAA",
       "description": null,
@@ -346175,9 +346070,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.76VV76NENV30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.76VV76NENV01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -346185,9 +346080,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nevadas de nivel verde. CCAA",
       "description": null,
@@ -346760,9 +346655,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.76VV76NINI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.76VV76NINI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -346770,9 +346665,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nieblas de nivel verde. CCAA",
       "description": null,
@@ -347345,9 +347240,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.76VV76PRP130231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.76VV76PRP101231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -347355,9 +347250,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de lluvias de nivel verde. CCAA",
       "description": null,
@@ -347930,9 +347825,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.76VV76TOTO30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.76VV76TOTO01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -347940,9 +347835,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de tormentas de nivel verde. CCAA",
       "description": null,
@@ -348515,9 +348410,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.76VV76VIRM30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.76VV76VIRM01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -348525,9 +348420,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de vientos de nivel verde. CCAA",
       "description": null,
@@ -349100,9 +348995,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.76VV76VSVI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.76VV76VSVI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -349110,9 +349005,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de polvo en suspensión de nivel verde. CCAA",
       "description": null,
@@ -349685,9 +349580,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.77VV77ATTA30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.77VV77ATTA01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -349695,9 +349590,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas máximas de nivel verde. CCAA",
       "description": null,
@@ -351784,9 +351679,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.77VV77BTTI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.77VV77BTTI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -351794,9 +351689,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas mínimas de nivel verde. CCAA",
       "description": null,
@@ -353883,9 +353778,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.77VV77COCO30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.77VV77COCO01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -353893,9 +353788,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de costeros de nivel verde. CCAA",
       "description": null,
@@ -354408,9 +354303,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.77VV77NENV30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.77VV77NENV01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -354418,9 +354313,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nevadas de nivel verde. CCAA",
       "description": null,
@@ -356507,9 +356402,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.77VV77NINI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.77VV77NINI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -356517,9 +356412,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nieblas de nivel verde. CCAA",
       "description": null,
@@ -358606,9 +358501,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.77VV77PRP130231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.77VV77PRP101231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -358616,9 +358511,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de lluvias de nivel verde. CCAA",
       "description": null,
@@ -360705,9 +360600,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.77VV77TOTO30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.77VV77TOTO01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -360715,9 +360610,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de tormentas de nivel verde. CCAA",
       "description": null,
@@ -362804,9 +362699,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.77VV77VIRM30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.77VV77VIRM01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -362814,9 +362709,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de vientos de nivel verde. CCAA",
       "description": null,
@@ -364903,9 +364798,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.77VV77VSVI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.77VV77VSVI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -364913,9 +364808,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de polvo en suspensión de nivel verde. CCAA",
       "description": null,
@@ -367002,9 +366897,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.78VV78ATTA30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.78VV78ATTA01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -367012,9 +366907,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas máximas de nivel verde. CCAA",
       "description": null,
@@ -367055,9 +366950,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.78VV78BTTI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.78VV78BTTI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -367065,9 +366960,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas mínimas de nivel verde. CCAA",
       "description": null,
@@ -367108,9 +367003,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.78VV78COCO30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.78VV78COCO01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -367118,9 +367013,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de costeros de nivel verde. CCAA",
       "description": null,
@@ -367225,9 +367120,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.78VV78NENV30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.78VV78NENV01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -367235,9 +367130,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nevadas de nivel verde. CCAA",
       "description": null,
@@ -367278,9 +367173,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.78VV78NINI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.78VV78NINI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -367288,9 +367183,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nieblas de nivel verde. CCAA",
       "description": null,
@@ -367331,9 +367226,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.78VV78PRP130231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.78VV78PRP101231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -367341,9 +367236,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de lluvias de nivel verde. CCAA",
       "description": null,
@@ -367384,9 +367279,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.78VV78TOTO30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.78VV78TOTO01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -367394,9 +367289,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de tormentas de nivel verde. CCAA",
       "description": null,
@@ -367437,9 +367332,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.78VV78VIRM30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.78VV78VIRM01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -367447,9 +367342,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de vientos de nivel verde. CCAA",
       "description": null,
@@ -367490,9 +367385,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.78VV78VSVI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.78VV78VSVI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -367500,9 +367395,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de polvo en suspensión de nivel verde. CCAA",
       "description": null,
@@ -367543,9 +367438,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.79VV79ATTA30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.79VV79ATTA01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -367553,9 +367448,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas máximas de nivel verde. CCAA",
       "description": null,
@@ -367596,9 +367491,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.79VV79BTTI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.79VV79BTTI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -367606,9 +367501,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de temperaturas mínimas de nivel verde. CCAA",
       "description": null,
@@ -367649,9 +367544,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.79VV79COCO30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.79VV79COCO01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -367659,9 +367554,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de costeros de nivel verde. CCAA",
       "description": null,
@@ -367846,9 +367741,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.79VV79NENV30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.79VV79NENV01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -367856,9 +367751,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nevadas de nivel verde. CCAA",
       "description": null,
@@ -367899,9 +367794,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.79VV79NINI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.79VV79NINI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -367909,9 +367804,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nieblas de nivel verde. CCAA",
       "description": null,
@@ -367952,9 +367847,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.79VV79PRP130231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.79VV79PRP101231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -367962,9 +367857,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de lluvias de nivel verde. CCAA",
       "description": null,
@@ -368005,9 +367900,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.79VV79TOTO30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.79VV79TOTO01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -368015,9 +367910,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de tormentas de nivel verde. CCAA",
       "description": null,
@@ -368058,9 +367953,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.79VV79VIRM30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.79VV79VIRM01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -368068,9 +367963,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de vientos de nivel verde. CCAA",
       "description": null,
@@ -368111,9 +368006,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261127225001.79VV79VSVI30231795819801",
+      "id": "2.49.0.0.724.0.ES.20261128225002.79VV79VSVI01231795906202",
       "sender": "http://www.aemet.es",
-      "sent": "2026-11-27T22:50:01+00:00",
+      "sent": "2026-11-28T22:50:02+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -368121,9 +368016,9 @@
       "urgency": "Future",
       "severity": "Minor",
       "certainty": "Likely",
-      "effective": "2026-11-27T23:50:01+01:00",
-      "onset": "2026-11-30T00:00:00+01:00",
-      "expires": "2026-11-30T23:59:59+01:00",
+      "effective": "2026-11-28T23:50:02+01:00",
+      "onset": "2026-12-01T00:00:00+01:00",
+      "expires": "2026-12-01T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de polvo en suspensión de nivel verde. CCAA",
       "description": null,
