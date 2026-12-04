@@ -1151,6 +1151,15 @@ html, body { width:100%; min-height:100%; overflow-x:hidden; }
   outline-offset: 4px;
   border-radius: 4px;
 }
+.official-alerts-hint {
+  display: inline-block;
+  margin-left: 8px;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: none;
+  opacity: 0.75;
+}
 .official-alerts-chevron {
   flex: 0 0 auto;
   font-size: 18px;
@@ -1207,7 +1216,7 @@ html, body { width:100%; min-height:100%; overflow-x:hidden; }
 <section class="panel search-panel" id="section-analyze">
 <div class="panel-title">
 <span>⚡ PLANIFICAR RUTA</span>
-<span style="font-size:9px; opacity:0.6;">by sahigob</span>
+<span style="font-size:9px; opacity:0.6; text-transform:lowercase !important;">by sahigob</span>
 </div>
 <form id="travelForm">
 <div class="form-grid">
@@ -1321,6 +1330,7 @@ html, body { width:100%; min-height:100%; overflow-x:hidden; }
   aria-controls="officialAlertsContent"
 >
   <span>🚨 AVISOS AEMET &amp; DGT</span>
+  <span class="risk-click-hint official-alerts-hint">▸ Pulsar para ver los puntos detectados</span>
   <span class="official-alerts-chevron" aria-hidden="true">▸</span>
 </button>
 <div id="officialAlertsContent" class="official-alerts-content">
@@ -7073,6 +7083,10 @@ window.addEventListener(
     toggle.setAttribute("aria-expanded", String(isOpen));
     const chevron = toggle.querySelector(".official-alerts-chevron");
     if (chevron) chevron.textContent = isOpen ? "▾" : "▸";
+    const hint = toggle.querySelector(".official-alerts-hint");
+    if (hint) hint.textContent = isOpen
+      ? "▾ Pulsar para ocultar los puntos detectados"
+      : "▸ Pulsar para ver los puntos detectados";
   });
 })();
 </script>
