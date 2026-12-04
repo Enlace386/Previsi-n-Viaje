@@ -1127,7 +1127,44 @@ html, body { width:100%; min-height:100%; overflow-x:hidden; }
 }
 </style>
 
-</head>
+<style id="official-alerts-collapsible-style">\n
+/* Avisos AEMET y DGT plegables, cerrados inicialmente */
+.official-alerts-panel .official-alerts-toggle {
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  text-align: left;
+  color: var(--cyan);
+  font: inherit;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  margin: 0;
+  min-height: 28px;
+  gap: 12px;
+}
+.official-alerts-toggle:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+.official-alerts-chevron {
+  flex: 0 0 auto;
+  font-size: 18px;
+  line-height: 1;
+  transition: transform .18s ease;
+}
+.official-alerts-content {
+  display: none;
+  padding-top: 16px;
+}
+.official-alerts-content.open {
+  display: block;
+}
+\n</style>\n</head>
 <body>
 <!-- AUTHENTICATION GATEWAY -->
 <div aria-live="polite" class="auth-screen" id="authScreen">
@@ -1170,7 +1207,7 @@ html, body { width:100%; min-height:100%; overflow-x:hidden; }
 <section class="panel search-panel" id="section-analyze">
 <div class="panel-title">
 <span>⚡ PLANIFICAR RUTA</span>
-<span style="font-size:9px; opacity:0.6;">by Sahigob</span>
+<span style="font-size:9px; opacity:0.6;">by sahigob</span>
 </div>
 <form id="travelForm">
 <div class="form-grid">
@@ -1275,17 +1312,28 @@ html, body { width:100%; min-height:100%; overflow-x:hidden; }
 <div class="risks-list" id="risksList"></div>
 </section>
 <!-- OFFICIAL ALERTS & DGT -->
-<section class="panel">
-<div class="panel-title">🚨 AVISOS AEMET &amp; DGT</div>
-<div class="data-state" id="alertsStatus"></div>
-<div class="official-list" id="alertsList"></div>
-<div style="margin-top:12px;">
-<a class="etraffic-link" href="https://etraffic.dgt.es/etrafficWEB/" rel="noopener" target="_blank">
-              🗺️ Consultar eTraffic DGT ↗
-            </a>
+<section class="panel official-alerts-panel">
+<button
+  class="panel-title official-alerts-toggle"
+  id="officialAlertsToggle"
+  type="button"
+  aria-expanded="false"
+  aria-controls="officialAlertsContent"
+>
+  <span>🚨 AVISOS AEMET &amp; DGT</span>
+  <span class="official-alerts-chevron" aria-hidden="true">▸</span>
+</button>
+<div id="officialAlertsContent" class="official-alerts-content">
+  <div class="data-state" id="alertsStatus"></div>
+  <div class="official-list" id="alertsList"></div>
+  <div style="margin-top:12px;">
+    <a class="etraffic-link" href="https://etraffic.dgt.es/etrafficWEB/" rel="noopener" target="_blank">
+      🗺️ Consultar eTraffic DGT ↗
+    </a>
+  </div>
+  <div class="data-state" id="dgtStatus" style="margin-top:8px;"></div>
+  <div class="official-list" id="dgtList"></div>
 </div>
-<div class="data-state" id="dgtStatus" style="margin-top:8px;"></div>
-<div class="official-list" id="dgtList"></div>
 </section>
 <!-- HYDROLOGY -->
 <section class="panel">
@@ -7013,5 +7061,20 @@ window.addEventListener(
  .header .auth-userbar { width:100%; margin-left:0; justify-content:flex-end; }
 }
 </style>
+
+<script id="official-alerts-collapsible-script">
+(() => {
+  const toggle = document.getElementById("officialAlertsToggle");
+  const content = document.getElementById("officialAlertsContent");
+  if (!toggle || !content) return;
+
+  toggle.addEventListener("click", () => {
+    const isOpen = content.classList.toggle("open");
+    toggle.setAttribute("aria-expanded", String(isOpen));
+    const chevron = toggle.querySelector(".official-alerts-chevron");
+    if (chevron) chevron.textContent = isOpen ? "▾" : "▸";
+  });
+})();
+</script>
 </body>
 </html>
