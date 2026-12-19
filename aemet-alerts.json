@@ -1,8 +1,8 @@
 {
   "source": "AEMET OpenData",
-  "generatedAt": "2026-12-19T01:49:46.315286+00:00",
+  "generatedAt": "2026-12-19T07:11:17.111991+00:00",
   "status": "ok",
-  "count": 506,
+  "count": 501,
   "alerts": [
     {
       "id": "2.49.0.0.724.0.ES.20261218180136.711501COCO19231797616896",
@@ -3489,464 +3489,6 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261217102741.711501COCO18231797503261",
-      "sender": "http://www.aemet.es",
-      "sent": "2026-12-17T10:27:41+00:00",
-      "status": "Actual",
-      "messageType": "Update",
-      "language": "es-ES",
-      "event": "Aviso de costeros de nivel naranja",
-      "urgency": "Future",
-      "severity": "Severe",
-      "certainty": "Likely",
-      "effective": "2026-12-17T11:27:41+01:00",
-      "onset": "2026-12-18T06:00:00+01:00",
-      "expires": "2026-12-18T23:59:59+01:00",
-      "senderName": "AEMET. Agencia Estatal de Meteorología",
-      "headline": "Aviso de costeros de nivel naranja. Costa - Noroeste de A Coruña",
-      "description": "Temporalmente viento del suroeste de 50 a 61 km/h (fuerza 7) durante la tarde. Mar combinada del noroeste de 5 a 6 m.",
-      "instruction": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-      "level": "naranja",
-      "phenomenon": null,
-      "probability": {
-        "min": 40,
-        "max": 70,
-        "text": "40%-70%"
-      },
-      "areas": [
-        {
-          "name": "Costa - Noroeste de A Coruña",
-          "zoneCode": "711501C",
-          "polygons": [
-            [
-              [
-                43.46,
-                -9.42
-              ],
-              [
-                43.48,
-                -9.34
-              ],
-              [
-                43.51,
-                -9.31
-              ],
-              [
-                43.63,
-                -9.12
-              ],
-              [
-                43.66,
-                -9.04
-              ],
-              [
-                43.69,
-                -8.96
-              ],
-              [
-                43.69,
-                -8.87
-              ],
-              [
-                43.69,
-                -8.74
-              ],
-              [
-                43.73,
-                -8.71
-              ],
-              [
-                43.79,
-                -8.66
-              ],
-              [
-                43.84,
-                -8.59
-              ],
-              [
-                43.89,
-                -8.44
-              ],
-              [
-                43.96,
-                -8.36
-              ],
-              [
-                43.99,
-                -8.29
-              ],
-              [
-                44.06,
-                -8.13
-              ],
-              [
-                44.09,
-                -8.04
-              ],
-              [
-                44.1,
-                -7.95
-              ],
-              [
-                44.1,
-                -7.85
-              ],
-              [
-                44.11,
-                -7.79
-              ],
-              [
-                44.12,
-                -7.7
-              ],
-              [
-                44.12,
-                -7.6
-              ],
-              [
-                43.83,
-                -7.61
-              ],
-              [
-                43.77,
-                -7.65
-              ],
-              [
-                43.74,
-                -7.7
-              ],
-              [
-                43.75,
-                -7.73
-              ],
-              [
-                43.73,
-                -7.79
-              ],
-              [
-                43.67,
-                -7.84
-              ],
-              [
-                43.66,
-                -7.88
-              ],
-              [
-                43.76,
-                -7.86
-              ],
-              [
-                43.77,
-                -7.9
-              ],
-              [
-                43.74,
-                -7.92
-              ],
-              [
-                43.7,
-                -8.0
-              ],
-              [
-                43.71,
-                -8.06
-              ],
-              [
-                43.66,
-                -8.07
-              ],
-              [
-                43.62,
-                -8.15
-              ],
-              [
-                43.53,
-                -8.32
-              ],
-              [
-                43.48,
-                -8.33
-              ],
-              [
-                43.42,
-                -8.26
-              ],
-              [
-                43.42,
-                -8.21
-              ],
-              [
-                43.33,
-                -8.21
-              ],
-              [
-                43.4,
-                -8.3
-              ],
-              [
-                43.4,
-                -8.34
-              ],
-              [
-                43.35,
-                -8.35
-              ],
-              [
-                43.34,
-                -8.38
-              ],
-              [
-                43.38,
-                -8.44
-              ],
-              [
-                43.33,
-                -8.51
-              ],
-              [
-                43.31,
-                -8.56
-              ],
-              [
-                43.32,
-                -8.59
-              ],
-              [
-                43.29,
-                -8.71
-              ],
-              [
-                43.3,
-                -8.77
-              ],
-              [
-                43.33,
-                -8.8
-              ],
-              [
-                43.32,
-                -8.91
-              ],
-              [
-                43.29,
-                -8.91
-              ],
-              [
-                43.27,
-                -8.96
-              ],
-              [
-                43.23,
-                -8.94
-              ],
-              [
-                43.23,
-                -8.98
-              ],
-              [
-                43.22,
-                -9.03
-              ],
-              [
-                43.18,
-                -9.08
-              ],
-              [
-                43.39,
-                -9.35
-              ],
-              [
-                43.46,
-                -9.42
-              ]
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2.49.0.0.724.0.ES.20261217102741.711502COCO18231797503261",
-      "sender": "http://www.aemet.es",
-      "sent": "2026-12-17T10:27:41+00:00",
-      "status": "Actual",
-      "messageType": "Update",
-      "language": "es-ES",
-      "event": "Aviso de costeros de nivel naranja",
-      "urgency": "Future",
-      "severity": "Severe",
-      "certainty": "Likely",
-      "effective": "2026-12-17T11:27:41+01:00",
-      "onset": "2026-12-18T06:00:00+01:00",
-      "expires": "2026-12-18T23:59:59+01:00",
-      "senderName": "AEMET. Agencia Estatal de Meteorología",
-      "headline": "Aviso de costeros de nivel naranja. Costa - Oeste de A Coruña",
-      "description": "Temporalmente viento del suroeste de 50 a 61 km/h (fuerza 7) durante la tarde. Mar combinada del noroeste de 5 a 6 m.",
-      "instruction": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-      "level": "naranja",
-      "phenomenon": null,
-      "probability": {
-        "min": 40,
-        "max": 70,
-        "text": "40%-70%"
-      },
-      "areas": [
-        {
-          "name": "Costa - Oeste de A Coruña",
-          "zoneCode": "711502C",
-          "polygons": [
-            [
-              [
-                43.46,
-                -9.42
-              ],
-              [
-                43.39,
-                -9.35
-              ],
-              [
-                43.18,
-                -9.08
-              ],
-              [
-                43.2,
-                -9.12
-              ],
-              [
-                43.15,
-                -9.2
-              ],
-              [
-                43.13,
-                -9.2
-              ],
-              [
-                43.12,
-                -9.16
-              ],
-              [
-                43.09,
-                -9.18
-              ],
-              [
-                43.11,
-                -9.22
-              ],
-              [
-                43.05,
-                -9.26
-              ],
-              [
-                43.05,
-                -9.29
-              ],
-              [
-                42.97,
-                -9.26
-              ],
-              [
-                42.93,
-                -9.29
-              ],
-              [
-                42.92,
-                -9.18
-              ],
-              [
-                42.9,
-                -9.13
-              ],
-              [
-                42.87,
-                -9.15
-              ],
-              [
-                42.84,
-                -9.11
-              ],
-              [
-                42.79,
-                -9.13
-              ],
-              [
-                42.77,
-                -9.12
-              ],
-              [
-                42.76,
-                -9.11
-              ],
-              [
-                42.6,
-                -9.54
-              ],
-              [
-                42.62,
-                -9.55
-              ],
-              [
-                42.66,
-                -9.61
-              ],
-              [
-                42.72,
-                -9.67
-              ],
-              [
-                42.78,
-                -9.7
-              ],
-              [
-                42.84,
-                -9.72
-              ],
-              [
-                42.93,
-                -9.72
-              ],
-              [
-                43.01,
-                -9.74
-              ],
-              [
-                43.07,
-                -9.75
-              ],
-              [
-                43.13,
-                -9.74
-              ],
-              [
-                43.19,
-                -9.71
-              ],
-              [
-                43.24,
-                -9.67
-              ],
-              [
-                43.28,
-                -9.64
-              ],
-              [
-                43.36,
-                -9.58
-              ],
-              [
-                43.41,
-                -9.52
-              ],
-              [
-                43.46,
-                -9.42
-              ]
-            ]
-          ]
-        }
-      ]
-    },
-    {
       "id": "2.49.0.0.724.0.ES.20261218102741.712701VIRM19231797589661",
       "sender": "http://www.aemet.es",
       "sent": "2026-12-18T10:27:41+00:00",
@@ -4755,6 +4297,524 @@
       ]
     },
     {
+      "id": "2.49.0.0.724.0.ES.20261219023355.711501VIRM19231797647635",
+      "sender": "http://www.aemet.es",
+      "sent": "2026-12-19T02:33:55+00:00",
+      "status": "Actual",
+      "messageType": "Update",
+      "language": "es-ES",
+      "event": "Aviso de vientos de nivel naranja",
+      "urgency": "Expected",
+      "severity": "Severe",
+      "certainty": "Likely",
+      "effective": "2026-12-19T03:33:55+01:00",
+      "onset": "2026-12-19T04:00:00+01:00",
+      "expires": "2026-12-19T23:59:59+01:00",
+      "senderName": "AEMET. Agencia Estatal de Meteorología",
+      "headline": "Aviso de vientos de nivel naranja. Noroeste de A Coruña",
+      "description": "Rachas máximas: 100 km/h. Viento del oeste y suroeste.",
+      "instruction": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
+      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
+      "level": "naranja",
+      "phenomenon": null,
+      "probability": {
+        "min": 40,
+        "max": 70,
+        "text": "40%-70%"
+      },
+      "areas": [
+        {
+          "name": "Noroeste de A Coruña",
+          "zoneCode": "711501",
+          "polygons": [
+            [
+              [
+                43.18,
+                -9.08
+              ],
+              [
+                43.22,
+                -9.03
+              ],
+              [
+                43.23,
+                -8.98
+              ],
+              [
+                43.23,
+                -8.94
+              ],
+              [
+                43.27,
+                -8.96
+              ],
+              [
+                43.29,
+                -8.91
+              ],
+              [
+                43.32,
+                -8.91
+              ],
+              [
+                43.33,
+                -8.8
+              ],
+              [
+                43.3,
+                -8.77
+              ],
+              [
+                43.29,
+                -8.71
+              ],
+              [
+                43.32,
+                -8.59
+              ],
+              [
+                43.31,
+                -8.56
+              ],
+              [
+                43.33,
+                -8.51
+              ],
+              [
+                43.38,
+                -8.44
+              ],
+              [
+                43.34,
+                -8.38
+              ],
+              [
+                43.35,
+                -8.35
+              ],
+              [
+                43.4,
+                -8.34
+              ],
+              [
+                43.4,
+                -8.3
+              ],
+              [
+                43.33,
+                -8.21
+              ],
+              [
+                43.42,
+                -8.21
+              ],
+              [
+                43.42,
+                -8.26
+              ],
+              [
+                43.48,
+                -8.33
+              ],
+              [
+                43.53,
+                -8.32
+              ],
+              [
+                43.62,
+                -8.15
+              ],
+              [
+                43.66,
+                -8.07
+              ],
+              [
+                43.71,
+                -8.06
+              ],
+              [
+                43.7,
+                -8.0
+              ],
+              [
+                43.74,
+                -7.92
+              ],
+              [
+                43.77,
+                -7.9
+              ],
+              [
+                43.76,
+                -7.86
+              ],
+              [
+                43.66,
+                -7.88
+              ],
+              [
+                43.67,
+                -7.84
+              ],
+              [
+                43.73,
+                -7.79
+              ],
+              [
+                43.75,
+                -7.73
+              ],
+              [
+                43.74,
+                -7.7
+              ],
+              [
+                43.67,
+                -7.71
+              ],
+              [
+                43.66,
+                -7.69
+              ],
+              [
+                43.62,
+                -7.73
+              ],
+              [
+                43.58,
+                -7.72
+              ],
+              [
+                43.56,
+                -7.75
+              ],
+              [
+                43.57,
+                -7.83
+              ],
+              [
+                43.55,
+                -7.84
+              ],
+              [
+                43.58,
+                -7.9
+              ],
+              [
+                43.55,
+                -7.92
+              ],
+              [
+                43.54,
+                -7.98
+              ],
+              [
+                43.48,
+                -7.98
+              ],
+              [
+                43.47,
+                -8.0
+              ],
+              [
+                43.47,
+                -8.09
+              ],
+              [
+                43.45,
+                -8.1
+              ],
+              [
+                43.41,
+                -8.07
+              ],
+              [
+                43.4,
+                -8.11
+              ],
+              [
+                43.37,
+                -8.09
+              ],
+              [
+                43.33,
+                -8.09
+              ],
+              [
+                43.33,
+                -8.12
+              ],
+              [
+                43.29,
+                -8.1
+              ],
+              [
+                43.26,
+                -8.13
+              ],
+              [
+                43.28,
+                -8.19
+              ],
+              [
+                43.25,
+                -8.18
+              ],
+              [
+                43.21,
+                -8.11
+              ],
+              [
+                43.18,
+                -8.08
+              ],
+              [
+                43.13,
+                -8.21
+              ],
+              [
+                43.14,
+                -8.23
+              ],
+              [
+                43.13,
+                -8.28
+              ],
+              [
+                43.16,
+                -8.31
+              ],
+              [
+                43.14,
+                -8.34
+              ],
+              [
+                43.17,
+                -8.37
+              ],
+              [
+                43.16,
+                -8.44
+              ],
+              [
+                43.1,
+                -8.49
+              ],
+              [
+                43.12,
+                -8.52
+              ],
+              [
+                43.14,
+                -8.57
+              ],
+              [
+                43.14,
+                -8.61
+              ],
+              [
+                43.11,
+                -8.64
+              ],
+              [
+                43.12,
+                -8.67
+              ],
+              [
+                43.09,
+                -8.7
+              ],
+              [
+                43.12,
+                -8.81
+              ],
+              [
+                43.11,
+                -8.85
+              ],
+              [
+                43.14,
+                -8.85
+              ],
+              [
+                43.18,
+                -8.98
+              ],
+              [
+                43.15,
+                -9.01
+              ],
+              [
+                43.18,
+                -9.08
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.49.0.0.724.0.ES.20261219023355.711502VIRM19231797647635",
+      "sender": "http://www.aemet.es",
+      "sent": "2026-12-19T02:33:55+00:00",
+      "status": "Actual",
+      "messageType": "Update",
+      "language": "es-ES",
+      "event": "Aviso de vientos de nivel naranja",
+      "urgency": "Expected",
+      "severity": "Severe",
+      "certainty": "Likely",
+      "effective": "2026-12-19T03:33:55+01:00",
+      "onset": "2026-12-19T04:00:00+01:00",
+      "expires": "2026-12-19T23:59:59+01:00",
+      "senderName": "AEMET. Agencia Estatal de Meteorología",
+      "headline": "Aviso de vientos de nivel naranja. Oeste de A Coruña",
+      "description": "Rachas máximas: 100 km/h. Viento del oeste y suroeste.",
+      "instruction": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
+      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
+      "level": "naranja",
+      "phenomenon": null,
+      "probability": {
+        "min": 40,
+        "max": 70,
+        "text": "40%-70%"
+      },
+      "areas": [
+        {
+          "name": "Oeste de A Coruña",
+          "zoneCode": "711502",
+          "polygons": [
+            [
+              [
+                43.18,
+                -9.08
+              ],
+              [
+                43.15,
+                -9.01
+              ],
+              [
+                43.18,
+                -8.98
+              ],
+              [
+                43.14,
+                -8.85
+              ],
+              [
+                43.11,
+                -8.85
+              ],
+              [
+                43.04,
+                -8.91
+              ],
+              [
+                42.93,
+                -8.89
+              ],
+              [
+                42.9,
+                -8.91
+              ],
+              [
+                42.89,
+                -8.91
+              ],
+              [
+                42.89,
+                -8.99
+              ],
+              [
+                42.86,
+                -8.98
+              ],
+              [
+                42.86,
+                -9.03
+              ],
+              [
+                42.79,
+                -9.1
+              ],
+              [
+                42.76,
+                -9.11
+              ],
+              [
+                42.77,
+                -9.12
+              ],
+              [
+                42.79,
+                -9.13
+              ],
+              [
+                42.84,
+                -9.11
+              ],
+              [
+                42.87,
+                -9.15
+              ],
+              [
+                42.9,
+                -9.13
+              ],
+              [
+                42.92,
+                -9.18
+              ],
+              [
+                42.93,
+                -9.29
+              ],
+              [
+                42.97,
+                -9.26
+              ],
+              [
+                43.05,
+                -9.29
+              ],
+              [
+                43.05,
+                -9.26
+              ],
+              [
+                43.11,
+                -9.22
+              ],
+              [
+                43.09,
+                -9.18
+              ],
+              [
+                43.12,
+                -9.16
+              ],
+              [
+                43.13,
+                -9.2
+              ],
+              [
+                43.15,
+                -9.2
+              ],
+              [
+                43.2,
+                -9.12
+              ],
+              [
+                43.18,
+                -9.08
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
       "id": "2.49.0.0.724.0.ES.20261218180136.711504COCO19141797616896",
       "sender": "http://www.aemet.es",
       "sent": "2026-12-18T18:01:36+00:00",
@@ -5215,524 +5275,6 @@
               [
                 41.96,
                 -8.88
-              ]
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2.49.0.0.724.0.ES.20261218102741.711501VIRM19231797589661",
-      "sender": "http://www.aemet.es",
-      "sent": "2026-12-18T10:27:41+00:00",
-      "status": "Actual",
-      "messageType": "Update",
-      "language": "es-ES",
-      "event": "Aviso de vientos de nivel naranja",
-      "urgency": "Future",
-      "severity": "Severe",
-      "certainty": "Likely",
-      "effective": "2026-12-18T11:27:41+01:00",
-      "onset": "2026-12-19T06:00:00+01:00",
-      "expires": "2026-12-19T23:59:59+01:00",
-      "senderName": "AEMET. Agencia Estatal de Meteorología",
-      "headline": "Aviso de vientos de nivel naranja. Noroeste de A Coruña",
-      "description": "Rachas máximas: 100 km/h. Viento del oeste y suroeste.",
-      "instruction": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-      "level": "naranja",
-      "phenomenon": null,
-      "probability": {
-        "min": 40,
-        "max": 70,
-        "text": "40%-70%"
-      },
-      "areas": [
-        {
-          "name": "Noroeste de A Coruña",
-          "zoneCode": "711501",
-          "polygons": [
-            [
-              [
-                43.18,
-                -9.08
-              ],
-              [
-                43.22,
-                -9.03
-              ],
-              [
-                43.23,
-                -8.98
-              ],
-              [
-                43.23,
-                -8.94
-              ],
-              [
-                43.27,
-                -8.96
-              ],
-              [
-                43.29,
-                -8.91
-              ],
-              [
-                43.32,
-                -8.91
-              ],
-              [
-                43.33,
-                -8.8
-              ],
-              [
-                43.3,
-                -8.77
-              ],
-              [
-                43.29,
-                -8.71
-              ],
-              [
-                43.32,
-                -8.59
-              ],
-              [
-                43.31,
-                -8.56
-              ],
-              [
-                43.33,
-                -8.51
-              ],
-              [
-                43.38,
-                -8.44
-              ],
-              [
-                43.34,
-                -8.38
-              ],
-              [
-                43.35,
-                -8.35
-              ],
-              [
-                43.4,
-                -8.34
-              ],
-              [
-                43.4,
-                -8.3
-              ],
-              [
-                43.33,
-                -8.21
-              ],
-              [
-                43.42,
-                -8.21
-              ],
-              [
-                43.42,
-                -8.26
-              ],
-              [
-                43.48,
-                -8.33
-              ],
-              [
-                43.53,
-                -8.32
-              ],
-              [
-                43.62,
-                -8.15
-              ],
-              [
-                43.66,
-                -8.07
-              ],
-              [
-                43.71,
-                -8.06
-              ],
-              [
-                43.7,
-                -8.0
-              ],
-              [
-                43.74,
-                -7.92
-              ],
-              [
-                43.77,
-                -7.9
-              ],
-              [
-                43.76,
-                -7.86
-              ],
-              [
-                43.66,
-                -7.88
-              ],
-              [
-                43.67,
-                -7.84
-              ],
-              [
-                43.73,
-                -7.79
-              ],
-              [
-                43.75,
-                -7.73
-              ],
-              [
-                43.74,
-                -7.7
-              ],
-              [
-                43.67,
-                -7.71
-              ],
-              [
-                43.66,
-                -7.69
-              ],
-              [
-                43.62,
-                -7.73
-              ],
-              [
-                43.58,
-                -7.72
-              ],
-              [
-                43.56,
-                -7.75
-              ],
-              [
-                43.57,
-                -7.83
-              ],
-              [
-                43.55,
-                -7.84
-              ],
-              [
-                43.58,
-                -7.9
-              ],
-              [
-                43.55,
-                -7.92
-              ],
-              [
-                43.54,
-                -7.98
-              ],
-              [
-                43.48,
-                -7.98
-              ],
-              [
-                43.47,
-                -8.0
-              ],
-              [
-                43.47,
-                -8.09
-              ],
-              [
-                43.45,
-                -8.1
-              ],
-              [
-                43.41,
-                -8.07
-              ],
-              [
-                43.4,
-                -8.11
-              ],
-              [
-                43.37,
-                -8.09
-              ],
-              [
-                43.33,
-                -8.09
-              ],
-              [
-                43.33,
-                -8.12
-              ],
-              [
-                43.29,
-                -8.1
-              ],
-              [
-                43.26,
-                -8.13
-              ],
-              [
-                43.28,
-                -8.19
-              ],
-              [
-                43.25,
-                -8.18
-              ],
-              [
-                43.21,
-                -8.11
-              ],
-              [
-                43.18,
-                -8.08
-              ],
-              [
-                43.13,
-                -8.21
-              ],
-              [
-                43.14,
-                -8.23
-              ],
-              [
-                43.13,
-                -8.28
-              ],
-              [
-                43.16,
-                -8.31
-              ],
-              [
-                43.14,
-                -8.34
-              ],
-              [
-                43.17,
-                -8.37
-              ],
-              [
-                43.16,
-                -8.44
-              ],
-              [
-                43.1,
-                -8.49
-              ],
-              [
-                43.12,
-                -8.52
-              ],
-              [
-                43.14,
-                -8.57
-              ],
-              [
-                43.14,
-                -8.61
-              ],
-              [
-                43.11,
-                -8.64
-              ],
-              [
-                43.12,
-                -8.67
-              ],
-              [
-                43.09,
-                -8.7
-              ],
-              [
-                43.12,
-                -8.81
-              ],
-              [
-                43.11,
-                -8.85
-              ],
-              [
-                43.14,
-                -8.85
-              ],
-              [
-                43.18,
-                -8.98
-              ],
-              [
-                43.15,
-                -9.01
-              ],
-              [
-                43.18,
-                -9.08
-              ]
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2.49.0.0.724.0.ES.20261218102741.711502VIRM19231797589661",
-      "sender": "http://www.aemet.es",
-      "sent": "2026-12-18T10:27:41+00:00",
-      "status": "Actual",
-      "messageType": "Update",
-      "language": "es-ES",
-      "event": "Aviso de vientos de nivel naranja",
-      "urgency": "Future",
-      "severity": "Severe",
-      "certainty": "Likely",
-      "effective": "2026-12-18T11:27:41+01:00",
-      "onset": "2026-12-19T06:00:00+01:00",
-      "expires": "2026-12-19T23:59:59+01:00",
-      "senderName": "AEMET. Agencia Estatal de Meteorología",
-      "headline": "Aviso de vientos de nivel naranja. Oeste de A Coruña",
-      "description": "Rachas máximas: 100 km/h. Viento del oeste y suroeste.",
-      "instruction": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-      "level": "naranja",
-      "phenomenon": null,
-      "probability": {
-        "min": 40,
-        "max": 70,
-        "text": "40%-70%"
-      },
-      "areas": [
-        {
-          "name": "Oeste de A Coruña",
-          "zoneCode": "711502",
-          "polygons": [
-            [
-              [
-                43.18,
-                -9.08
-              ],
-              [
-                43.15,
-                -9.01
-              ],
-              [
-                43.18,
-                -8.98
-              ],
-              [
-                43.14,
-                -8.85
-              ],
-              [
-                43.11,
-                -8.85
-              ],
-              [
-                43.04,
-                -8.91
-              ],
-              [
-                42.93,
-                -8.89
-              ],
-              [
-                42.9,
-                -8.91
-              ],
-              [
-                42.89,
-                -8.91
-              ],
-              [
-                42.89,
-                -8.99
-              ],
-              [
-                42.86,
-                -8.98
-              ],
-              [
-                42.86,
-                -9.03
-              ],
-              [
-                42.79,
-                -9.1
-              ],
-              [
-                42.76,
-                -9.11
-              ],
-              [
-                42.77,
-                -9.12
-              ],
-              [
-                42.79,
-                -9.13
-              ],
-              [
-                42.84,
-                -9.11
-              ],
-              [
-                42.87,
-                -9.15
-              ],
-              [
-                42.9,
-                -9.13
-              ],
-              [
-                42.92,
-                -9.18
-              ],
-              [
-                42.93,
-                -9.29
-              ],
-              [
-                42.97,
-                -9.26
-              ],
-              [
-                43.05,
-                -9.29
-              ],
-              [
-                43.05,
-                -9.26
-              ],
-              [
-                43.11,
-                -9.22
-              ],
-              [
-                43.09,
-                -9.18
-              ],
-              [
-                43.12,
-                -9.16
-              ],
-              [
-                43.13,
-                -9.2
-              ],
-              [
-                43.15,
-                -9.2
-              ],
-              [
-                43.2,
-                -9.12
-              ],
-              [
-                43.18,
-                -9.08
               ]
             ]
           ]
@@ -13280,336 +12822,6 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261217102741.633301COCO18231797503261",
-      "sender": "http://www.aemet.es",
-      "sent": "2026-12-17T10:27:41+00:00",
-      "status": "Actual",
-      "messageType": "Update",
-      "language": "es-ES",
-      "event": "Aviso de costeros de nivel amarillo",
-      "urgency": "Future",
-      "severity": "Moderate",
-      "certainty": "Likely",
-      "effective": "2026-12-17T11:27:41+01:00",
-      "onset": "2026-12-18T03:00:00+01:00",
-      "expires": "2026-12-18T23:59:59+01:00",
-      "senderName": "AEMET. Agencia Estatal de Meteorología",
-      "headline": "Aviso de costeros de nivel amarillo. Costa - Litoral occidental asturiano",
-      "description": "Temporalmente viento del oeste 50 a 61 km/h (fuerza 7). Mar combinada del noroeste de 4 a 5 m.",
-      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-      "level": "amarillo",
-      "phenomenon": null,
-      "probability": {
-        "min": 40,
-        "max": 70,
-        "text": "40%-70%"
-      },
-      "areas": [
-        {
-          "name": "Costa - Litoral occidental asturiano",
-          "zoneCode": "633301C",
-          "polygons": [
-            [
-              [
-                43.59,
-                -5.94
-              ],
-              [
-                43.58,
-                -5.96
-              ],
-              [
-                43.59,
-                -6.03
-              ],
-              [
-                43.57,
-                -6.06
-              ],
-              [
-                43.56,
-                -6.12
-              ],
-              [
-                43.57,
-                -6.19
-              ],
-              [
-                43.59,
-                -6.21
-              ],
-              [
-                43.55,
-                -6.35
-              ],
-              [
-                43.56,
-                -6.4
-              ],
-              [
-                43.55,
-                -6.54
-              ],
-              [
-                43.57,
-                -6.64
-              ],
-              [
-                43.56,
-                -6.68
-              ],
-              [
-                43.56,
-                -6.82
-              ],
-              [
-                43.57,
-                -6.91
-              ],
-              [
-                43.54,
-                -7.03
-              ],
-              [
-                43.55,
-                -7.03
-              ],
-              [
-                43.61,
-                -7.03
-              ],
-              [
-                43.88,
-                -7.01
-              ],
-              [
-                43.88,
-                -6.47
-              ],
-              [
-                43.91,
-                -6.39
-              ],
-              [
-                43.93,
-                -6.31
-              ],
-              [
-                43.93,
-                -6.23
-              ],
-              [
-                43.92,
-                -6.15
-              ],
-              [
-                43.96,
-                -6.08
-              ],
-              [
-                43.99,
-                -5.97
-              ],
-              [
-                43.6,
-                -5.95
-              ],
-              [
-                43.59,
-                -5.94
-              ]
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2.49.0.0.724.0.ES.20261217102741.633302COCO18231797503261",
-      "sender": "http://www.aemet.es",
-      "sent": "2026-12-17T10:27:41+00:00",
-      "status": "Actual",
-      "messageType": "Update",
-      "language": "es-ES",
-      "event": "Aviso de costeros de nivel amarillo",
-      "urgency": "Future",
-      "severity": "Moderate",
-      "certainty": "Likely",
-      "effective": "2026-12-17T11:27:41+01:00",
-      "onset": "2026-12-18T03:00:00+01:00",
-      "expires": "2026-12-18T23:59:59+01:00",
-      "senderName": "AEMET. Agencia Estatal de Meteorología",
-      "headline": "Aviso de costeros de nivel amarillo. Costa - Litoral oriental asturiano",
-      "description": "Temporalmente viento del oeste 50 a 61 km/h (fuerza 7). Mar combinada del noroeste de 4 a 5 m.",
-      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-      "level": "amarillo",
-      "phenomenon": null,
-      "probability": {
-        "min": 40,
-        "max": 70,
-        "text": "40%-70%"
-      },
-      "areas": [
-        {
-          "name": "Costa - Litoral oriental asturiano",
-          "zoneCode": "633302C",
-          "polygons": [
-            [
-              [
-                43.73,
-                -4.52
-              ],
-              [
-                43.51,
-                -4.51
-              ],
-              [
-                43.39,
-                -4.51
-              ],
-              [
-                43.39,
-                -4.58
-              ],
-              [
-                43.42,
-                -4.74
-              ],
-              [
-                43.46,
-                -4.94
-              ],
-              [
-                43.46,
-                -5.04
-              ],
-              [
-                43.49,
-                -5.12
-              ],
-              [
-                43.47,
-                -5.21
-              ],
-              [
-                43.54,
-                -5.29
-              ],
-              [
-                43.54,
-                -5.38
-              ],
-              [
-                43.56,
-                -5.41
-              ],
-              [
-                43.54,
-                -5.68
-              ],
-              [
-                43.57,
-                -5.71
-              ],
-              [
-                43.59,
-                -5.76
-              ],
-              [
-                43.61,
-                -5.78
-              ],
-              [
-                43.64,
-                -5.82
-              ],
-              [
-                43.63,
-                -5.9
-              ],
-              [
-                43.62,
-                -5.9
-              ],
-              [
-                43.59,
-                -5.94
-              ],
-              [
-                43.6,
-                -5.95
-              ],
-              [
-                43.99,
-                -5.97
-              ],
-              [
-                44.0,
-                -5.9
-              ],
-              [
-                44.0,
-                -5.8
-              ],
-              [
-                43.98,
-                -5.71
-              ],
-              [
-                43.96,
-                -5.63
-              ],
-              [
-                43.93,
-                -5.56
-              ],
-              [
-                43.89,
-                -5.5
-              ],
-              [
-                43.89,
-                -5.35
-              ],
-              [
-                43.87,
-                -5.26
-              ],
-              [
-                43.84,
-                -5.18
-              ],
-              [
-                43.79,
-                -5.05
-              ],
-              [
-                43.77,
-                -4.87
-              ],
-              [
-                43.77,
-                -4.82
-              ],
-              [
-                43.76,
-                -4.67
-              ],
-              [
-                43.73,
-                -4.56
-              ],
-              [
-                43.73,
-                -4.52
-              ]
-            ]
-          ]
-        }
-      ]
-    },
-    {
       "id": "2.49.0.0.724.0.ES.20261217095132.645401COCO18191797501092",
       "sender": "http://www.aemet.es",
       "sent": "2026-12-17T09:51:32+00:00",
@@ -16898,151 +16110,6 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261218180136.712701COCO19021797616896",
-      "sender": "http://www.aemet.es",
-      "sent": "2026-12-18T18:01:36+00:00",
-      "status": "Actual",
-      "messageType": "Alert",
-      "language": "es-ES",
-      "event": "Aviso de costeros de nivel amarillo",
-      "urgency": "Immediate",
-      "severity": "Moderate",
-      "certainty": "Likely",
-      "effective": "2026-12-18T19:01:36+01:00",
-      "onset": "2026-12-18T19:00:00+01:00",
-      "expires": "2026-12-19T02:59:59+01:00",
-      "senderName": "AEMET. Agencia Estatal de Meteorología",
-      "headline": "Aviso de costeros de nivel amarillo. Costa - A Mariña",
-      "description": "Mar combinada del noroeste de 4 a 5 m. Viento del suroeste de 50 a 61 km/h (fuerza 7).",
-      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-      "level": "amarillo",
-      "phenomenon": null,
-      "probability": {
-        "min": 70,
-        "max": 70,
-        "text": "mayor 70%"
-      },
-      "areas": [
-        {
-          "name": "Costa - A Mariña",
-          "zoneCode": "712701C",
-          "polygons": [
-            [
-              [
-                43.55,
-                -7.03
-              ],
-              [
-                43.56,
-                -7.06
-              ],
-              [
-                43.55,
-                -7.16
-              ],
-              [
-                43.56,
-                -7.22
-              ],
-              [
-                43.6,
-                -7.29
-              ],
-              [
-                43.63,
-                -7.33
-              ],
-              [
-                43.67,
-                -7.36
-              ],
-              [
-                43.7,
-                -7.47
-              ],
-              [
-                43.73,
-                -7.49
-              ],
-              [
-                43.73,
-                -7.54
-              ],
-              [
-                43.68,
-                -7.59
-              ],
-              [
-                43.73,
-                -7.63
-              ],
-              [
-                43.75,
-                -7.67
-              ],
-              [
-                43.74,
-                -7.7
-              ],
-              [
-                43.77,
-                -7.65
-              ],
-              [
-                43.83,
-                -7.61
-              ],
-              [
-                44.12,
-                -7.6
-              ],
-              [
-                44.1,
-                -7.52
-              ],
-              [
-                44.06,
-                -7.42
-              ],
-              [
-                44.05,
-                -7.36
-              ],
-              [
-                44.02,
-                -7.25
-              ],
-              [
-                43.99,
-                -7.17
-              ],
-              [
-                43.95,
-                -7.1
-              ],
-              [
-                43.9,
-                -7.05
-              ],
-              [
-                43.88,
-                -7.01
-              ],
-              [
-                43.61,
-                -7.03
-              ],
-              [
-                43.55,
-                -7.03
-              ]
-            ]
-          ]
-        }
-      ]
-    },
-    {
       "id": "2.49.0.0.724.0.ES.20261218180136.713601COCO19051797616896",
       "sender": "http://www.aemet.es",
       "sent": "2026-12-18T18:01:36+00:00",
@@ -18624,22 +17691,22 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261219013402.750102VIRM19061797644042",
+      "id": "2.49.0.0.724.0.ES.20261219021144.750102VIRM19061797646304",
       "sender": "http://www.aemet.es",
-      "sent": "2026-12-19T01:34:02+00:00",
+      "sent": "2026-12-19T02:11:44+00:00",
       "status": "Actual",
-      "messageType": "Alert",
+      "messageType": "Update",
       "language": "es-ES",
       "event": "Aviso de vientos de nivel amarillo",
       "urgency": "Immediate",
       "severity": "Moderate",
       "certainty": "Likely",
-      "effective": "2026-12-19T02:34:02+01:00",
-      "onset": "2026-12-19T02:00:00+01:00",
+      "effective": "2026-12-19T03:11:44+01:00",
+      "onset": "2026-12-19T03:00:00+01:00",
       "expires": "2026-12-19T06:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de vientos de nivel amarillo. Llanada alavesa",
-      "description": "Rachas máximas: 70 km/h.",
+      "description": "Rachas máximas: 70 km/h. Viento de componente sur suroeste.",
       "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
       "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
       "level": "amarillo",
