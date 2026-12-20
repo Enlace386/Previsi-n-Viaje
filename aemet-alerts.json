@@ -1,8 +1,8 @@
 {
   "source": "AEMET OpenData",
-  "generatedAt": "2026-12-20T18:59:38.961090+00:00",
+  "generatedAt": "2026-12-20T22:09:19.784830+00:00",
   "status": "ok",
-  "count": 410,
+  "count": 412,
   "alerts": [
     {
       "id": "2.49.0.0.724.0.ES.20261220094130.663901COCO20191797759690",
@@ -4908,6 +4908,151 @@
               [
                 40.2,
                 2.74
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.49.0.0.724.0.ES.20261220190323.633301COCO21051797793403",
+      "sender": "http://www.aemet.es",
+      "sent": "2026-12-20T19:03:23+00:00",
+      "status": "Actual",
+      "messageType": "Alert",
+      "language": "es-ES",
+      "event": "Aviso de costeros de nivel naranja",
+      "urgency": "Immediate",
+      "severity": "Severe",
+      "certainty": "Likely",
+      "effective": "2026-12-20T20:03:23+01:00",
+      "onset": "2026-12-20T20:00:00+01:00",
+      "expires": "2026-12-21T05:59:59+01:00",
+      "senderName": "AEMET. Agencia Estatal de Meteorología",
+      "headline": "Aviso de costeros de nivel naranja. Costa - Litoral occidental asturiano",
+      "description": "Mar combinada del noroeste de 5 a 8 m, disminuyendo. Viento del noroeste de 50 a 61 km/h (fuerza 7).",
+      "instruction": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
+      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
+      "level": "naranja",
+      "phenomenon": null,
+      "probability": {
+        "min": 70,
+        "max": 70,
+        "text": "mayor 70%"
+      },
+      "areas": [
+        {
+          "name": "Costa - Litoral occidental asturiano",
+          "zoneCode": "633301C",
+          "polygons": [
+            [
+              [
+                43.59,
+                -5.94
+              ],
+              [
+                43.58,
+                -5.96
+              ],
+              [
+                43.59,
+                -6.03
+              ],
+              [
+                43.57,
+                -6.06
+              ],
+              [
+                43.56,
+                -6.12
+              ],
+              [
+                43.57,
+                -6.19
+              ],
+              [
+                43.59,
+                -6.21
+              ],
+              [
+                43.55,
+                -6.35
+              ],
+              [
+                43.56,
+                -6.4
+              ],
+              [
+                43.55,
+                -6.54
+              ],
+              [
+                43.57,
+                -6.64
+              ],
+              [
+                43.56,
+                -6.68
+              ],
+              [
+                43.56,
+                -6.82
+              ],
+              [
+                43.57,
+                -6.91
+              ],
+              [
+                43.54,
+                -7.03
+              ],
+              [
+                43.55,
+                -7.03
+              ],
+              [
+                43.61,
+                -7.03
+              ],
+              [
+                43.88,
+                -7.01
+              ],
+              [
+                43.88,
+                -6.47
+              ],
+              [
+                43.91,
+                -6.39
+              ],
+              [
+                43.93,
+                -6.31
+              ],
+              [
+                43.93,
+                -6.23
+              ],
+              [
+                43.92,
+                -6.15
+              ],
+              [
+                43.96,
+                -6.08
+              ],
+              [
+                43.99,
+                -5.97
+              ],
+              [
+                43.6,
+                -5.95
+              ],
+              [
+                43.59,
+                -5.94
               ]
             ]
           ]
@@ -25083,6 +25228,187 @@
       ]
     },
     {
+      "id": "2.49.0.0.724.0.ES.20261220184509.743103NENV21111797792309",
+      "sender": "http://www.aemet.es",
+      "sent": "2026-12-20T18:45:09+00:00",
+      "status": "Actual",
+      "messageType": "Update",
+      "language": "es-ES",
+      "event": "Aviso de nevadas de nivel amarillo",
+      "urgency": "Immediate",
+      "severity": "Moderate",
+      "certainty": "Likely",
+      "effective": "2026-12-20T19:45:09+01:00",
+      "onset": "2026-12-20T19:00:00+01:00",
+      "expires": "2026-12-21T11:59:59+01:00",
+      "senderName": "AEMET. Agencia Estatal de Meteorología",
+      "headline": "Aviso de nevadas de nivel amarillo. Pirineo navarro",
+      "description": "Acumulación de nieve en 24 horas: 10 cm. Cota de nieve a 900 m. Esta acumulación se espera por encima de 1000-1200 m. En todo el período se pueden acumular hasta 30 cm.",
+      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
+      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
+      "level": "amarillo",
+      "phenomenon": null,
+      "probability": {
+        "min": 40,
+        "max": 70,
+        "text": "40%-70%"
+      },
+      "areas": [
+        {
+          "name": "Pirineo navarro",
+          "zoneCode": "743103",
+          "polygons": [
+            [
+              [
+                43.04,
+                -1.55
+              ],
+              [
+                43.06,
+                -1.5
+              ],
+              [
+                43.03,
+                -1.47
+              ],
+              [
+                43.05,
+                -1.45
+              ],
+              [
+                43.03,
+                -1.35
+              ],
+              [
+                43.09,
+                -1.34
+              ],
+              [
+                43.04,
+                -1.25
+              ],
+              [
+                43.06,
+                -1.23
+              ],
+              [
+                43.01,
+                -1.13
+              ],
+              [
+                42.99,
+                -1.01
+              ],
+              [
+                42.95,
+                -0.94
+              ],
+              [
+                42.95,
+                -0.81
+              ],
+              [
+                42.97,
+                -0.75
+              ],
+              [
+                42.92,
+                -0.73
+              ],
+              [
+                42.92,
+                -0.78
+              ],
+              [
+                42.9,
+                -0.82
+              ],
+              [
+                42.88,
+                -0.81
+              ],
+              [
+                42.85,
+                -0.86
+              ],
+              [
+                42.79,
+                -0.85
+              ],
+              [
+                42.74,
+                -0.9
+              ],
+              [
+                42.71,
+                -0.95
+              ],
+              [
+                42.7,
+                -1.03
+              ],
+              [
+                42.76,
+                -1.05
+              ],
+              [
+                42.78,
+                -1.13
+              ],
+              [
+                42.81,
+                -1.16
+              ],
+              [
+                42.83,
+                -1.16
+              ],
+              [
+                42.87,
+                -1.2
+              ],
+              [
+                42.87,
+                -1.23
+              ],
+              [
+                42.81,
+                -1.28
+              ],
+              [
+                42.83,
+                -1.34
+              ],
+              [
+                42.84,
+                -1.4
+              ],
+              [
+                42.87,
+                -1.42
+              ],
+              [
+                42.88,
+                -1.48
+              ],
+              [
+                42.84,
+                -1.59
+              ],
+              [
+                42.95,
+                -1.56
+              ],
+              [
+                43.04,
+                -1.55
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
       "id": "2.49.0.0.724.0.ES.20261220071042.610401VIRM20231797750642",
       "sender": "http://www.aemet.es",
       "sent": "2026-12-20T07:10:42+00:00",
@@ -25553,187 +25879,6 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261220184509.743103NENV21111797792309",
-      "sender": "http://www.aemet.es",
-      "sent": "2026-12-20T18:45:09+00:00",
-      "status": "Actual",
-      "messageType": "Update",
-      "language": "es-ES",
-      "event": "Aviso de nevadas de nivel amarillo",
-      "urgency": "Immediate",
-      "severity": "Moderate",
-      "certainty": "Likely",
-      "effective": "2026-12-20T19:45:09+01:00",
-      "onset": "2026-12-20T19:00:00+01:00",
-      "expires": "2026-12-21T11:59:59+01:00",
-      "senderName": "AEMET. Agencia Estatal de Meteorología",
-      "headline": "Aviso de nevadas de nivel amarillo. Pirineo navarro",
-      "description": "Acumulación de nieve en 24 horas: 10 cm. Cota de nieve a 900 m. Esta acumulación se espera por encima de 1000-1200 m. En todo el período se pueden acumular hasta 30 cm.",
-      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-      "level": "amarillo",
-      "phenomenon": null,
-      "probability": {
-        "min": 40,
-        "max": 70,
-        "text": "40%-70%"
-      },
-      "areas": [
-        {
-          "name": "Pirineo navarro",
-          "zoneCode": "743103",
-          "polygons": [
-            [
-              [
-                43.04,
-                -1.55
-              ],
-              [
-                43.06,
-                -1.5
-              ],
-              [
-                43.03,
-                -1.47
-              ],
-              [
-                43.05,
-                -1.45
-              ],
-              [
-                43.03,
-                -1.35
-              ],
-              [
-                43.09,
-                -1.34
-              ],
-              [
-                43.04,
-                -1.25
-              ],
-              [
-                43.06,
-                -1.23
-              ],
-              [
-                43.01,
-                -1.13
-              ],
-              [
-                42.99,
-                -1.01
-              ],
-              [
-                42.95,
-                -0.94
-              ],
-              [
-                42.95,
-                -0.81
-              ],
-              [
-                42.97,
-                -0.75
-              ],
-              [
-                42.92,
-                -0.73
-              ],
-              [
-                42.92,
-                -0.78
-              ],
-              [
-                42.9,
-                -0.82
-              ],
-              [
-                42.88,
-                -0.81
-              ],
-              [
-                42.85,
-                -0.86
-              ],
-              [
-                42.79,
-                -0.85
-              ],
-              [
-                42.74,
-                -0.9
-              ],
-              [
-                42.71,
-                -0.95
-              ],
-              [
-                42.7,
-                -1.03
-              ],
-              [
-                42.76,
-                -1.05
-              ],
-              [
-                42.78,
-                -1.13
-              ],
-              [
-                42.81,
-                -1.16
-              ],
-              [
-                42.83,
-                -1.16
-              ],
-              [
-                42.87,
-                -1.2
-              ],
-              [
-                42.87,
-                -1.23
-              ],
-              [
-                42.81,
-                -1.28
-              ],
-              [
-                42.83,
-                -1.34
-              ],
-              [
-                42.84,
-                -1.4
-              ],
-              [
-                42.87,
-                -1.42
-              ],
-              [
-                42.88,
-                -1.48
-              ],
-              [
-                42.84,
-                -1.59
-              ],
-              [
-                42.95,
-                -1.56
-              ],
-              [
-                43.04,
-                -1.55
-              ]
-            ]
-          ]
-        }
-      ]
-    },
-    {
       "id": "2.49.0.0.724.0.ES.20261220102655.645301VIRM21041797762415",
       "sender": "http://www.aemet.es",
       "sent": "2026-12-20T10:26:55+00:00",
@@ -25905,22 +26050,191 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261220093329.771202COCO21091797759209",
+      "id": "2.49.0.0.724.0.ES.20261220192505.770301VIRM21071797794705",
       "sender": "http://www.aemet.es",
-      "sent": "2026-12-20T09:33:29+00:00",
+      "sent": "2026-12-20T19:25:05+00:00",
+      "status": "Actual",
+      "messageType": "Update",
+      "language": "es-ES",
+      "event": "Aviso de vientos de nivel amarillo",
+      "urgency": "Immediate",
+      "severity": "Moderate",
+      "certainty": "Likely",
+      "effective": "2026-12-20T20:25:05+01:00",
+      "onset": "2026-12-20T20:00:00+01:00",
+      "expires": "2026-12-21T07:59:59+01:00",
+      "senderName": "AEMET. Agencia Estatal de Meteorología",
+      "headline": "Aviso de vientos de nivel amarillo. Litoral norte de Alicante",
+      "description": "Rachas máximas: 70 km/h. Viento del oeste y noroeste.",
+      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
+      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
+      "level": "amarillo",
+      "phenomenon": null,
+      "probability": {
+        "min": 40,
+        "max": 70,
+        "text": "40%-70%"
+      },
+      "areas": [
+        {
+          "name": "Litoral norte de Alicante",
+          "zoneCode": "770301",
+          "polygons": [
+            [
+              [
+                38.88,
+                -0.3
+              ],
+              [
+                38.86,
+                -0.26
+              ],
+              [
+                38.86,
+                -0.15
+              ],
+              [
+                38.89,
+                -0.07
+              ],
+              [
+                38.89,
+                -0.04
+              ],
+              [
+                38.87,
+                -0.01
+              ],
+              [
+                38.85,
+                0.09
+              ],
+              [
+                38.81,
+                0.17
+              ],
+              [
+                38.77,
+                0.2
+              ],
+              [
+                38.76,
+                0.22
+              ],
+              [
+                38.73,
+                0.2
+              ],
+              [
+                38.64,
+                0.07
+              ],
+              [
+                38.63,
+                0.03
+              ],
+              [
+                38.63,
+                -0.02
+              ],
+              [
+                38.58,
+                -0.06
+              ],
+              [
+                38.62,
+                -0.08
+              ],
+              [
+                38.65,
+                -0.16
+              ],
+              [
+                38.61,
+                -0.19
+              ],
+              [
+                38.61,
+                -0.21
+              ],
+              [
+                38.59,
+                -0.27
+              ],
+              [
+                38.62,
+                -0.33
+              ],
+              [
+                38.65,
+                -0.33
+              ],
+              [
+                38.7,
+                -0.36
+              ],
+              [
+                38.69,
+                -0.44
+              ],
+              [
+                38.74,
+                -0.51
+              ],
+              [
+                38.77,
+                -0.53
+              ],
+              [
+                38.76,
+                -0.56
+              ],
+              [
+                38.8,
+                -0.59
+              ],
+              [
+                38.81,
+                -0.53
+              ],
+              [
+                38.8,
+                -0.47
+              ],
+              [
+                38.83,
+                -0.43
+              ],
+              [
+                38.83,
+                -0.38
+              ],
+              [
+                38.88,
+                -0.3
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.49.0.0.724.0.ES.20261220192505.771202COCO21091797794705",
+      "sender": "http://www.aemet.es",
+      "sent": "2026-12-20T19:25:05+00:00",
       "status": "Actual",
       "messageType": "Update",
       "language": "es-ES",
       "event": "Aviso de costeros de nivel amarillo",
-      "urgency": "Future",
+      "urgency": "Immediate",
       "severity": "Moderate",
       "certainty": "Likely",
-      "effective": "2026-12-20T10:33:29+01:00",
+      "effective": "2026-12-20T20:25:05+01:00",
       "onset": "2026-12-20T20:00:00+01:00",
       "expires": "2026-12-21T09:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de costeros de nivel amarillo. Costa - Litoral norte de Castellón",
-      "description": "Viento del noroeste de 50 a 60 km/h (fuerza 7).",
+      "description": "Viento del oeste y noroeste de 50 a 60 km(h (fuerza 7).",
       "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
       "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
       "level": "amarillo",
@@ -27133,175 +27447,6 @@
               [
                 28.34,
                 -16.36
-              ]
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2.49.0.0.724.0.ES.20261220175439.770301VIRM21071797789279",
-      "sender": "http://www.aemet.es",
-      "sent": "2026-12-20T17:54:39+00:00",
-      "status": "Actual",
-      "messageType": "Alert",
-      "language": "es-ES",
-      "event": "Aviso de vientos de nivel amarillo",
-      "urgency": "Future",
-      "severity": "Moderate",
-      "certainty": "Likely",
-      "effective": "2026-12-20T18:54:39+01:00",
-      "onset": "2026-12-21T00:00:00+01:00",
-      "expires": "2026-12-21T07:59:59+01:00",
-      "senderName": "AEMET. Agencia Estatal de Meteorología",
-      "headline": "Aviso de vientos de nivel amarillo. Litoral norte de Alicante",
-      "description": "Rachas máximas: 70 km/h. Viento del oeste y noroeste.",
-      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-      "level": "amarillo",
-      "phenomenon": null,
-      "probability": {
-        "min": 40,
-        "max": 70,
-        "text": "40%-70%"
-      },
-      "areas": [
-        {
-          "name": "Litoral norte de Alicante",
-          "zoneCode": "770301",
-          "polygons": [
-            [
-              [
-                38.88,
-                -0.3
-              ],
-              [
-                38.86,
-                -0.26
-              ],
-              [
-                38.86,
-                -0.15
-              ],
-              [
-                38.89,
-                -0.07
-              ],
-              [
-                38.89,
-                -0.04
-              ],
-              [
-                38.87,
-                -0.01
-              ],
-              [
-                38.85,
-                0.09
-              ],
-              [
-                38.81,
-                0.17
-              ],
-              [
-                38.77,
-                0.2
-              ],
-              [
-                38.76,
-                0.22
-              ],
-              [
-                38.73,
-                0.2
-              ],
-              [
-                38.64,
-                0.07
-              ],
-              [
-                38.63,
-                0.03
-              ],
-              [
-                38.63,
-                -0.02
-              ],
-              [
-                38.58,
-                -0.06
-              ],
-              [
-                38.62,
-                -0.08
-              ],
-              [
-                38.65,
-                -0.16
-              ],
-              [
-                38.61,
-                -0.19
-              ],
-              [
-                38.61,
-                -0.21
-              ],
-              [
-                38.59,
-                -0.27
-              ],
-              [
-                38.62,
-                -0.33
-              ],
-              [
-                38.65,
-                -0.33
-              ],
-              [
-                38.7,
-                -0.36
-              ],
-              [
-                38.69,
-                -0.44
-              ],
-              [
-                38.74,
-                -0.51
-              ],
-              [
-                38.77,
-                -0.53
-              ],
-              [
-                38.76,
-                -0.56
-              ],
-              [
-                38.8,
-                -0.59
-              ],
-              [
-                38.81,
-                -0.53
-              ],
-              [
-                38.8,
-                -0.47
-              ],
-              [
-                38.83,
-                -0.43
-              ],
-              [
-                38.83,
-                -0.38
-              ],
-              [
-                38.88,
-                -0.3
               ]
             ]
           ]
@@ -29066,6 +29211,151 @@
               [
                 41.96,
                 -8.88
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.49.0.0.724.0.ES.20261220190323.633301COCO21231797793403",
+      "sender": "http://www.aemet.es",
+      "sent": "2026-12-20T19:03:23+00:00",
+      "status": "Actual",
+      "messageType": "Alert",
+      "language": "es-ES",
+      "event": "Aviso de costeros de nivel amarillo",
+      "urgency": "Future",
+      "severity": "Moderate",
+      "certainty": "Likely",
+      "effective": "2026-12-20T20:03:23+01:00",
+      "onset": "2026-12-21T06:00:00+01:00",
+      "expires": "2026-12-21T23:59:59+01:00",
+      "senderName": "AEMET. Agencia Estatal de Meteorología",
+      "headline": "Aviso de costeros de nivel amarillo. Costa - Litoral occidental asturiano",
+      "description": "Mar combinada del noroeste de 4 a 5 m mar adentro. Localmente viento del oeste de 50 a 61 km/h (fuerza 7), ocasionalmente de 62 a 74 km/h (fuerza 8) desde la tarde.",
+      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
+      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
+      "level": "amarillo",
+      "phenomenon": null,
+      "probability": {
+        "min": 40,
+        "max": 70,
+        "text": "40%-70%"
+      },
+      "areas": [
+        {
+          "name": "Costa - Litoral occidental asturiano",
+          "zoneCode": "633301C",
+          "polygons": [
+            [
+              [
+                43.59,
+                -5.94
+              ],
+              [
+                43.58,
+                -5.96
+              ],
+              [
+                43.59,
+                -6.03
+              ],
+              [
+                43.57,
+                -6.06
+              ],
+              [
+                43.56,
+                -6.12
+              ],
+              [
+                43.57,
+                -6.19
+              ],
+              [
+                43.59,
+                -6.21
+              ],
+              [
+                43.55,
+                -6.35
+              ],
+              [
+                43.56,
+                -6.4
+              ],
+              [
+                43.55,
+                -6.54
+              ],
+              [
+                43.57,
+                -6.64
+              ],
+              [
+                43.56,
+                -6.68
+              ],
+              [
+                43.56,
+                -6.82
+              ],
+              [
+                43.57,
+                -6.91
+              ],
+              [
+                43.54,
+                -7.03
+              ],
+              [
+                43.55,
+                -7.03
+              ],
+              [
+                43.61,
+                -7.03
+              ],
+              [
+                43.88,
+                -7.01
+              ],
+              [
+                43.88,
+                -6.47
+              ],
+              [
+                43.91,
+                -6.39
+              ],
+              [
+                43.93,
+                -6.31
+              ],
+              [
+                43.93,
+                -6.23
+              ],
+              [
+                43.92,
+                -6.15
+              ],
+              [
+                43.96,
+                -6.08
+              ],
+              [
+                43.99,
+                -5.97
+              ],
+              [
+                43.6,
+                -5.95
+              ],
+              [
+                43.59,
+                -5.94
               ]
             ]
           ]
