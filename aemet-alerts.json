@@ -1,8 +1,8 @@
 {
   "source": "AEMET OpenData",
-  "generatedAt": "2026-12-26T16:42:34.798228+00:00",
+  "generatedAt": "2026-12-26T20:33:29.348665+00:00",
   "status": "ok",
-  "count": 240,
+  "count": 223,
   "alerts": [
     {
       "id": "2.49.0.0.724.0.ES.20261226101450.771201VIRM27171798280090",
@@ -942,765 +942,22 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261225172235.659001VSVI26151798219355",
+      "id": "2.49.0.0.724.0.ES.20261226180202.659302VIRM27081798308122",
       "sender": "http://www.aemet.es",
-      "sent": "2026-12-25T17:22:35+00:00",
+      "sent": "2026-12-26T18:02:02+00:00",
       "status": "Actual",
       "messageType": "Update",
       "language": "es-ES",
-      "event": "Aviso de polvo en suspensión de nivel amarillo",
-      "urgency": "Immediate",
+      "event": "Aviso de vientos de nivel amarillo",
+      "urgency": "Expected",
       "severity": "Moderate",
       "certainty": "Likely",
-      "effective": "2026-12-25T17:22:35+00:00",
-      "onset": "2026-12-25T17:00:00+00:00",
-      "expires": "2026-12-26T14:59:59+00:00",
+      "effective": "2026-12-26T18:02:02+00:00",
+      "onset": "2026-12-26T19:00:00+00:00",
+      "expires": "2026-12-27T07:59:59+00:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
-      "headline": "Aviso de polvo en suspensión de nivel amarillo. Norte de Gran Canaria",
-      "description": "Visibilidad: 3000 m.",
-      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-      "level": "amarillo",
-      "phenomenon": null,
-      "probability": {
-        "min": 40,
-        "max": 70,
-        "text": "40%-70%"
-      },
-      "areas": [
-        {
-          "name": "Norte de Gran Canaria",
-          "zoneCode": "659001",
-          "polygons": [
-            [
-              [
-                28.05,
-                -15.74
-              ],
-              [
-                28.09,
-                -15.71
-              ],
-              [
-                28.16,
-                -15.7
-              ],
-              [
-                28.17,
-                -15.63
-              ],
-              [
-                28.15,
-                -15.61
-              ],
-              [
-                28.14,
-                -15.54
-              ],
-              [
-                28.15,
-                -15.52
-              ],
-              [
-                28.13,
-                -15.48
-              ],
-              [
-                28.13,
-                -15.43
-              ],
-              [
-                28.1,
-                -15.41
-              ],
-              [
-                28.06,
-                -15.42
-              ],
-              [
-                28.04,
-                -15.41
-              ],
-              [
-                28.03,
-                -15.39
-              ],
-              [
-                28.04,
-                -15.42
-              ],
-              [
-                28.01,
-                -15.51
-              ],
-              [
-                28.04,
-                -15.54
-              ],
-              [
-                28.01,
-                -15.6
-              ],
-              [
-                28.02,
-                -15.61
-              ],
-              [
-                28.04,
-                -15.65
-              ],
-              [
-                28.05,
-                -15.69
-              ],
-              [
-                28.03,
-                -15.72
-              ],
-              [
-                28.05,
-                -15.74
-              ]
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2.49.0.0.724.0.ES.20261225172235.659003VSVI26151798219355",
-      "sender": "http://www.aemet.es",
-      "sent": "2026-12-25T17:22:35+00:00",
-      "status": "Actual",
-      "messageType": "Update",
-      "language": "es-ES",
-      "event": "Aviso de polvo en suspensión de nivel amarillo",
-      "urgency": "Immediate",
-      "severity": "Moderate",
-      "certainty": "Likely",
-      "effective": "2026-12-25T17:22:35+00:00",
-      "onset": "2026-12-25T17:00:00+00:00",
-      "expires": "2026-12-26T14:59:59+00:00",
-      "senderName": "AEMET. Agencia Estatal de Meteorología",
-      "headline": "Aviso de polvo en suspensión de nivel amarillo. Cumbres de Gran Canaria",
-      "description": "Visibilidad: 3000 m.",
-      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-      "level": "amarillo",
-      "phenomenon": null,
-      "probability": {
-        "min": 40,
-        "max": 70,
-        "text": "40%-70%"
-      },
-      "areas": [
-        {
-          "name": "Cumbres de Gran Canaria",
-          "zoneCode": "659003",
-          "polygons": [
-            [
-              [
-                28.02,
-                -15.61
-              ],
-              [
-                28.01,
-                -15.6
-              ],
-              [
-                28.04,
-                -15.54
-              ],
-              [
-                28.01,
-                -15.51
-              ],
-              [
-                27.99,
-                -15.55
-              ],
-              [
-                27.96,
-                -15.55
-              ],
-              [
-                27.95,
-                -15.59
-              ],
-              [
-                27.97,
-                -15.6
-              ],
-              [
-                27.92,
-                -15.65
-              ],
-              [
-                27.92,
-                -15.69
-              ],
-              [
-                27.96,
-                -15.75
-              ],
-              [
-                27.99,
-                -15.71
-              ],
-              [
-                28.0,
-                -15.64
-              ],
-              [
-                28.02,
-                -15.61
-              ]
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2.49.0.0.724.0.ES.20261225172235.659004VSVI26151798219355",
-      "sender": "http://www.aemet.es",
-      "sent": "2026-12-25T17:22:35+00:00",
-      "status": "Actual",
-      "messageType": "Update",
-      "language": "es-ES",
-      "event": "Aviso de polvo en suspensión de nivel amarillo",
-      "urgency": "Immediate",
-      "severity": "Moderate",
-      "certainty": "Likely",
-      "effective": "2026-12-25T17:22:35+00:00",
-      "onset": "2026-12-25T17:00:00+00:00",
-      "expires": "2026-12-26T14:59:59+00:00",
-      "senderName": "AEMET. Agencia Estatal de Meteorología",
-      "headline": "Aviso de polvo en suspensión de nivel amarillo. Este, sur y oeste de Gran Canaria",
-      "description": "Visibilidad: 3000 m.",
-      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-      "level": "amarillo",
-      "phenomenon": null,
-      "probability": {
-        "min": 40,
-        "max": 70,
-        "text": "40%-70%"
-      },
-      "areas": [
-        {
-          "name": "Este, sur y oeste de Gran Canaria",
-          "zoneCode": "659004",
-          "polygons": [
-            [
-              [
-                28.05,
-                -15.74
-              ],
-              [
-                28.03,
-                -15.72
-              ],
-              [
-                28.05,
-                -15.69
-              ],
-              [
-                28.04,
-                -15.65
-              ],
-              [
-                28.02,
-                -15.61
-              ],
-              [
-                28.0,
-                -15.64
-              ],
-              [
-                27.99,
-                -15.71
-              ],
-              [
-                27.96,
-                -15.75
-              ],
-              [
-                27.92,
-                -15.69
-              ],
-              [
-                27.92,
-                -15.65
-              ],
-              [
-                27.97,
-                -15.6
-              ],
-              [
-                27.95,
-                -15.59
-              ],
-              [
-                27.96,
-                -15.55
-              ],
-              [
-                27.99,
-                -15.55
-              ],
-              [
-                28.01,
-                -15.51
-              ],
-              [
-                28.04,
-                -15.42
-              ],
-              [
-                28.03,
-                -15.39
-              ],
-              [
-                27.99,
-                -15.37
-              ],
-              [
-                27.97,
-                -15.38
-              ],
-              [
-                27.89,
-                -15.39
-              ],
-              [
-                27.86,
-                -15.38
-              ],
-              [
-                27.85,
-                -15.41
-              ],
-              [
-                27.81,
-                -15.42
-              ],
-              [
-                27.79,
-                -15.49
-              ],
-              [
-                27.76,
-                -15.56
-              ],
-              [
-                27.73,
-                -15.6
-              ],
-              [
-                27.75,
-                -15.67
-              ],
-              [
-                27.83,
-                -15.79
-              ],
-              [
-                27.91,
-                -15.83
-              ],
-              [
-                27.97,
-                -15.83
-              ],
-              [
-                28.02,
-                -15.81
-              ],
-              [
-                28.02,
-                -15.79
-              ],
-              [
-                28.05,
-                -15.74
-              ]
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2.49.0.0.724.0.ES.20261225172235.659101VSVI26121798219355",
-      "sender": "http://www.aemet.es",
-      "sent": "2026-12-25T17:22:35+00:00",
-      "status": "Actual",
-      "messageType": "Update",
-      "language": "es-ES",
-      "event": "Aviso de polvo en suspensión de nivel amarillo",
-      "urgency": "Immediate",
-      "severity": "Moderate",
-      "certainty": "Likely",
-      "effective": "2026-12-25T17:22:35+00:00",
-      "onset": "2026-12-25T17:00:00+00:00",
-      "expires": "2026-12-26T11:59:59+00:00",
-      "senderName": "AEMET. Agencia Estatal de Meteorología",
-      "headline": "Aviso de polvo en suspensión de nivel amarillo. Lanzarote",
-      "description": "Visibilidad: 3000 m. Es probable que las concentraciones de aerosoles en superficie sean significativas.",
-      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-      "level": "amarillo",
-      "phenomenon": null,
-      "probability": {
-        "min": 40,
-        "max": 70,
-        "text": "40%-70%"
-      },
-      "areas": [
-        {
-          "name": "Lanzarote",
-          "zoneCode": "659101",
-          "polygons": [
-            [
-              [
-                28.85,
-                -13.87
-              ],
-              [
-                28.89,
-                -13.88
-              ],
-              [
-                28.89,
-                -13.86
-              ],
-              [
-                28.94,
-                -13.83
-              ],
-              [
-                29.01,
-                -13.83
-              ],
-              [
-                29.03,
-                -13.81
-              ],
-              [
-                29.08,
-                -13.75
-              ],
-              [
-                29.09,
-                -13.69
-              ],
-              [
-                29.12,
-                -13.66
-              ],
-              [
-                29.12,
-                -13.63
-              ],
-              [
-                29.14,
-                -13.6
-              ],
-              [
-                29.11,
-                -13.56
-              ],
-              [
-                29.14,
-                -13.52
-              ],
-              [
-                29.17,
-                -13.52
-              ],
-              [
-                29.22,
-                -13.49
-              ],
-              [
-                29.23,
-                -13.45
-              ],
-              [
-                29.2,
-                -13.42
-              ],
-              [
-                29.15,
-                -13.43
-              ],
-              [
-                29.13,
-                -13.46
-              ],
-              [
-                29.09,
-                -13.45
-              ],
-              [
-                29.0,
-                -13.48
-              ],
-              [
-                28.96,
-                -13.54
-              ],
-              [
-                28.95,
-                -13.6
-              ],
-              [
-                28.92,
-                -13.64
-              ],
-              [
-                28.92,
-                -13.67
-              ],
-              [
-                28.9,
-                -13.74
-              ],
-              [
-                28.84,
-                -13.78
-              ],
-              [
-                28.86,
-                -13.8
-              ],
-              [
-                28.85,
-                -13.87
-              ]
-            ],
-            [
-              [
-                29.22,
-                -13.53
-              ],
-              [
-                29.27,
-                -13.52
-              ],
-              [
-                29.28,
-                -13.48
-              ],
-              [
-                29.23,
-                -13.5
-              ],
-              [
-                29.22,
-                -13.53
-              ]
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2.49.0.0.724.0.ES.20261225172235.659201VSVI26121798219355",
-      "sender": "http://www.aemet.es",
-      "sent": "2026-12-25T17:22:35+00:00",
-      "status": "Actual",
-      "messageType": "Update",
-      "language": "es-ES",
-      "event": "Aviso de polvo en suspensión de nivel amarillo",
-      "urgency": "Immediate",
-      "severity": "Moderate",
-      "certainty": "Likely",
-      "effective": "2026-12-25T17:22:35+00:00",
-      "onset": "2026-12-25T17:00:00+00:00",
-      "expires": "2026-12-26T11:59:59+00:00",
-      "senderName": "AEMET. Agencia Estatal de Meteorología",
-      "headline": "Aviso de polvo en suspensión de nivel amarillo. Fuerteventura",
-      "description": "Visibilidad: 3000 m. Es probable que las concentraciones de aerosoles en superficie sean significativas.",
-      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-      "level": "amarillo",
-      "phenomenon": null,
-      "probability": {
-        "min": 40,
-        "max": 70,
-        "text": "40%-70%"
-      },
-      "areas": [
-        {
-          "name": "Fuerteventura",
-          "zoneCode": "659201",
-          "polygons": [
-            [
-              [
-                28.06,
-                -14.51
-              ],
-              [
-                28.1,
-                -14.49
-              ],
-              [
-                28.1,
-                -14.45
-              ],
-              [
-                28.11,
-                -14.38
-              ],
-              [
-                28.13,
-                -14.33
-              ],
-              [
-                28.19,
-                -14.25
-              ],
-              [
-                28.22,
-                -14.21
-              ],
-              [
-                28.29,
-                -14.21
-              ],
-              [
-                28.33,
-                -14.2
-              ],
-              [
-                28.37,
-                -14.16
-              ],
-              [
-                28.43,
-                -14.15
-              ],
-              [
-                28.47,
-                -14.1
-              ],
-              [
-                28.55,
-                -14.06
-              ],
-              [
-                28.59,
-                -14.03
-              ],
-              [
-                28.61,
-                -14.04
-              ],
-              [
-                28.68,
-                -14.01
-              ],
-              [
-                28.71,
-                -14.02
-              ],
-              [
-                28.73,
-                -13.98
-              ],
-              [
-                28.76,
-                -13.88
-              ],
-              [
-                28.73,
-                -13.84
-              ],
-              [
-                28.69,
-                -13.83
-              ],
-              [
-                28.61,
-                -13.82
-              ],
-              [
-                28.52,
-                -13.83
-              ],
-              [
-                28.48,
-                -13.87
-              ],
-              [
-                28.41,
-                -13.85
-              ],
-              [
-                28.32,
-                -13.88
-              ],
-              [
-                28.28,
-                -13.9
-              ],
-              [
-                28.23,
-                -13.93
-              ],
-              [
-                28.23,
-                -13.99
-              ],
-              [
-                28.2,
-                -14.04
-              ],
-              [
-                28.16,
-                -14.22
-              ],
-              [
-                28.11,
-                -14.26
-              ],
-              [
-                28.05,
-                -14.32
-              ],
-              [
-                28.04,
-                -14.34
-              ],
-              [
-                28.08,
-                -14.48
-              ],
-              [
-                28.06,
-                -14.51
-              ]
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2.49.0.0.724.0.ES.20261225172235.659302VSVI26181798219355",
-      "sender": "http://www.aemet.es",
-      "sent": "2026-12-25T17:22:35+00:00",
-      "status": "Actual",
-      "messageType": "Update",
-      "language": "es-ES",
-      "event": "Aviso de polvo en suspensión de nivel amarillo",
-      "urgency": "Immediate",
-      "severity": "Moderate",
-      "certainty": "Likely",
-      "effective": "2026-12-25T17:22:35+00:00",
-      "onset": "2026-12-25T17:00:00+00:00",
-      "expires": "2026-12-26T17:59:59+00:00",
-      "senderName": "AEMET. Agencia Estatal de Meteorología",
-      "headline": "Aviso de polvo en suspensión de nivel amarillo. Cumbres de La Palma",
-      "description": "Visibilidad: 3000 m.",
+      "headline": "Aviso de vientos de nivel amarillo. Cumbres de La Palma",
+      "description": "Rachas máximas: 70 km/h. Rachas muy fuertes afectando a la zona de El Paso. No se descarta que alcancen ocasionalmente 90 km/h.",
       "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
       "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
       "level": "amarillo",
@@ -1770,1201 +1027,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261225172235.659303VSVI26181798219355",
+      "id": "2.49.0.0.724.0.ES.20261226172334.673402NINI27111798305814",
       "sender": "http://www.aemet.es",
-      "sent": "2026-12-25T17:22:35+00:00",
-      "status": "Actual",
-      "messageType": "Update",
-      "language": "es-ES",
-      "event": "Aviso de polvo en suspensión de nivel amarillo",
-      "urgency": "Immediate",
-      "severity": "Moderate",
-      "certainty": "Likely",
-      "effective": "2026-12-25T17:22:35+00:00",
-      "onset": "2026-12-25T17:00:00+00:00",
-      "expires": "2026-12-26T17:59:59+00:00",
-      "senderName": "AEMET. Agencia Estatal de Meteorología",
-      "headline": "Aviso de polvo en suspensión de nivel amarillo. Este de La Palma",
-      "description": "Visibilidad: 3000 m.",
-      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-      "level": "amarillo",
-      "phenomenon": null,
-      "probability": {
-        "min": 40,
-        "max": 70,
-        "text": "40%-70%"
-      },
-      "areas": [
-        {
-          "name": "Este de La Palma",
-          "zoneCode": "659303",
-          "polygons": [
-            [
-              [
-                28.56,
-                -17.84
-              ],
-              [
-                28.61,
-                -17.84
-              ],
-              [
-                28.64,
-                -17.82
-              ],
-              [
-                28.68,
-                -17.83
-              ],
-              [
-                28.7,
-                -17.84
-              ],
-              [
-                28.74,
-                -17.83
-              ],
-              [
-                28.76,
-                -17.86
-              ],
-              [
-                28.83,
-                -17.85
-              ],
-              [
-                28.84,
-                -17.78
-              ],
-              [
-                28.79,
-                -17.76
-              ],
-              [
-                28.73,
-                -17.72
-              ],
-              [
-                28.67,
-                -17.77
-              ],
-              [
-                28.62,
-                -17.75
-              ],
-              [
-                28.59,
-                -17.75
-              ],
-              [
-                28.52,
-                -17.79
-              ],
-              [
-                28.54,
-                -17.84
-              ],
-              [
-                28.56,
-                -17.84
-              ]
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2.49.0.0.724.0.ES.20261225172235.659304VSVI26181798219355",
-      "sender": "http://www.aemet.es",
-      "sent": "2026-12-25T17:22:35+00:00",
-      "status": "Actual",
-      "messageType": "Update",
-      "language": "es-ES",
-      "event": "Aviso de polvo en suspensión de nivel amarillo",
-      "urgency": "Immediate",
-      "severity": "Moderate",
-      "certainty": "Likely",
-      "effective": "2026-12-25T17:22:35+00:00",
-      "onset": "2026-12-25T17:00:00+00:00",
-      "expires": "2026-12-26T17:59:59+00:00",
-      "senderName": "AEMET. Agencia Estatal de Meteorología",
-      "headline": "Aviso de polvo en suspensión de nivel amarillo. Oeste de La Palma",
-      "description": "Visibilidad: 3000 m.",
-      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-      "level": "amarillo",
-      "phenomenon": null,
-      "probability": {
-        "min": 40,
-        "max": 70,
-        "text": "40%-70%"
-      },
-      "areas": [
-        {
-          "name": "Oeste de La Palma",
-          "zoneCode": "659304",
-          "polygons": [
-            [
-              [
-                28.83,
-                -17.85
-              ],
-              [
-                28.76,
-                -17.86
-              ],
-              [
-                28.74,
-                -17.9
-              ],
-              [
-                28.69,
-                -17.92
-              ],
-              [
-                28.59,
-                -17.88
-              ],
-              [
-                28.55,
-                -17.87
-              ],
-              [
-                28.56,
-                -17.84
-              ],
-              [
-                28.54,
-                -17.84
-              ],
-              [
-                28.52,
-                -17.79
-              ],
-              [
-                28.46,
-                -17.83
-              ],
-              [
-                28.46,
-                -17.85
-              ],
-              [
-                28.49,
-                -17.87
-              ],
-              [
-                28.55,
-                -17.88
-              ],
-              [
-                28.67,
-                -17.96
-              ],
-              [
-                28.73,
-                -17.98
-              ],
-              [
-                28.76,
-                -18.01
-              ],
-              [
-                28.78,
-                -18.0
-              ],
-              [
-                28.83,
-                -17.96
-              ],
-              [
-                28.85,
-                -17.92
-              ],
-              [
-                28.83,
-                -17.85
-              ]
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2.49.0.0.724.0.ES.20261225172235.659401VSVI26181798219355",
-      "sender": "http://www.aemet.es",
-      "sent": "2026-12-25T17:22:35+00:00",
-      "status": "Actual",
-      "messageType": "Update",
-      "language": "es-ES",
-      "event": "Aviso de polvo en suspensión de nivel amarillo",
-      "urgency": "Immediate",
-      "severity": "Moderate",
-      "certainty": "Likely",
-      "effective": "2026-12-25T17:22:35+00:00",
-      "onset": "2026-12-25T17:00:00+00:00",
-      "expires": "2026-12-26T17:59:59+00:00",
-      "senderName": "AEMET. Agencia Estatal de Meteorología",
-      "headline": "Aviso de polvo en suspensión de nivel amarillo. La Gomera",
-      "description": "Visibilidad: 3000 m.",
-      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-      "level": "amarillo",
-      "phenomenon": null,
-      "probability": {
-        "min": 40,
-        "max": 70,
-        "text": "40%-70%"
-      },
-      "areas": [
-        {
-          "name": "La Gomera",
-          "zoneCode": "659401",
-          "polygons": [
-            [
-              [
-                28.15,
-                -17.34
-              ],
-              [
-                28.2,
-                -17.31
-              ],
-              [
-                28.22,
-                -17.27
-              ],
-              [
-                28.2,
-                -17.24
-              ],
-              [
-                28.2,
-                -17.19
-              ],
-              [
-                28.18,
-                -17.17
-              ],
-              [
-                28.15,
-                -17.12
-              ],
-              [
-                28.09,
-                -17.1
-              ],
-              [
-                28.03,
-                -17.18
-              ],
-              [
-                28.02,
-                -17.24
-              ],
-              [
-                28.05,
-                -17.31
-              ],
-              [
-                28.1,
-                -17.35
-              ],
-              [
-                28.15,
-                -17.34
-              ]
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2.49.0.0.724.0.ES.20261225172235.659501VSVI26181798219355",
-      "sender": "http://www.aemet.es",
-      "sent": "2026-12-25T17:22:35+00:00",
-      "status": "Actual",
-      "messageType": "Update",
-      "language": "es-ES",
-      "event": "Aviso de polvo en suspensión de nivel amarillo",
-      "urgency": "Immediate",
-      "severity": "Moderate",
-      "certainty": "Likely",
-      "effective": "2026-12-25T17:22:35+00:00",
-      "onset": "2026-12-25T17:00:00+00:00",
-      "expires": "2026-12-26T17:59:59+00:00",
-      "senderName": "AEMET. Agencia Estatal de Meteorología",
-      "headline": "Aviso de polvo en suspensión de nivel amarillo. El Hierro",
-      "description": "Visibilidad: 3000 m.",
-      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-      "level": "amarillo",
-      "phenomenon": null,
-      "probability": {
-        "min": 40,
-        "max": 70,
-        "text": "40%-70%"
-      },
-      "areas": [
-        {
-          "name": "El Hierro",
-          "zoneCode": "659501",
-          "polygons": [
-            [
-              [
-                27.69,
-                -18.05
-              ],
-              [
-                27.71,
-                -18.16
-              ],
-              [
-                27.75,
-                -18.15
-              ],
-              [
-                27.77,
-                -18.13
-              ],
-              [
-                27.75,
-                -18.07
-              ],
-              [
-                27.76,
-                -18.03
-              ],
-              [
-                27.8,
-                -17.99
-              ],
-              [
-                27.84,
-                -17.96
-              ],
-              [
-                27.85,
-                -17.92
-              ],
-              [
-                27.8,
-                -17.88
-              ],
-              [
-                27.78,
-                -17.9
-              ],
-              [
-                27.73,
-                -17.93
-              ],
-              [
-                27.72,
-                -17.96
-              ],
-              [
-                27.65,
-                -17.97
-              ],
-              [
-                27.65,
-                -18.01
-              ],
-              [
-                27.69,
-                -18.05
-              ]
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2.49.0.0.724.0.ES.20261225172235.659601VSVI26151798219355",
-      "sender": "http://www.aemet.es",
-      "sent": "2026-12-25T17:22:35+00:00",
-      "status": "Actual",
-      "messageType": "Update",
-      "language": "es-ES",
-      "event": "Aviso de polvo en suspensión de nivel amarillo",
-      "urgency": "Immediate",
-      "severity": "Moderate",
-      "certainty": "Likely",
-      "effective": "2026-12-25T17:22:35+00:00",
-      "onset": "2026-12-25T17:00:00+00:00",
-      "expires": "2026-12-26T14:59:59+00:00",
-      "senderName": "AEMET. Agencia Estatal de Meteorología",
-      "headline": "Aviso de polvo en suspensión de nivel amarillo. Norte de Tenerife",
-      "description": "Visibilidad: 3000 m.",
-      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-      "level": "amarillo",
-      "phenomenon": null,
-      "probability": {
-        "min": 40,
-        "max": 70,
-        "text": "40%-70%"
-      },
-      "areas": [
-        {
-          "name": "Norte de Tenerife",
-          "zoneCode": "659601",
-          "polygons": [
-            [
-              [
-                28.49,
-                -16.43
-              ],
-              [
-                28.43,
-                -16.39
-              ],
-              [
-                28.39,
-                -16.44
-              ],
-              [
-                28.35,
-                -16.48
-              ],
-              [
-                28.31,
-                -16.5
-              ],
-              [
-                28.28,
-                -16.54
-              ],
-              [
-                28.25,
-                -16.55
-              ],
-              [
-                28.2,
-                -16.64
-              ],
-              [
-                28.21,
-                -16.68
-              ],
-              [
-                28.27,
-                -16.7
-              ],
-              [
-                28.31,
-                -16.79
-              ],
-              [
-                28.27,
-                -16.85
-              ],
-              [
-                28.31,
-                -16.88
-              ],
-              [
-                28.34,
-                -16.92
-              ],
-              [
-                28.36,
-                -16.92
-              ],
-              [
-                28.37,
-                -16.86
-              ],
-              [
-                28.39,
-                -16.83
-              ],
-              [
-                28.38,
-                -16.81
-              ],
-              [
-                28.37,
-                -16.75
-              ],
-              [
-                28.38,
-                -16.7
-              ],
-              [
-                28.4,
-                -16.67
-              ],
-              [
-                28.39,
-                -16.6
-              ],
-              [
-                28.42,
-                -16.55
-              ],
-              [
-                28.42,
-                -16.52
-              ],
-              [
-                28.44,
-                -16.47
-              ],
-              [
-                28.49,
-                -16.43
-              ]
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2.49.0.0.724.0.ES.20261225172235.659602VSVI26151798219355",
-      "sender": "http://www.aemet.es",
-      "sent": "2026-12-25T17:22:35+00:00",
-      "status": "Actual",
-      "messageType": "Update",
-      "language": "es-ES",
-      "event": "Aviso de polvo en suspensión de nivel amarillo",
-      "urgency": "Immediate",
-      "severity": "Moderate",
-      "certainty": "Likely",
-      "effective": "2026-12-25T17:22:35+00:00",
-      "onset": "2026-12-25T17:00:00+00:00",
-      "expires": "2026-12-26T14:59:59+00:00",
-      "senderName": "AEMET. Agencia Estatal de Meteorología",
-      "headline": "Aviso de polvo en suspensión de nivel amarillo. Área metropolitana de Tenerife",
-      "description": "Visibilidad: 3000 m.",
-      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-      "level": "amarillo",
-      "phenomenon": null,
-      "probability": {
-        "min": 40,
-        "max": 70,
-        "text": "40%-70%"
-      },
-      "areas": [
-        {
-          "name": "Área metropolitana de Tenerife",
-          "zoneCode": "659602",
-          "polygons": [
-            [
-              [
-                28.49,
-                -16.43
-              ],
-              [
-                28.52,
-                -16.42
-              ],
-              [
-                28.55,
-                -16.38
-              ],
-              [
-                28.56,
-                -16.33
-              ],
-              [
-                28.58,
-                -16.32
-              ],
-              [
-                28.56,
-                -16.22
-              ],
-              [
-                28.59,
-                -16.16
-              ],
-              [
-                28.55,
-                -16.12
-              ],
-              [
-                28.52,
-                -16.15
-              ],
-              [
-                28.48,
-                -16.23
-              ],
-              [
-                28.45,
-                -16.25
-              ],
-              [
-                28.38,
-                -16.36
-              ],
-              [
-                28.34,
-                -16.36
-              ],
-              [
-                28.34,
-                -16.39
-              ],
-              [
-                28.39,
-                -16.44
-              ],
-              [
-                28.43,
-                -16.39
-              ],
-              [
-                28.49,
-                -16.43
-              ]
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2.49.0.0.724.0.ES.20261225172235.659603VSVI26151798219355",
-      "sender": "http://www.aemet.es",
-      "sent": "2026-12-25T17:22:35+00:00",
-      "status": "Actual",
-      "messageType": "Update",
-      "language": "es-ES",
-      "event": "Aviso de polvo en suspensión de nivel amarillo",
-      "urgency": "Immediate",
-      "severity": "Moderate",
-      "certainty": "Likely",
-      "effective": "2026-12-25T17:22:35+00:00",
-      "onset": "2026-12-25T17:00:00+00:00",
-      "expires": "2026-12-26T14:59:59+00:00",
-      "senderName": "AEMET. Agencia Estatal de Meteorología",
-      "headline": "Aviso de polvo en suspensión de nivel amarillo. Este, sur y oeste de Tenerife",
-      "description": "Visibilidad: 3000 m.",
-      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-      "level": "amarillo",
-      "phenomenon": null,
-      "probability": {
-        "min": 40,
-        "max": 70,
-        "text": "40%-70%"
-      },
-      "areas": [
-        {
-          "name": "Este, sur y oeste de Tenerife",
-          "zoneCode": "659603",
-          "polygons": [
-            [
-              [
-                28.27,
-                -16.85
-              ],
-              [
-                28.31,
-                -16.79
-              ],
-              [
-                28.27,
-                -16.7
-              ],
-              [
-                28.21,
-                -16.68
-              ],
-              [
-                28.2,
-                -16.64
-              ],
-              [
-                28.25,
-                -16.55
-              ],
-              [
-                28.28,
-                -16.54
-              ],
-              [
-                28.31,
-                -16.5
-              ],
-              [
-                28.35,
-                -16.48
-              ],
-              [
-                28.39,
-                -16.44
-              ],
-              [
-                28.34,
-                -16.39
-              ],
-              [
-                28.34,
-                -16.36
-              ],
-              [
-                28.31,
-                -16.36
-              ],
-              [
-                28.2,
-                -16.42
-              ],
-              [
-                28.14,
-                -16.44
-              ],
-              [
-                28.08,
-                -16.49
-              ],
-              [
-                28.03,
-                -16.55
-              ],
-              [
-                28.03,
-                -16.6
-              ],
-              [
-                28.0,
-                -16.64
-              ],
-              [
-                28.0,
-                -16.68
-              ],
-              [
-                28.01,
-                -16.71
-              ],
-              [
-                28.05,
-                -16.71
-              ],
-              [
-                28.05,
-                -16.74
-              ],
-              [
-                28.09,
-                -16.74
-              ],
-              [
-                28.11,
-                -16.77
-              ],
-              [
-                28.21,
-                -16.84
-              ],
-              [
-                28.27,
-                -16.85
-              ]
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2.49.0.0.724.0.ES.20261225174414.692503NINI26111798220654",
-      "sender": "http://www.aemet.es",
-      "sent": "2026-12-25T17:44:14+00:00",
-      "status": "Actual",
-      "messageType": "Alert",
-      "language": "es-ES",
-      "event": "Aviso de nieblas de nivel amarillo",
-      "urgency": "Future",
-      "severity": "Moderate",
-      "certainty": "Likely",
-      "effective": "2026-12-25T18:44:14+01:00",
-      "onset": "2026-12-25T22:00:00+01:00",
-      "expires": "2026-12-26T11:59:59+01:00",
-      "senderName": "AEMET. Agencia Estatal de Meteorología",
-      "headline": "Aviso de nieblas de nivel amarillo. Depresión central de Lleida",
-      "description": "Visibilidad: 200 m.",
-      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-      "level": "amarillo",
-      "phenomenon": null,
-      "probability": {
-        "min": 40,
-        "max": 70,
-        "text": "40%-70%"
-      },
-      "areas": [
-        {
-          "name": "Depresión central de Lleida",
-          "zoneCode": "692503",
-          "polygons": [
-            [
-              [
-                41.96,
-                0.58
-              ],
-              [
-                42.03,
-                0.65
-              ],
-              [
-                42.08,
-                0.68
-              ],
-              [
-                42.06,
-                0.69
-              ],
-              [
-                42.04,
-                0.76
-              ],
-              [
-                42.04,
-                0.89
-              ],
-              [
-                42.02,
-                0.92
-              ],
-              [
-                42.02,
-                1.0
-              ],
-              [
-                42.04,
-                1.07
-              ],
-              [
-                42.06,
-                1.1
-              ],
-              [
-                42.12,
-                1.14
-              ],
-              [
-                42.08,
-                1.16
-              ],
-              [
-                42.09,
-                1.21
-              ],
-              [
-                42.13,
-                1.28
-              ],
-              [
-                42.12,
-                1.33
-              ],
-              [
-                42.08,
-                1.33
-              ],
-              [
-                42.08,
-                1.38
-              ],
-              [
-                42.11,
-                1.39
-              ],
-              [
-                42.11,
-                1.43
-              ],
-              [
-                42.09,
-                1.47
-              ],
-              [
-                42.1,
-                1.53
-              ],
-              [
-                42.13,
-                1.58
-              ],
-              [
-                42.11,
-                1.65
-              ],
-              [
-                42.11,
-                1.69
-              ],
-              [
-                42.11,
-                1.71
-              ],
-              [
-                42.04,
-                1.67
-              ],
-              [
-                42.01,
-                1.66
-              ],
-              [
-                41.98,
-                1.72
-              ],
-              [
-                41.96,
-                1.65
-              ],
-              [
-                41.93,
-                1.64
-              ],
-              [
-                41.89,
-                1.59
-              ],
-              [
-                41.86,
-                1.63
-              ],
-              [
-                41.81,
-                1.59
-              ],
-              [
-                41.79,
-                1.6
-              ],
-              [
-                41.77,
-                1.55
-              ],
-              [
-                41.77,
-                1.47
-              ],
-              [
-                41.8,
-                1.47
-              ],
-              [
-                41.8,
-                1.43
-              ],
-              [
-                41.75,
-                1.4
-              ],
-              [
-                41.7,
-                1.4
-              ],
-              [
-                41.68,
-                1.42
-              ],
-              [
-                41.64,
-                1.45
-              ],
-              [
-                41.63,
-                1.39
-              ],
-              [
-                41.61,
-                1.36
-              ],
-              [
-                41.59,
-                1.41
-              ],
-              [
-                41.58,
-                1.39
-              ],
-              [
-                41.57,
-                1.37
-              ],
-              [
-                41.57,
-                1.27
-              ],
-              [
-                41.57,
-                1.22
-              ],
-              [
-                41.55,
-                1.21
-              ],
-              [
-                41.54,
-                1.17
-              ],
-              [
-                41.49,
-                1.18
-              ],
-              [
-                41.47,
-                1.06
-              ],
-              [
-                41.41,
-                1.03
-              ],
-              [
-                41.39,
-                0.98
-              ],
-              [
-                41.36,
-                0.97
-              ],
-              [
-                41.33,
-                0.82
-              ],
-              [
-                41.33,
-                0.76
-              ],
-              [
-                41.32,
-                0.75
-              ],
-              [
-                41.31,
-                0.67
-              ],
-              [
-                41.29,
-                0.6
-              ],
-              [
-                41.33,
-                0.56
-              ],
-              [
-                41.29,
-                0.53
-              ],
-              [
-                41.29,
-                0.5
-              ],
-              [
-                41.34,
-                0.46
-              ],
-              [
-                41.32,
-                0.44
-              ],
-              [
-                41.28,
-                0.43
-              ],
-              [
-                41.28,
-                0.39
-              ],
-              [
-                41.33,
-                0.35
-              ],
-              [
-                41.35,
-                0.37
-              ],
-              [
-                41.4,
-                0.32
-              ],
-              [
-                41.41,
-                0.34
-              ],
-              [
-                41.45,
-                0.36
-              ],
-              [
-                41.49,
-                0.35
-              ],
-              [
-                41.49,
-                0.4
-              ],
-              [
-                41.54,
-                0.45
-              ],
-              [
-                41.59,
-                0.4
-              ],
-              [
-                41.6,
-                0.35
-              ],
-              [
-                41.64,
-                0.35
-              ],
-              [
-                41.68,
-                0.33
-              ],
-              [
-                41.76,
-                0.41
-              ],
-              [
-                41.77,
-                0.47
-              ],
-              [
-                41.8,
-                0.48
-              ],
-              [
-                41.82,
-                0.54
-              ],
-              [
-                41.85,
-                0.56
-              ],
-              [
-                41.88,
-                0.59
-              ],
-              [
-                41.92,
-                0.6
-              ],
-              [
-                41.96,
-                0.58
-              ]
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2.49.0.0.724.0.ES.20261225101733.673402NINI26111798193853",
-      "sender": "http://www.aemet.es",
-      "sent": "2026-12-25T10:17:33+00:00",
+      "sent": "2026-12-26T17:23:34+00:00",
       "status": "Actual",
       "messageType": "Update",
       "language": "es-ES",
@@ -2972,9 +1037,9 @@
       "urgency": "Future",
       "severity": "Moderate",
       "certainty": "Likely",
-      "effective": "2026-12-25T11:17:33+01:00",
-      "onset": "2026-12-25T22:00:00+01:00",
-      "expires": "2026-12-26T11:59:59+01:00",
+      "effective": "2026-12-26T18:23:34+01:00",
+      "onset": "2026-12-26T22:00:00+01:00",
+      "expires": "2026-12-27T11:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nieblas de nivel amarillo. Meseta de Palencia",
       "description": "Visibilidad: 100 m. Pueden ser engelantes.",
@@ -3435,9 +1500,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261225101733.674701NINI26111798193853",
+      "id": "2.49.0.0.724.0.ES.20261226172334.674701NINI27111798305814",
       "sender": "http://www.aemet.es",
-      "sent": "2026-12-25T10:17:33+00:00",
+      "sent": "2026-12-26T17:23:34+00:00",
       "status": "Actual",
       "messageType": "Update",
       "language": "es-ES",
@@ -3445,9 +1510,9 @@
       "urgency": "Future",
       "severity": "Moderate",
       "certainty": "Likely",
-      "effective": "2026-12-25T11:17:33+01:00",
-      "onset": "2026-12-25T22:00:00+01:00",
-      "expires": "2026-12-26T11:59:59+01:00",
+      "effective": "2026-12-26T18:23:34+01:00",
+      "onset": "2026-12-26T22:00:00+01:00",
+      "expires": "2026-12-27T11:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nieblas de nivel amarillo. Meseta de Valladolid",
       "description": "Visibilidad: 100 m. Pueden ser engelantes.",
@@ -3922,9 +1987,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261225101733.674902NINI26111798193853",
+      "id": "2.49.0.0.724.0.ES.20261226172334.674902NINI27111798305814",
       "sender": "http://www.aemet.es",
-      "sent": "2026-12-25T10:17:33+00:00",
+      "sent": "2026-12-26T17:23:34+00:00",
       "status": "Actual",
       "messageType": "Update",
       "language": "es-ES",
@@ -3932,9 +1997,9 @@
       "urgency": "Future",
       "severity": "Moderate",
       "certainty": "Likely",
-      "effective": "2026-12-25T11:17:33+01:00",
-      "onset": "2026-12-25T22:00:00+01:00",
-      "expires": "2026-12-26T11:59:59+01:00",
+      "effective": "2026-12-26T18:23:34+01:00",
+      "onset": "2026-12-26T22:00:00+01:00",
+      "expires": "2026-12-27T11:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nieblas de nivel amarillo. Meseta de Zamora",
       "description": "Visibilidad: 100 m. Pueden ser engelantes.",
@@ -4392,478 +2457,6 @@
               [
                 42.12,
                 -6.29
-              ]
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2.49.0.0.724.0.ES.20261226102952.645401COCO26101798280992",
-      "sender": "http://www.aemet.es",
-      "sent": "2026-12-26T10:29:52+00:00",
-      "status": "Actual",
-      "messageType": "Update",
-      "language": "es-ES",
-      "event": "Aviso de costeros de nivel amarillo",
-      "urgency": "Immediate",
-      "severity": "Moderate",
-      "certainty": "Observed",
-      "effective": "2026-12-26T11:29:52+01:00",
-      "onset": "2026-12-26T11:29:51+01:00",
-      "expires": "2026-12-26T11:29:52+01:00",
-      "senderName": "AEMET. Agencia Estatal de Meteorología",
-      "headline": "Aviso de costeros de nivel amarillo. Costa - Sierra Tramontana",
-      "description": null,
-      "instruction": null,
-      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-      "level": "amarillo",
-      "phenomenon": null,
-      "probability": null,
-      "areas": [
-        {
-          "name": "Costa - Sierra Tramontana",
-          "zoneCode": "645401C",
-          "polygons": [
-            [
-              [
-                40.2,
-                2.74
-              ],
-              [
-                39.9,
-                2.93
-              ],
-              [
-                39.9,
-                2.92
-              ],
-              [
-                39.89,
-                2.89
-              ],
-              [
-                39.86,
-                2.83
-              ],
-              [
-                39.86,
-                2.78
-              ],
-              [
-                39.7,
-                2.56
-              ],
-              [
-                39.7,
-                2.53
-              ],
-              [
-                39.65,
-                2.46
-              ],
-              [
-                39.64,
-                2.44
-              ],
-              [
-                39.86,
-                2.26
-              ],
-              [
-                39.93,
-                2.2
-              ],
-              [
-                40.12,
-                2.52
-              ],
-              [
-                40.15,
-                2.57
-              ],
-              [
-                40.2,
-                2.74
-              ]
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2.49.0.0.724.0.ES.20261226102952.645402COCO26101798280992",
-      "sender": "http://www.aemet.es",
-      "sent": "2026-12-26T10:29:52+00:00",
-      "status": "Actual",
-      "messageType": "Update",
-      "language": "es-ES",
-      "event": "Aviso de costeros de nivel amarillo",
-      "urgency": "Immediate",
-      "severity": "Moderate",
-      "certainty": "Observed",
-      "effective": "2026-12-26T11:29:52+01:00",
-      "onset": "2026-12-26T11:29:51+01:00",
-      "expires": "2026-12-26T11:29:52+01:00",
-      "senderName": "AEMET. Agencia Estatal de Meteorología",
-      "headline": "Aviso de costeros de nivel amarillo. Costa - Norte y nordeste de Mallorca",
-      "description": null,
-      "instruction": null,
-      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-      "level": "amarillo",
-      "phenomenon": null,
-      "probability": null,
-      "areas": [
-        {
-          "name": "Costa - Norte y nordeste de Mallorca",
-          "zoneCode": "645402C",
-          "polygons": [
-            [
-              [
-                40.2,
-                2.74
-              ],
-              [
-                40.28,
-                3.04
-              ],
-              [
-                40.29,
-                3.12
-              ],
-              [
-                40.29,
-                3.21
-              ],
-              [
-                40.28,
-                3.29
-              ],
-              [
-                40.26,
-                3.37
-              ],
-              [
-                40.22,
-                3.45
-              ],
-              [
-                40.1,
-                3.49
-              ],
-              [
-                39.99,
-                3.53
-              ],
-              [
-                39.68,
-                3.8
-              ],
-              [
-                39.59,
-                3.88
-              ],
-              [
-                39.44,
-                3.78
-              ],
-              [
-                39.63,
-                3.44
-              ],
-              [
-                39.64,
-                3.44
-              ],
-              [
-                39.69,
-                3.46
-              ],
-              [
-                39.72,
-                3.45
-              ],
-              [
-                39.76,
-                3.41
-              ],
-              [
-                39.79,
-                3.35
-              ],
-              [
-                39.76,
-                3.33
-              ],
-              [
-                39.73,
-                3.26
-              ],
-              [
-                39.77,
-                3.15
-              ],
-              [
-                39.82,
-                3.12
-              ],
-              [
-                39.86,
-                3.2
-              ],
-              [
-                39.88,
-                3.17
-              ],
-              [
-                39.86,
-                3.11
-              ],
-              [
-                39.89,
-                3.08
-              ],
-              [
-                39.91,
-                3.09
-              ],
-              [
-                39.94,
-                3.03
-              ],
-              [
-                39.91,
-                2.99
-              ],
-              [
-                39.92,
-                2.95
-              ],
-              [
-                39.9,
-                2.93
-              ],
-              [
-                40.2,
-                2.74
-              ]
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2.49.0.0.724.0.ES.20261226102952.645405COCO26101798280992",
-      "sender": "http://www.aemet.es",
-      "sent": "2026-12-26T10:29:52+00:00",
-      "status": "Actual",
-      "messageType": "Update",
-      "language": "es-ES",
-      "event": "Aviso de costeros de nivel amarillo",
-      "urgency": "Immediate",
-      "severity": "Moderate",
-      "certainty": "Observed",
-      "effective": "2026-12-26T11:29:52+01:00",
-      "onset": "2026-12-26T11:29:51+01:00",
-      "expires": "2026-12-26T11:29:52+01:00",
-      "senderName": "AEMET. Agencia Estatal de Meteorología",
-      "headline": "Aviso de costeros de nivel amarillo. Costa - Levante mallorquín",
-      "description": null,
-      "instruction": null,
-      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-      "level": "amarillo",
-      "phenomenon": null,
-      "probability": null,
-      "areas": [
-        {
-          "name": "Costa - Levante mallorquín",
-          "zoneCode": "645405C",
-          "polygons": [
-            [
-              [
-                39.64,
-                3.41
-              ],
-              [
-                39.63,
-                3.43
-              ],
-              [
-                39.63,
-                3.44
-              ],
-              [
-                39.44,
-                3.78
-              ],
-              [
-                39.2,
-                3.61
-              ],
-              [
-                39.14,
-                3.55
-              ],
-              [
-                39.09,
-                3.48
-              ],
-              [
-                39.03,
-                3.37
-              ],
-              [
-                38.95,
-                3.32
-              ],
-              [
-                38.9,
-                3.27
-              ],
-              [
-                38.86,
-                3.21
-              ],
-              [
-                38.82,
-                3.14
-              ],
-              [
-                38.8,
-                3.07
-              ],
-              [
-                38.79,
-                2.99
-              ],
-              [
-                38.8,
-                2.87
-              ],
-              [
-                38.88,
-                2.9
-              ],
-              [
-                39.29,
-                3.03
-              ],
-              [
-                39.27,
-                3.07
-              ],
-              [
-                39.33,
-                3.15
-              ],
-              [
-                39.36,
-                3.23
-              ],
-              [
-                39.42,
-                3.28
-              ],
-              [
-                39.5,
-                3.3
-              ],
-              [
-                39.56,
-                3.38
-              ],
-              [
-                39.63,
-                3.4
-              ],
-              [
-                39.64,
-                3.41
-              ]
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2.49.0.0.724.0.ES.20261226101522.659302VIRM27061798280122",
-      "sender": "http://www.aemet.es",
-      "sent": "2026-12-26T10:15:22+00:00",
-      "status": "Actual",
-      "messageType": "Update",
-      "language": "es-ES",
-      "event": "Aviso de vientos de nivel amarillo",
-      "urgency": "Future",
-      "severity": "Moderate",
-      "certainty": "Likely",
-      "effective": "2026-12-26T10:15:22+00:00",
-      "onset": "2026-12-26T19:00:00+00:00",
-      "expires": "2026-12-27T05:59:59+00:00",
-      "senderName": "AEMET. Agencia Estatal de Meteorología",
-      "headline": "Aviso de vientos de nivel amarillo. Cumbres de La Palma",
-      "description": "Rachas máximas: 70 km/h. Rachas muy fuertes afectando a la zona de El Paso. No se descarta que alcancen ocasionalmente 90 km/h.",
-      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-      "level": "amarillo",
-      "phenomenon": null,
-      "probability": {
-        "min": 40,
-        "max": 70,
-        "text": "40%-70%"
-      },
-      "areas": [
-        {
-          "name": "Cumbres de La Palma",
-          "zoneCode": "659302",
-          "polygons": [
-            [
-              [
-                28.76,
-                -17.86
-              ],
-              [
-                28.74,
-                -17.83
-              ],
-              [
-                28.7,
-                -17.84
-              ],
-              [
-                28.68,
-                -17.83
-              ],
-              [
-                28.64,
-                -17.82
-              ],
-              [
-                28.61,
-                -17.84
-              ],
-              [
-                28.56,
-                -17.84
-              ],
-              [
-                28.55,
-                -17.87
-              ],
-              [
-                28.59,
-                -17.88
-              ],
-              [
-                28.69,
-                -17.92
-              ],
-              [
-                28.74,
-                -17.9
-              ],
-              [
-                28.76,
-                -17.86
               ]
             ]
           ]
@@ -5933,1443 +3526,6 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261226095003.673402NINI27111798278603",
-      "sender": "http://www.aemet.es",
-      "sent": "2026-12-26T09:50:03+00:00",
-      "status": "Actual",
-      "messageType": "Alert",
-      "language": "es-ES",
-      "event": "Aviso de nieblas de nivel amarillo",
-      "urgency": "Future",
-      "severity": "Moderate",
-      "certainty": "Likely",
-      "effective": "2026-12-26T10:50:03+01:00",
-      "onset": "2026-12-27T00:00:00+01:00",
-      "expires": "2026-12-27T11:59:59+01:00",
-      "senderName": "AEMET. Agencia Estatal de Meteorología",
-      "headline": "Aviso de nieblas de nivel amarillo. Meseta de Palencia",
-      "description": "Visibilidad: 100 m. Pueden ser engelantes.",
-      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-      "level": "amarillo",
-      "phenomenon": null,
-      "probability": {
-        "min": 40,
-        "max": 70,
-        "text": "40%-70%"
-      },
-      "areas": [
-        {
-          "name": "Meseta de Palencia",
-          "zoneCode": "673402",
-          "polygons": [
-            [
-              [
-                42.29,
-                -5.0
-              ],
-              [
-                42.3,
-                -4.95
-              ],
-              [
-                42.35,
-                -4.94
-              ],
-              [
-                42.37,
-                -4.97
-              ],
-              [
-                42.39,
-                -4.9
-              ],
-              [
-                42.44,
-                -4.91
-              ],
-              [
-                42.45,
-                -4.9
-              ],
-              [
-                42.54,
-                -4.89
-              ],
-              [
-                42.55,
-                -4.91
-              ],
-              [
-                42.58,
-                -4.9
-              ],
-              [
-                42.64,
-                -4.9
-              ],
-              [
-                42.63,
-                -4.8
-              ],
-              [
-                42.61,
-                -4.81
-              ],
-              [
-                42.59,
-                -4.77
-              ],
-              [
-                42.64,
-                -4.77
-              ],
-              [
-                42.62,
-                -4.71
-              ],
-              [
-                42.63,
-                -4.64
-              ],
-              [
-                42.67,
-                -4.69
-              ],
-              [
-                42.69,
-                -4.68
-              ],
-              [
-                42.66,
-                -4.63
-              ],
-              [
-                42.66,
-                -4.55
-              ],
-              [
-                42.68,
-                -4.51
-              ],
-              [
-                42.7,
-                -4.54
-              ],
-              [
-                42.77,
-                -4.52
-              ],
-              [
-                42.81,
-                -4.49
-              ],
-              [
-                42.76,
-                -4.42
-              ],
-              [
-                42.79,
-                -4.37
-              ],
-              [
-                42.82,
-                -4.41
-              ],
-              [
-                42.82,
-                -4.33
-              ],
-              [
-                42.86,
-                -4.33
-              ],
-              [
-                42.85,
-                -4.27
-              ],
-              [
-                42.9,
-                -4.23
-              ],
-              [
-                42.86,
-                -4.22
-              ],
-              [
-                42.84,
-                -4.2
-              ],
-              [
-                42.86,
-                -4.14
-              ],
-              [
-                42.84,
-                -4.14
-              ],
-              [
-                42.82,
-                -4.18
-              ],
-              [
-                42.79,
-                -4.15
-              ],
-              [
-                42.79,
-                -4.1
-              ],
-              [
-                42.76,
-                -4.08
-              ],
-              [
-                42.73,
-                -4.11
-              ],
-              [
-                42.75,
-                -4.14
-              ],
-              [
-                42.74,
-                -4.18
-              ],
-              [
-                42.7,
-                -4.22
-              ],
-              [
-                42.67,
-                -4.27
-              ],
-              [
-                42.62,
-                -4.27
-              ],
-              [
-                42.61,
-                -4.29
-              ],
-              [
-                42.54,
-                -4.28
-              ],
-              [
-                42.5,
-                -4.25
-              ],
-              [
-                42.46,
-                -4.25
-              ],
-              [
-                42.46,
-                -4.31
-              ],
-              [
-                42.43,
-                -4.33
-              ],
-              [
-                42.38,
-                -4.32
-              ],
-              [
-                42.36,
-                -4.28
-              ],
-              [
-                42.31,
-                -4.25
-              ],
-              [
-                42.21,
-                -4.21
-              ],
-              [
-                42.18,
-                -4.19
-              ],
-              [
-                42.13,
-                -4.2
-              ],
-              [
-                42.12,
-                -4.11
-              ],
-              [
-                42.1,
-                -4.08
-              ],
-              [
-                42.06,
-                -4.1
-              ],
-              [
-                42.04,
-                -4.08
-              ],
-              [
-                42.05,
-                -4.04
-              ],
-              [
-                42.05,
-                -3.98
-              ],
-              [
-                42.03,
-                -3.97
-              ],
-              [
-                42.0,
-                -4.01
-              ],
-              [
-                41.95,
-                -4.03
-              ],
-              [
-                41.96,
-                -3.99
-              ],
-              [
-                42.0,
-                -3.91
-              ],
-              [
-                41.96,
-                -3.89
-              ],
-              [
-                41.96,
-                -3.94
-              ],
-              [
-                41.93,
-                -3.98
-              ],
-              [
-                41.9,
-                -3.98
-              ],
-              [
-                41.87,
-                -4.03
-              ],
-              [
-                41.87,
-                -4.09
-              ],
-              [
-                41.83,
-                -4.09
-              ],
-              [
-                41.79,
-                -4.04
-              ],
-              [
-                41.77,
-                -4.04
-              ],
-              [
-                41.78,
-                -4.09
-              ],
-              [
-                41.81,
-                -4.12
-              ],
-              [
-                41.8,
-                -4.15
-              ],
-              [
-                41.81,
-                -4.24
-              ],
-              [
-                41.76,
-                -4.32
-              ],
-              [
-                41.79,
-                -4.39
-              ],
-              [
-                41.76,
-                -4.44
-              ],
-              [
-                41.78,
-                -4.49
-              ],
-              [
-                41.82,
-                -4.49
-              ],
-              [
-                41.83,
-                -4.54
-              ],
-              [
-                41.81,
-                -4.56
-              ],
-              [
-                41.86,
-                -4.63
-              ],
-              [
-                41.89,
-                -4.64
-              ],
-              [
-                41.9,
-                -4.67
-              ],
-              [
-                41.86,
-                -4.73
-              ],
-              [
-                41.83,
-                -4.76
-              ],
-              [
-                41.82,
-                -4.79
-              ],
-              [
-                41.9,
-                -4.84
-              ],
-              [
-                41.93,
-                -4.89
-              ],
-              [
-                41.92,
-                -4.91
-              ],
-              [
-                41.93,
-                -4.95
-              ],
-              [
-                41.94,
-                -5.0
-              ],
-              [
-                42.01,
-                -4.96
-              ],
-              [
-                42.02,
-                -4.94
-              ],
-              [
-                42.05,
-                -4.95
-              ],
-              [
-                42.08,
-                -4.92
-              ],
-              [
-                42.14,
-                -4.93
-              ],
-              [
-                42.15,
-                -5.03
-              ],
-              [
-                42.19,
-                -5.01
-              ],
-              [
-                42.22,
-                -5.02
-              ],
-              [
-                42.29,
-                -5.0
-              ]
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2.49.0.0.724.0.ES.20261226095003.674701NINI27111798278603",
-      "sender": "http://www.aemet.es",
-      "sent": "2026-12-26T09:50:03+00:00",
-      "status": "Actual",
-      "messageType": "Alert",
-      "language": "es-ES",
-      "event": "Aviso de nieblas de nivel amarillo",
-      "urgency": "Future",
-      "severity": "Moderate",
-      "certainty": "Likely",
-      "effective": "2026-12-26T10:50:03+01:00",
-      "onset": "2026-12-27T00:00:00+01:00",
-      "expires": "2026-12-27T11:59:59+01:00",
-      "senderName": "AEMET. Agencia Estatal de Meteorología",
-      "headline": "Aviso de nieblas de nivel amarillo. Meseta de Valladolid",
-      "description": "Visibilidad: 100 m. Pueden ser engelantes.",
-      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-      "level": "amarillo",
-      "phenomenon": null,
-      "probability": {
-        "min": 40,
-        "max": 70,
-        "text": "40%-70%"
-      },
-      "areas": [
-        {
-          "name": "Meseta de Valladolid",
-          "zoneCode": "674701",
-          "polygons": [
-            [
-              [
-                42.04,
-                -5.37
-              ],
-              [
-                42.09,
-                -5.39
-              ],
-              [
-                42.13,
-                -5.37
-              ],
-              [
-                42.18,
-                -5.39
-              ],
-              [
-                42.22,
-                -5.39
-              ],
-              [
-                42.23,
-                -5.36
-              ],
-              [
-                42.21,
-                -5.3
-              ],
-              [
-                42.24,
-                -5.25
-              ],
-              [
-                42.26,
-                -5.24
-              ],
-              [
-                42.26,
-                -5.2
-              ],
-              [
-                42.31,
-                -5.09
-              ],
-              [
-                42.28,
-                -5.06
-              ],
-              [
-                42.3,
-                -5.04
-              ],
-              [
-                42.29,
-                -5.0
-              ],
-              [
-                42.22,
-                -5.02
-              ],
-              [
-                42.19,
-                -5.01
-              ],
-              [
-                42.15,
-                -5.03
-              ],
-              [
-                42.14,
-                -4.93
-              ],
-              [
-                42.08,
-                -4.92
-              ],
-              [
-                42.05,
-                -4.95
-              ],
-              [
-                42.02,
-                -4.94
-              ],
-              [
-                42.01,
-                -4.96
-              ],
-              [
-                41.94,
-                -5.0
-              ],
-              [
-                41.93,
-                -4.95
-              ],
-              [
-                41.92,
-                -4.91
-              ],
-              [
-                41.93,
-                -4.89
-              ],
-              [
-                41.9,
-                -4.84
-              ],
-              [
-                41.82,
-                -4.79
-              ],
-              [
-                41.83,
-                -4.76
-              ],
-              [
-                41.86,
-                -4.73
-              ],
-              [
-                41.9,
-                -4.67
-              ],
-              [
-                41.89,
-                -4.64
-              ],
-              [
-                41.86,
-                -4.63
-              ],
-              [
-                41.81,
-                -4.56
-              ],
-              [
-                41.83,
-                -4.54
-              ],
-              [
-                41.82,
-                -4.49
-              ],
-              [
-                41.78,
-                -4.49
-              ],
-              [
-                41.76,
-                -4.44
-              ],
-              [
-                41.79,
-                -4.39
-              ],
-              [
-                41.76,
-                -4.32
-              ],
-              [
-                41.81,
-                -4.24
-              ],
-              [
-                41.8,
-                -4.15
-              ],
-              [
-                41.81,
-                -4.12
-              ],
-              [
-                41.78,
-                -4.09
-              ],
-              [
-                41.77,
-                -4.04
-              ],
-              [
-                41.72,
-                -4.05
-              ],
-              [
-                41.69,
-                -4.02
-              ],
-              [
-                41.62,
-                -4.03
-              ],
-              [
-                41.62,
-                -4.0
-              ],
-              [
-                41.58,
-                -3.98
-              ],
-              [
-                41.52,
-                -4.0
-              ],
-              [
-                41.48,
-                -4.14
-              ],
-              [
-                41.48,
-                -4.16
-              ],
-              [
-                41.46,
-                -4.23
-              ],
-              [
-                41.46,
-                -4.3
-              ],
-              [
-                41.44,
-                -4.37
-              ],
-              [
-                41.44,
-                -4.42
-              ],
-              [
-                41.41,
-                -4.47
-              ],
-              [
-                41.41,
-                -4.51
-              ],
-              [
-                41.36,
-                -4.49
-              ],
-              [
-                41.33,
-                -4.49
-              ],
-              [
-                41.3,
-                -4.56
-              ],
-              [
-                41.23,
-                -4.62
-              ],
-              [
-                41.22,
-                -4.65
-              ],
-              [
-                41.19,
-                -4.64
-              ],
-              [
-                41.19,
-                -4.68
-              ],
-              [
-                41.15,
-                -4.72
-              ],
-              [
-                41.14,
-                -4.8
-              ],
-              [
-                41.1,
-                -4.83
-              ],
-              [
-                41.1,
-                -4.87
-              ],
-              [
-                41.16,
-                -5.01
-              ],
-              [
-                41.14,
-                -5.06
-              ],
-              [
-                41.15,
-                -5.1
-              ],
-              [
-                41.13,
-                -5.12
-              ],
-              [
-                41.17,
-                -5.18
-              ],
-              [
-                41.17,
-                -5.22
-              ],
-              [
-                41.2,
-                -5.25
-              ],
-              [
-                41.18,
-                -5.29
-              ],
-              [
-                41.19,
-                -5.34
-              ],
-              [
-                41.22,
-                -5.3
-              ],
-              [
-                41.29,
-                -5.3
-              ],
-              [
-                41.33,
-                -5.32
-              ],
-              [
-                41.38,
-                -5.33
-              ],
-              [
-                41.41,
-                -5.31
-              ],
-              [
-                41.43,
-                -5.34
-              ],
-              [
-                41.48,
-                -5.33
-              ],
-              [
-                41.5,
-                -5.3
-              ],
-              [
-                41.5,
-                -5.26
-              ],
-              [
-                41.53,
-                -5.23
-              ],
-              [
-                41.57,
-                -5.29
-              ],
-              [
-                41.6,
-                -5.27
-              ],
-              [
-                41.62,
-                -5.33
-              ],
-              [
-                41.68,
-                -5.33
-              ],
-              [
-                41.7,
-                -5.36
-              ],
-              [
-                41.76,
-                -5.39
-              ],
-              [
-                41.81,
-                -5.28
-              ],
-              [
-                41.84,
-                -5.33
-              ],
-              [
-                41.86,
-                -5.31
-              ],
-              [
-                41.89,
-                -5.31
-              ],
-              [
-                41.92,
-                -5.29
-              ],
-              [
-                41.94,
-                -5.33
-              ],
-              [
-                41.98,
-                -5.28
-              ],
-              [
-                42.02,
-                -5.32
-              ],
-              [
-                42.04,
-                -5.37
-              ]
-            ],
-            [
-              [
-                42.1,
-                -5.52
-              ],
-              [
-                42.05,
-                -5.48
-              ],
-              [
-                42.03,
-                -5.42
-              ],
-              [
-                41.97,
-                -5.45
-              ],
-              [
-                41.98,
-                -5.48
-              ],
-              [
-                42.01,
-                -5.47
-              ],
-              [
-                42.06,
-                -5.51
-              ],
-              [
-                42.1,
-                -5.52
-              ]
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2.49.0.0.724.0.ES.20261226095003.674902NINI27111798278603",
-      "sender": "http://www.aemet.es",
-      "sent": "2026-12-26T09:50:03+00:00",
-      "status": "Actual",
-      "messageType": "Alert",
-      "language": "es-ES",
-      "event": "Aviso de nieblas de nivel amarillo",
-      "urgency": "Future",
-      "severity": "Moderate",
-      "certainty": "Likely",
-      "effective": "2026-12-26T10:50:03+01:00",
-      "onset": "2026-12-27T00:00:00+01:00",
-      "expires": "2026-12-27T11:59:59+01:00",
-      "senderName": "AEMET. Agencia Estatal de Meteorología",
-      "headline": "Aviso de nieblas de nivel amarillo. Meseta de Zamora",
-      "description": "Visibilidad: 100 m. Pueden ser engelantes.",
-      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-      "level": "amarillo",
-      "phenomenon": null,
-      "probability": {
-        "min": 40,
-        "max": 70,
-        "text": "40%-70%"
-      },
-      "areas": [
-        {
-          "name": "Meseta de Zamora",
-          "zoneCode": "674902",
-          "polygons": [
-            [
-              [
-                42.12,
-                -6.29
-              ],
-              [
-                42.14,
-                -6.32
-              ],
-              [
-                42.17,
-                -6.33
-              ],
-              [
-                42.18,
-                -6.29
-              ],
-              [
-                42.17,
-                -6.25
-              ],
-              [
-                42.15,
-                -6.21
-              ],
-              [
-                42.16,
-                -6.17
-              ],
-              [
-                42.16,
-                -6.03
-              ],
-              [
-                42.12,
-                -5.95
-              ],
-              [
-                42.14,
-                -5.91
-              ],
-              [
-                42.12,
-                -5.84
-              ],
-              [
-                42.14,
-                -5.75
-              ],
-              [
-                42.12,
-                -5.75
-              ],
-              [
-                42.12,
-                -5.68
-              ],
-              [
-                42.13,
-                -5.64
-              ],
-              [
-                42.09,
-                -5.62
-              ],
-              [
-                42.06,
-                -5.56
-              ],
-              [
-                42.1,
-                -5.54
-              ],
-              [
-                42.1,
-                -5.52
-              ],
-              [
-                42.06,
-                -5.51
-              ],
-              [
-                42.01,
-                -5.47
-              ],
-              [
-                41.98,
-                -5.48
-              ],
-              [
-                41.97,
-                -5.45
-              ],
-              [
-                42.03,
-                -5.42
-              ],
-              [
-                42.04,
-                -5.37
-              ],
-              [
-                42.02,
-                -5.32
-              ],
-              [
-                41.98,
-                -5.28
-              ],
-              [
-                41.94,
-                -5.33
-              ],
-              [
-                41.92,
-                -5.29
-              ],
-              [
-                41.89,
-                -5.31
-              ],
-              [
-                41.86,
-                -5.31
-              ],
-              [
-                41.84,
-                -5.33
-              ],
-              [
-                41.81,
-                -5.28
-              ],
-              [
-                41.76,
-                -5.39
-              ],
-              [
-                41.7,
-                -5.36
-              ],
-              [
-                41.68,
-                -5.33
-              ],
-              [
-                41.62,
-                -5.33
-              ],
-              [
-                41.6,
-                -5.27
-              ],
-              [
-                41.57,
-                -5.29
-              ],
-              [
-                41.53,
-                -5.23
-              ],
-              [
-                41.5,
-                -5.26
-              ],
-              [
-                41.5,
-                -5.3
-              ],
-              [
-                41.48,
-                -5.33
-              ],
-              [
-                41.43,
-                -5.34
-              ],
-              [
-                41.41,
-                -5.31
-              ],
-              [
-                41.38,
-                -5.33
-              ],
-              [
-                41.33,
-                -5.32
-              ],
-              [
-                41.29,
-                -5.3
-              ],
-              [
-                41.22,
-                -5.3
-              ],
-              [
-                41.19,
-                -5.34
-              ],
-              [
-                41.18,
-                -5.29
-              ],
-              [
-                41.13,
-                -5.3
-              ],
-              [
-                41.12,
-                -5.33
-              ],
-              [
-                41.14,
-                -5.36
-              ],
-              [
-                41.15,
-                -5.4
-              ],
-              [
-                41.19,
-                -5.41
-              ],
-              [
-                41.18,
-                -5.5
-              ],
-              [
-                41.21,
-                -5.55
-              ],
-              [
-                41.2,
-                -5.59
-              ],
-              [
-                41.21,
-                -5.63
-              ],
-              [
-                41.25,
-                -5.65
-              ],
-              [
-                41.23,
-                -5.68
-              ],
-              [
-                41.22,
-                -5.76
-              ],
-              [
-                41.22,
-                -5.83
-              ],
-              [
-                41.24,
-                -5.9
-              ],
-              [
-                41.22,
-                -5.92
-              ],
-              [
-                41.18,
-                -5.91
-              ],
-              [
-                41.15,
-                -5.93
-              ],
-              [
-                41.2,
-                -6.01
-              ],
-              [
-                41.21,
-                -6.11
-              ],
-              [
-                41.19,
-                -6.13
-              ],
-              [
-                41.23,
-                -6.22
-              ],
-              [
-                41.26,
-                -6.27
-              ],
-              [
-                41.26,
-                -6.3
-              ],
-              [
-                41.29,
-                -6.37
-              ],
-              [
-                41.28,
-                -6.41
-              ],
-              [
-                41.29,
-                -6.48
-              ],
-              [
-                41.31,
-                -6.44
-              ],
-              [
-                41.35,
-                -6.42
-              ],
-              [
-                41.39,
-                -6.31
-              ],
-              [
-                41.45,
-                -6.3
-              ],
-              [
-                41.48,
-                -6.28
-              ],
-              [
-                41.58,
-                -6.19
-              ],
-              [
-                41.63,
-                -6.25
-              ],
-              [
-                41.66,
-                -6.3
-              ],
-              [
-                41.68,
-                -6.36
-              ],
-              [
-                41.68,
-                -6.45
-              ],
-              [
-                41.66,
-                -6.51
-              ],
-              [
-                41.69,
-                -6.55
-              ],
-              [
-                41.76,
-                -6.55
-              ],
-              [
-                41.88,
-                -6.52
-              ],
-              [
-                41.88,
-                -6.57
-              ],
-              [
-                41.93,
-                -6.54
-              ],
-              [
-                41.95,
-                -6.6
-              ],
-              [
-                41.93,
-                -6.7
-              ],
-              [
-                41.94,
-                -6.75
-              ],
-              [
-                41.98,
-                -6.77
-              ],
-              [
-                42.02,
-                -6.72
-              ],
-              [
-                42.06,
-                -6.78
-              ],
-              [
-                42.11,
-                -6.78
-              ],
-              [
-                42.1,
-                -6.67
-              ],
-              [
-                42.07,
-                -6.58
-              ],
-              [
-                42.09,
-                -6.56
-              ],
-              [
-                42.07,
-                -6.52
-              ],
-              [
-                42.08,
-                -6.38
-              ],
-              [
-                42.1,
-                -6.37
-              ],
-              [
-                42.119999,
-                -6.29
-              ],
-              [
-                42.1,
-                -6.22
-              ],
-              [
-                42.12,
-                -6.21
-              ],
-              [
-                42.12,
-                -6.29
-              ]
-            ]
-          ]
-        }
-      ]
-    },
-    {
       "id": "2.49.0.0.724.0.ES.20261226101427.691703COCO27081798280067",
       "sender": "http://www.aemet.es",
       "sent": "2026-12-26T10:14:27+00:00",
@@ -7548,6 +3704,143 @@
               [
                 41.82,
                 3.08
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.49.0.0.724.0.ES.20261226171747.771202VIRM27231798305467",
+      "sender": "http://www.aemet.es",
+      "sent": "2026-12-26T17:17:47+00:00",
+      "status": "Actual",
+      "messageType": "Alert",
+      "language": "es-ES",
+      "event": "Aviso de vientos de nivel amarillo",
+      "urgency": "Future",
+      "severity": "Moderate",
+      "certainty": "Likely",
+      "effective": "2026-12-26T18:17:47+01:00",
+      "onset": "2026-12-27T06:00:00+01:00",
+      "expires": "2026-12-27T23:59:59+01:00",
+      "senderName": "AEMET. Agencia Estatal de Meteorología",
+      "headline": "Aviso de vientos de nivel amarillo. Litoral norte de Castellón",
+      "description": "Rachas máximas: 70 km/h. Viento del noroeste.",
+      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
+      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
+      "level": "amarillo",
+      "phenomenon": null,
+      "probability": {
+        "min": 40,
+        "max": 70,
+        "text": "40%-70%"
+      },
+      "areas": [
+        {
+          "name": "Litoral norte de Castellón",
+          "zoneCode": "771202",
+          "polygons": [
+            [
+              [
+                40.48,
+                0.09
+              ],
+              [
+                40.5,
+                0.08
+              ],
+              [
+                40.54,
+                0.1
+              ],
+              [
+                40.57,
+                0.08
+              ],
+              [
+                40.59,
+                0.12
+              ],
+              [
+                40.57,
+                0.15
+              ],
+              [
+                40.6,
+                0.19
+              ],
+              [
+                40.61,
+                0.16
+              ],
+              [
+                40.65,
+                0.16
+              ],
+              [
+                40.66,
+                0.27
+              ],
+              [
+                40.63,
+                0.28
+              ],
+              [
+                40.61,
+                0.33
+              ],
+              [
+                40.61,
+                0.39
+              ],
+              [
+                40.58,
+                0.43
+              ],
+              [
+                40.55,
+                0.44
+              ],
+              [
+                40.52,
+                0.52
+              ],
+              [
+                40.48,
+                0.49
+              ],
+              [
+                40.4,
+                0.42
+              ],
+              [
+                40.34,
+                0.39
+              ],
+              [
+                40.27,
+                0.32
+              ],
+              [
+                40.32,
+                0.3
+              ],
+              [
+                40.39,
+                0.19
+              ],
+              [
+                40.42,
+                0.21
+              ],
+              [
+                40.46,
+                0.11
+              ],
+              [
+                40.48,
+                0.09
               ]
             ]
           ]
@@ -9050,9 +5343,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261226101427.622203VIRM27231798280067",
+      "id": "2.49.0.0.724.0.ES.20261226171727.622203VIRM27231798305447",
       "sender": "http://www.aemet.es",
-      "sent": "2026-12-26T10:14:27+00:00",
+      "sent": "2026-12-26T17:17:27+00:00",
       "status": "Actual",
       "messageType": "Update",
       "language": "es-ES",
@@ -9060,8 +5353,8 @@
       "urgency": "Future",
       "severity": "Moderate",
       "certainty": "Likely",
-      "effective": "2026-12-26T11:14:27+01:00",
-      "onset": "2026-12-27T12:00:00+01:00",
+      "effective": "2026-12-26T18:17:27+01:00",
+      "onset": "2026-12-27T10:00:00+01:00",
       "expires": "2026-12-27T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de vientos de nivel amarillo. Sur de Huesca",
@@ -9367,9 +5660,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261226101427.624403VIRM27231798280067",
+      "id": "2.49.0.0.724.0.ES.20261226171727.624403VIRM27231798305447",
       "sender": "http://www.aemet.es",
-      "sent": "2026-12-26T10:14:27+00:00",
+      "sent": "2026-12-26T17:17:27+00:00",
       "status": "Actual",
       "messageType": "Update",
       "language": "es-ES",
@@ -9377,8 +5670,8 @@
       "urgency": "Future",
       "severity": "Moderate",
       "certainty": "Likely",
-      "effective": "2026-12-26T11:14:27+01:00",
-      "onset": "2026-12-27T12:00:00+01:00",
+      "effective": "2026-12-26T18:17:27+01:00",
+      "onset": "2026-12-27T10:00:00+01:00",
       "expires": "2026-12-27T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de vientos de nivel amarillo. Bajo Aragón de Teruel",
@@ -9668,9 +5961,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261226101427.625003VIRM27231798280067",
+      "id": "2.49.0.0.724.0.ES.20261226171727.625003VIRM27231798305447",
       "sender": "http://www.aemet.es",
-      "sent": "2026-12-26T10:14:27+00:00",
+      "sent": "2026-12-26T17:17:27+00:00",
       "status": "Actual",
       "messageType": "Update",
       "language": "es-ES",
@@ -9678,8 +5971,8 @@
       "urgency": "Future",
       "severity": "Moderate",
       "certainty": "Likely",
-      "effective": "2026-12-26T11:14:27+01:00",
-      "onset": "2026-12-27T12:00:00+01:00",
+      "effective": "2026-12-26T18:17:27+01:00",
+      "onset": "2026-12-27T10:00:00+01:00",
       "expires": "2026-12-27T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de vientos de nivel amarillo. Ribera del Ebro de Zaragoza",
@@ -10053,9 +6346,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261226101427.694301VIRM27231798280067",
+      "id": "2.49.0.0.724.0.ES.20261226171727.694301VIRM27231798305447",
       "sender": "http://www.aemet.es",
-      "sent": "2026-12-26T10:14:27+00:00",
+      "sent": "2026-12-26T17:17:27+00:00",
       "status": "Actual",
       "messageType": "Update",
       "language": "es-ES",
@@ -10063,8 +6356,8 @@
       "urgency": "Future",
       "severity": "Moderate",
       "certainty": "Likely",
-      "effective": "2026-12-26T11:14:27+01:00",
-      "onset": "2026-12-27T12:00:00+01:00",
+      "effective": "2026-12-26T18:17:27+01:00",
+      "onset": "2026-12-27T10:00:00+01:00",
       "expires": "2026-12-27T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de vientos de nivel amarillo. Depresión central de Tarragona",
@@ -13141,6 +9434,970 @@
       ]
     },
     {
+      "id": "2.49.0.0.724.0.ES.20261226175924.674701NINI28111798307964",
+      "sender": "http://www.aemet.es",
+      "sent": "2026-12-26T17:59:24+00:00",
+      "status": "Actual",
+      "messageType": "Update",
+      "language": "es-ES",
+      "event": "Aviso de nieblas de nivel amarillo",
+      "urgency": "Future",
+      "severity": "Moderate",
+      "certainty": "Likely",
+      "effective": "2026-12-26T18:59:24+01:00",
+      "onset": "2026-12-28T00:00:00+01:00",
+      "expires": "2026-12-28T11:59:59+01:00",
+      "senderName": "AEMET. Agencia Estatal de Meteorología",
+      "headline": "Aviso de nieblas de nivel amarillo. Meseta de Valladolid",
+      "description": "Visibilidad: 100 m. Pueden ser engelantes.",
+      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
+      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
+      "level": "amarillo",
+      "phenomenon": null,
+      "probability": {
+        "min": 40,
+        "max": 70,
+        "text": "40%-70%"
+      },
+      "areas": [
+        {
+          "name": "Meseta de Valladolid",
+          "zoneCode": "674701",
+          "polygons": [
+            [
+              [
+                42.04,
+                -5.37
+              ],
+              [
+                42.09,
+                -5.39
+              ],
+              [
+                42.13,
+                -5.37
+              ],
+              [
+                42.18,
+                -5.39
+              ],
+              [
+                42.22,
+                -5.39
+              ],
+              [
+                42.23,
+                -5.36
+              ],
+              [
+                42.21,
+                -5.3
+              ],
+              [
+                42.24,
+                -5.25
+              ],
+              [
+                42.26,
+                -5.24
+              ],
+              [
+                42.26,
+                -5.2
+              ],
+              [
+                42.31,
+                -5.09
+              ],
+              [
+                42.28,
+                -5.06
+              ],
+              [
+                42.3,
+                -5.04
+              ],
+              [
+                42.29,
+                -5.0
+              ],
+              [
+                42.22,
+                -5.02
+              ],
+              [
+                42.19,
+                -5.01
+              ],
+              [
+                42.15,
+                -5.03
+              ],
+              [
+                42.14,
+                -4.93
+              ],
+              [
+                42.08,
+                -4.92
+              ],
+              [
+                42.05,
+                -4.95
+              ],
+              [
+                42.02,
+                -4.94
+              ],
+              [
+                42.01,
+                -4.96
+              ],
+              [
+                41.94,
+                -5.0
+              ],
+              [
+                41.93,
+                -4.95
+              ],
+              [
+                41.92,
+                -4.91
+              ],
+              [
+                41.93,
+                -4.89
+              ],
+              [
+                41.9,
+                -4.84
+              ],
+              [
+                41.82,
+                -4.79
+              ],
+              [
+                41.83,
+                -4.76
+              ],
+              [
+                41.86,
+                -4.73
+              ],
+              [
+                41.9,
+                -4.67
+              ],
+              [
+                41.89,
+                -4.64
+              ],
+              [
+                41.86,
+                -4.63
+              ],
+              [
+                41.81,
+                -4.56
+              ],
+              [
+                41.83,
+                -4.54
+              ],
+              [
+                41.82,
+                -4.49
+              ],
+              [
+                41.78,
+                -4.49
+              ],
+              [
+                41.76,
+                -4.44
+              ],
+              [
+                41.79,
+                -4.39
+              ],
+              [
+                41.76,
+                -4.32
+              ],
+              [
+                41.81,
+                -4.24
+              ],
+              [
+                41.8,
+                -4.15
+              ],
+              [
+                41.81,
+                -4.12
+              ],
+              [
+                41.78,
+                -4.09
+              ],
+              [
+                41.77,
+                -4.04
+              ],
+              [
+                41.72,
+                -4.05
+              ],
+              [
+                41.69,
+                -4.02
+              ],
+              [
+                41.62,
+                -4.03
+              ],
+              [
+                41.62,
+                -4.0
+              ],
+              [
+                41.58,
+                -3.98
+              ],
+              [
+                41.52,
+                -4.0
+              ],
+              [
+                41.48,
+                -4.14
+              ],
+              [
+                41.48,
+                -4.16
+              ],
+              [
+                41.46,
+                -4.23
+              ],
+              [
+                41.46,
+                -4.3
+              ],
+              [
+                41.44,
+                -4.37
+              ],
+              [
+                41.44,
+                -4.42
+              ],
+              [
+                41.41,
+                -4.47
+              ],
+              [
+                41.41,
+                -4.51
+              ],
+              [
+                41.36,
+                -4.49
+              ],
+              [
+                41.33,
+                -4.49
+              ],
+              [
+                41.3,
+                -4.56
+              ],
+              [
+                41.23,
+                -4.62
+              ],
+              [
+                41.22,
+                -4.65
+              ],
+              [
+                41.19,
+                -4.64
+              ],
+              [
+                41.19,
+                -4.68
+              ],
+              [
+                41.15,
+                -4.72
+              ],
+              [
+                41.14,
+                -4.8
+              ],
+              [
+                41.1,
+                -4.83
+              ],
+              [
+                41.1,
+                -4.87
+              ],
+              [
+                41.16,
+                -5.01
+              ],
+              [
+                41.14,
+                -5.06
+              ],
+              [
+                41.15,
+                -5.1
+              ],
+              [
+                41.13,
+                -5.12
+              ],
+              [
+                41.17,
+                -5.18
+              ],
+              [
+                41.17,
+                -5.22
+              ],
+              [
+                41.2,
+                -5.25
+              ],
+              [
+                41.18,
+                -5.29
+              ],
+              [
+                41.19,
+                -5.34
+              ],
+              [
+                41.22,
+                -5.3
+              ],
+              [
+                41.29,
+                -5.3
+              ],
+              [
+                41.33,
+                -5.32
+              ],
+              [
+                41.38,
+                -5.33
+              ],
+              [
+                41.41,
+                -5.31
+              ],
+              [
+                41.43,
+                -5.34
+              ],
+              [
+                41.48,
+                -5.33
+              ],
+              [
+                41.5,
+                -5.3
+              ],
+              [
+                41.5,
+                -5.26
+              ],
+              [
+                41.53,
+                -5.23
+              ],
+              [
+                41.57,
+                -5.29
+              ],
+              [
+                41.6,
+                -5.27
+              ],
+              [
+                41.62,
+                -5.33
+              ],
+              [
+                41.68,
+                -5.33
+              ],
+              [
+                41.7,
+                -5.36
+              ],
+              [
+                41.76,
+                -5.39
+              ],
+              [
+                41.81,
+                -5.28
+              ],
+              [
+                41.84,
+                -5.33
+              ],
+              [
+                41.86,
+                -5.31
+              ],
+              [
+                41.89,
+                -5.31
+              ],
+              [
+                41.92,
+                -5.29
+              ],
+              [
+                41.94,
+                -5.33
+              ],
+              [
+                41.98,
+                -5.28
+              ],
+              [
+                42.02,
+                -5.32
+              ],
+              [
+                42.04,
+                -5.37
+              ]
+            ],
+            [
+              [
+                42.1,
+                -5.52
+              ],
+              [
+                42.05,
+                -5.48
+              ],
+              [
+                42.03,
+                -5.42
+              ],
+              [
+                41.97,
+                -5.45
+              ],
+              [
+                41.98,
+                -5.48
+              ],
+              [
+                42.01,
+                -5.47
+              ],
+              [
+                42.06,
+                -5.51
+              ],
+              [
+                42.1,
+                -5.52
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.49.0.0.724.0.ES.20261226175924.674902NINI28111798307964",
+      "sender": "http://www.aemet.es",
+      "sent": "2026-12-26T17:59:24+00:00",
+      "status": "Actual",
+      "messageType": "Update",
+      "language": "es-ES",
+      "event": "Aviso de nieblas de nivel amarillo",
+      "urgency": "Future",
+      "severity": "Moderate",
+      "certainty": "Likely",
+      "effective": "2026-12-26T18:59:24+01:00",
+      "onset": "2026-12-28T00:00:00+01:00",
+      "expires": "2026-12-28T11:59:59+01:00",
+      "senderName": "AEMET. Agencia Estatal de Meteorología",
+      "headline": "Aviso de nieblas de nivel amarillo. Meseta de Zamora",
+      "description": "Visibilidad: 100 m. Pueden ser engelantes.",
+      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
+      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
+      "level": "amarillo",
+      "phenomenon": null,
+      "probability": {
+        "min": 40,
+        "max": 70,
+        "text": "40%-70%"
+      },
+      "areas": [
+        {
+          "name": "Meseta de Zamora",
+          "zoneCode": "674902",
+          "polygons": [
+            [
+              [
+                42.12,
+                -6.29
+              ],
+              [
+                42.14,
+                -6.32
+              ],
+              [
+                42.17,
+                -6.33
+              ],
+              [
+                42.18,
+                -6.29
+              ],
+              [
+                42.17,
+                -6.25
+              ],
+              [
+                42.15,
+                -6.21
+              ],
+              [
+                42.16,
+                -6.17
+              ],
+              [
+                42.16,
+                -6.03
+              ],
+              [
+                42.12,
+                -5.95
+              ],
+              [
+                42.14,
+                -5.91
+              ],
+              [
+                42.12,
+                -5.84
+              ],
+              [
+                42.14,
+                -5.75
+              ],
+              [
+                42.12,
+                -5.75
+              ],
+              [
+                42.12,
+                -5.68
+              ],
+              [
+                42.13,
+                -5.64
+              ],
+              [
+                42.09,
+                -5.62
+              ],
+              [
+                42.06,
+                -5.56
+              ],
+              [
+                42.1,
+                -5.54
+              ],
+              [
+                42.1,
+                -5.52
+              ],
+              [
+                42.06,
+                -5.51
+              ],
+              [
+                42.01,
+                -5.47
+              ],
+              [
+                41.98,
+                -5.48
+              ],
+              [
+                41.97,
+                -5.45
+              ],
+              [
+                42.03,
+                -5.42
+              ],
+              [
+                42.04,
+                -5.37
+              ],
+              [
+                42.02,
+                -5.32
+              ],
+              [
+                41.98,
+                -5.28
+              ],
+              [
+                41.94,
+                -5.33
+              ],
+              [
+                41.92,
+                -5.29
+              ],
+              [
+                41.89,
+                -5.31
+              ],
+              [
+                41.86,
+                -5.31
+              ],
+              [
+                41.84,
+                -5.33
+              ],
+              [
+                41.81,
+                -5.28
+              ],
+              [
+                41.76,
+                -5.39
+              ],
+              [
+                41.7,
+                -5.36
+              ],
+              [
+                41.68,
+                -5.33
+              ],
+              [
+                41.62,
+                -5.33
+              ],
+              [
+                41.6,
+                -5.27
+              ],
+              [
+                41.57,
+                -5.29
+              ],
+              [
+                41.53,
+                -5.23
+              ],
+              [
+                41.5,
+                -5.26
+              ],
+              [
+                41.5,
+                -5.3
+              ],
+              [
+                41.48,
+                -5.33
+              ],
+              [
+                41.43,
+                -5.34
+              ],
+              [
+                41.41,
+                -5.31
+              ],
+              [
+                41.38,
+                -5.33
+              ],
+              [
+                41.33,
+                -5.32
+              ],
+              [
+                41.29,
+                -5.3
+              ],
+              [
+                41.22,
+                -5.3
+              ],
+              [
+                41.19,
+                -5.34
+              ],
+              [
+                41.18,
+                -5.29
+              ],
+              [
+                41.13,
+                -5.3
+              ],
+              [
+                41.12,
+                -5.33
+              ],
+              [
+                41.14,
+                -5.36
+              ],
+              [
+                41.15,
+                -5.4
+              ],
+              [
+                41.19,
+                -5.41
+              ],
+              [
+                41.18,
+                -5.5
+              ],
+              [
+                41.21,
+                -5.55
+              ],
+              [
+                41.2,
+                -5.59
+              ],
+              [
+                41.21,
+                -5.63
+              ],
+              [
+                41.25,
+                -5.65
+              ],
+              [
+                41.23,
+                -5.68
+              ],
+              [
+                41.22,
+                -5.76
+              ],
+              [
+                41.22,
+                -5.83
+              ],
+              [
+                41.24,
+                -5.9
+              ],
+              [
+                41.22,
+                -5.92
+              ],
+              [
+                41.18,
+                -5.91
+              ],
+              [
+                41.15,
+                -5.93
+              ],
+              [
+                41.2,
+                -6.01
+              ],
+              [
+                41.21,
+                -6.11
+              ],
+              [
+                41.19,
+                -6.13
+              ],
+              [
+                41.23,
+                -6.22
+              ],
+              [
+                41.26,
+                -6.27
+              ],
+              [
+                41.26,
+                -6.3
+              ],
+              [
+                41.29,
+                -6.37
+              ],
+              [
+                41.28,
+                -6.41
+              ],
+              [
+                41.29,
+                -6.48
+              ],
+              [
+                41.31,
+                -6.44
+              ],
+              [
+                41.35,
+                -6.42
+              ],
+              [
+                41.39,
+                -6.31
+              ],
+              [
+                41.45,
+                -6.3
+              ],
+              [
+                41.48,
+                -6.28
+              ],
+              [
+                41.58,
+                -6.19
+              ],
+              [
+                41.63,
+                -6.25
+              ],
+              [
+                41.66,
+                -6.3
+              ],
+              [
+                41.68,
+                -6.36
+              ],
+              [
+                41.68,
+                -6.45
+              ],
+              [
+                41.66,
+                -6.51
+              ],
+              [
+                41.69,
+                -6.55
+              ],
+              [
+                41.76,
+                -6.55
+              ],
+              [
+                41.88,
+                -6.52
+              ],
+              [
+                41.88,
+                -6.57
+              ],
+              [
+                41.93,
+                -6.54
+              ],
+              [
+                41.95,
+                -6.6
+              ],
+              [
+                41.93,
+                -6.7
+              ],
+              [
+                41.94,
+                -6.75
+              ],
+              [
+                41.98,
+                -6.77
+              ],
+              [
+                42.02,
+                -6.72
+              ],
+              [
+                42.06,
+                -6.78
+              ],
+              [
+                42.11,
+                -6.78
+              ],
+              [
+                42.1,
+                -6.67
+              ],
+              [
+                42.07,
+                -6.58
+              ],
+              [
+                42.09,
+                -6.56
+              ],
+              [
+                42.07,
+                -6.52
+              ],
+              [
+                42.08,
+                -6.38
+              ],
+              [
+                42.1,
+                -6.37
+              ],
+              [
+                42.119999,
+                -6.29
+              ],
+              [
+                42.1,
+                -6.22
+              ],
+              [
+                42.12,
+                -6.21
+              ],
+              [
+                42.12,
+                -6.29
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
       "id": "2.49.0.0.724.0.ES.20261226102952.622201VIRM28051798280992",
       "sender": "http://www.aemet.es",
       "sent": "2026-12-26T10:29:52+00:00",
@@ -13546,6 +10803,745 @@
       ]
     },
     {
+      "id": "2.49.0.0.724.0.ES.20261226102952.645501VIRM28091798280992",
+      "sender": "http://www.aemet.es",
+      "sent": "2026-12-26T10:29:52+00:00",
+      "status": "Actual",
+      "messageType": "Update",
+      "language": "es-ES",
+      "event": "Aviso de vientos de nivel amarillo",
+      "urgency": "Future",
+      "severity": "Moderate",
+      "certainty": "Likely",
+      "effective": "2026-12-26T11:29:52+01:00",
+      "onset": "2026-12-28T00:00:00+01:00",
+      "expires": "2026-12-28T09:59:59+01:00",
+      "senderName": "AEMET. Agencia Estatal de Meteorología",
+      "headline": "Aviso de vientos de nivel amarillo. Menorca",
+      "description": "Rachas máximas: 70 km/h. Viento del norte y noroeste.",
+      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
+      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
+      "level": "amarillo",
+      "phenomenon": null,
+      "probability": {
+        "min": 40,
+        "max": 70,
+        "text": "40%-70%"
+      },
+      "areas": [
+        {
+          "name": "Menorca",
+          "zoneCode": "645501",
+          "polygons": [
+            [
+              [
+                39.97,
+                3.83
+              ],
+              [
+                40.0,
+                3.83
+              ],
+              [
+                40.02,
+                3.79
+              ],
+              [
+                40.05,
+                3.82
+              ],
+              [
+                40.06,
+                3.88
+              ],
+              [
+                40.05,
+                3.98
+              ],
+              [
+                40.07,
+                4.03
+              ],
+              [
+                40.06,
+                4.17
+              ],
+              [
+                40.03,
+                4.17
+              ],
+              [
+                40.0,
+                4.23
+              ],
+              [
+                40.0,
+                4.25
+              ],
+              [
+                39.93,
+                4.28
+              ],
+              [
+                39.89,
+                4.31
+              ],
+              [
+                39.85,
+                4.31
+              ],
+              [
+                39.81,
+                4.27
+              ],
+              [
+                39.83,
+                4.2
+              ],
+              [
+                39.88,
+                4.1
+              ],
+              [
+                39.92,
+                4.02
+              ],
+              [
+                39.93,
+                3.97
+              ],
+              [
+                39.92,
+                3.86
+              ],
+              [
+                39.93,
+                3.82
+              ],
+              [
+                39.97,
+                3.83
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.49.0.0.724.0.ES.20261226102952.691701VIRM28051798280992",
+      "sender": "http://www.aemet.es",
+      "sent": "2026-12-26T10:29:52+00:00",
+      "status": "Actual",
+      "messageType": "Update",
+      "language": "es-ES",
+      "event": "Aviso de vientos de nivel amarillo",
+      "urgency": "Future",
+      "severity": "Moderate",
+      "certainty": "Likely",
+      "effective": "2026-12-26T11:29:52+01:00",
+      "onset": "2026-12-28T00:00:00+01:00",
+      "expires": "2026-12-28T05:59:59+01:00",
+      "senderName": "AEMET. Agencia Estatal de Meteorología",
+      "headline": "Aviso de vientos de nivel amarillo. Pirineo de Girona",
+      "description": "Rachas máximas: 80 km/h. Viento del noroeste. Se alcanzará el umbral en cotas altas.",
+      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
+      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
+      "level": "amarillo",
+      "phenomenon": null,
+      "probability": {
+        "min": 40,
+        "max": 70,
+        "text": "40%-70%"
+      },
+      "areas": [
+        {
+          "name": "Pirineo de Girona",
+          "zoneCode": "691701",
+          "polygons": [
+            [
+              [
+                42.49,
+                1.73
+              ],
+              [
+                42.49,
+                1.81
+              ],
+              [
+                42.45,
+                1.89
+              ],
+              [
+                42.45,
+                1.94
+              ],
+              [
+                42.38,
+                1.97
+              ],
+              [
+                42.35,
+                2.01
+              ],
+              [
+                42.36,
+                2.09
+              ],
+              [
+                42.38,
+                2.12
+              ],
+              [
+                42.41,
+                2.13
+              ],
+              [
+                42.43,
+                2.17
+              ],
+              [
+                42.42,
+                2.21
+              ],
+              [
+                42.44,
+                2.26
+              ],
+              [
+                42.43,
+                2.31
+              ],
+              [
+                42.4,
+                2.36
+              ],
+              [
+                42.39,
+                2.42
+              ],
+              [
+                42.34,
+                2.48
+              ],
+              [
+                42.33,
+                2.54
+              ],
+              [
+                42.36,
+                2.57
+              ],
+              [
+                42.35,
+                2.61
+              ],
+              [
+                42.34,
+                2.68
+              ],
+              [
+                42.39,
+                2.67
+              ],
+              [
+                42.42,
+                2.72
+              ],
+              [
+                42.42,
+                2.8
+              ],
+              [
+                42.46,
+                2.84
+              ],
+              [
+                42.47,
+                2.87
+              ],
+              [
+                42.46,
+                2.92
+              ],
+              [
+                42.48,
+                2.95
+              ],
+              [
+                42.47,
+                2.98
+              ],
+              [
+                42.45,
+                2.99
+              ],
+              [
+                42.43,
+                2.95
+              ],
+              [
+                42.4,
+                2.92
+              ],
+              [
+                42.38,
+                2.85
+              ],
+              [
+                42.37,
+                2.8
+              ],
+              [
+                42.33,
+                2.73
+              ],
+              [
+                42.28,
+                2.72
+              ],
+              [
+                42.27,
+                2.67
+              ],
+              [
+                42.3,
+                2.66
+              ],
+              [
+                42.29,
+                2.6
+              ],
+              [
+                42.26,
+                2.58
+              ],
+              [
+                42.25,
+                2.6
+              ],
+              [
+                42.22,
+                2.58
+              ],
+              [
+                42.23,
+                2.5
+              ],
+              [
+                42.2,
+                2.48
+              ],
+              [
+                42.2,
+                2.45
+              ],
+              [
+                42.11,
+                2.47
+              ],
+              [
+                42.07,
+                2.47
+              ],
+              [
+                42.07,
+                2.41
+              ],
+              [
+                42.12,
+                2.37
+              ],
+              [
+                42.12,
+                2.32
+              ],
+              [
+                42.14,
+                2.27
+              ],
+              [
+                42.13,
+                2.15
+              ],
+              [
+                42.15,
+                2.01
+              ],
+              [
+                42.19,
+                2.06
+              ],
+              [
+                42.26,
+                2.03
+              ],
+              [
+                42.29,
+                2.07
+              ],
+              [
+                42.31,
+                2.02
+              ],
+              [
+                42.3,
+                1.98
+              ],
+              [
+                42.32,
+                1.9
+              ],
+              [
+                42.31,
+                1.84
+              ],
+              [
+                42.33,
+                1.83
+              ],
+              [
+                42.37,
+                1.85
+              ],
+              [
+                42.37,
+                1.81
+              ],
+              [
+                42.42,
+                1.81
+              ],
+              [
+                42.44,
+                1.73
+              ],
+              [
+                42.49,
+                1.73
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.49.0.0.724.0.ES.20261226102952.692502VIRM28051798280992",
+      "sender": "http://www.aemet.es",
+      "sent": "2026-12-26T10:29:52+00:00",
+      "status": "Actual",
+      "messageType": "Update",
+      "language": "es-ES",
+      "event": "Aviso de vientos de nivel amarillo",
+      "urgency": "Future",
+      "severity": "Moderate",
+      "certainty": "Likely",
+      "effective": "2026-12-26T11:29:52+01:00",
+      "onset": "2026-12-28T00:00:00+01:00",
+      "expires": "2026-12-28T05:59:59+01:00",
+      "senderName": "AEMET. Agencia Estatal de Meteorología",
+      "headline": "Aviso de vientos de nivel amarillo. Pirineo de Lleida",
+      "description": "Rachas máximas: 80 km/h. Viento del noroeste. Se alcanzará el umbral en cotas altas.",
+      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
+      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
+      "level": "amarillo",
+      "phenomenon": null,
+      "probability": {
+        "min": 40,
+        "max": 70,
+        "text": "40%-70%"
+      },
+      "areas": [
+        {
+          "name": "Pirineo de Lleida",
+          "zoneCode": "692502",
+          "polygons": [
+            [
+              [
+                42.08,
+                0.68
+              ],
+              [
+                42.12,
+                0.7
+              ],
+              [
+                42.17,
+                0.7
+              ],
+              [
+                42.25,
+                0.74
+              ],
+              [
+                42.35,
+                0.76
+              ],
+              [
+                42.39,
+                0.75
+              ],
+              [
+                42.44,
+                0.71
+              ],
+              [
+                42.47,
+                0.7
+              ],
+              [
+                42.5,
+                0.73
+              ],
+              [
+                42.53,
+                0.73
+              ],
+              [
+                42.55,
+                0.75
+              ],
+              [
+                42.61,
+                0.77
+              ],
+              [
+                42.62,
+                0.81
+              ],
+              [
+                42.61,
+                0.84
+              ],
+              [
+                42.63,
+                0.89
+              ],
+              [
+                42.59,
+                0.92
+              ],
+              [
+                42.59,
+                0.94
+              ],
+              [
+                42.69,
+                0.98
+              ],
+              [
+                42.73,
+                1.02
+              ],
+              [
+                42.79,
+                1.04
+              ],
+              [
+                42.77,
+                1.11
+              ],
+              [
+                42.73,
+                1.13
+              ],
+              [
+                42.71,
+                1.17
+              ],
+              [
+                42.72,
+                1.22
+              ],
+              [
+                42.72,
+                1.36
+              ],
+              [
+                42.65,
+                1.42
+              ],
+              [
+                42.6,
+                1.44
+              ],
+              [
+                42.56,
+                1.43
+              ],
+              [
+                42.51,
+                1.47
+              ],
+              [
+                42.5,
+                1.44
+              ],
+              [
+                42.44,
+                1.45
+              ],
+              [
+                42.43,
+                1.52
+              ],
+              [
+                42.45,
+                1.56
+              ],
+              [
+                42.47,
+                1.66
+              ],
+              [
+                42.49,
+                1.66
+              ],
+              [
+                42.49,
+                1.73
+              ],
+              [
+                42.44,
+                1.73
+              ],
+              [
+                42.42,
+                1.81
+              ],
+              [
+                42.37,
+                1.81
+              ],
+              [
+                42.37,
+                1.85
+              ],
+              [
+                42.33,
+                1.83
+              ],
+              [
+                42.31,
+                1.84
+              ],
+              [
+                42.28,
+                1.69
+              ],
+              [
+                42.24,
+                1.7
+              ],
+              [
+                42.21,
+                1.68
+              ],
+              [
+                42.19,
+                1.74
+              ],
+              [
+                42.15,
+                1.71
+              ],
+              [
+                42.11,
+                1.71
+              ],
+              [
+                42.11,
+                1.69
+              ],
+              [
+                42.11,
+                1.65
+              ],
+              [
+                42.13,
+                1.58
+              ],
+              [
+                42.1,
+                1.53
+              ],
+              [
+                42.09,
+                1.47
+              ],
+              [
+                42.11,
+                1.43
+              ],
+              [
+                42.11,
+                1.39
+              ],
+              [
+                42.08,
+                1.38
+              ],
+              [
+                42.08,
+                1.33
+              ],
+              [
+                42.12,
+                1.33
+              ],
+              [
+                42.13,
+                1.28
+              ],
+              [
+                42.09,
+                1.21
+              ],
+              [
+                42.08,
+                1.16
+              ],
+              [
+                42.12,
+                1.14
+              ],
+              [
+                42.06,
+                1.1
+              ],
+              [
+                42.04,
+                1.07
+              ],
+              [
+                42.02,
+                1.0
+              ],
+              [
+                42.02,
+                0.92
+              ],
+              [
+                42.04,
+                0.89
+              ],
+              [
+                42.04,
+                0.76
+              ],
+              [
+                42.06,
+                0.69
+              ],
+              [
+                42.08,
+                0.68
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
       "id": "2.49.0.0.724.0.ES.20261226102952.645501COCO28141798280992",
       "sender": "http://www.aemet.es",
       "sent": "2026-12-26T10:29:52+00:00",
@@ -13808,131 +11804,6 @@
               [
                 40.22,
                 3.45
-              ]
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2.49.0.0.724.0.ES.20261226102952.645501VIRM28091798280992",
-      "sender": "http://www.aemet.es",
-      "sent": "2026-12-26T10:29:52+00:00",
-      "status": "Actual",
-      "messageType": "Update",
-      "language": "es-ES",
-      "event": "Aviso de vientos de nivel amarillo",
-      "urgency": "Future",
-      "severity": "Moderate",
-      "certainty": "Likely",
-      "effective": "2026-12-26T11:29:52+01:00",
-      "onset": "2026-12-28T00:00:00+01:00",
-      "expires": "2026-12-28T09:59:59+01:00",
-      "senderName": "AEMET. Agencia Estatal de Meteorología",
-      "headline": "Aviso de vientos de nivel amarillo. Menorca",
-      "description": "Rachas máximas: 70 km/h. Viento del norte y noroeste.",
-      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-      "level": "amarillo",
-      "phenomenon": null,
-      "probability": {
-        "min": 40,
-        "max": 70,
-        "text": "40%-70%"
-      },
-      "areas": [
-        {
-          "name": "Menorca",
-          "zoneCode": "645501",
-          "polygons": [
-            [
-              [
-                39.97,
-                3.83
-              ],
-              [
-                40.0,
-                3.83
-              ],
-              [
-                40.02,
-                3.79
-              ],
-              [
-                40.05,
-                3.82
-              ],
-              [
-                40.06,
-                3.88
-              ],
-              [
-                40.05,
-                3.98
-              ],
-              [
-                40.07,
-                4.03
-              ],
-              [
-                40.06,
-                4.17
-              ],
-              [
-                40.03,
-                4.17
-              ],
-              [
-                40.0,
-                4.23
-              ],
-              [
-                40.0,
-                4.25
-              ],
-              [
-                39.93,
-                4.28
-              ],
-              [
-                39.89,
-                4.31
-              ],
-              [
-                39.85,
-                4.31
-              ],
-              [
-                39.81,
-                4.27
-              ],
-              [
-                39.83,
-                4.2
-              ],
-              [
-                39.88,
-                4.1
-              ],
-              [
-                39.92,
-                4.02
-              ],
-              [
-                39.93,
-                3.97
-              ],
-              [
-                39.92,
-                3.86
-              ],
-              [
-                39.93,
-                3.82
-              ],
-              [
-                39.97,
-                3.83
               ]
             ]
           ]
@@ -14971,9 +12842,194 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261226102952.674701NINI28111798280992",
+      "id": "2.49.0.0.724.0.ES.20261226175924.691703COCO28231798307964",
       "sender": "http://www.aemet.es",
-      "sent": "2026-12-26T10:29:52+00:00",
+      "sent": "2026-12-26T17:59:24+00:00",
+      "status": "Actual",
+      "messageType": "Update",
+      "language": "es-ES",
+      "event": "Aviso de costeros de nivel amarillo",
+      "urgency": "Future",
+      "severity": "Moderate",
+      "certainty": "Likely",
+      "effective": "2026-12-26T18:59:24+01:00",
+      "onset": "2026-12-28T09:00:00+01:00",
+      "expires": "2026-12-28T23:59:59+01:00",
+      "senderName": "AEMET. Agencia Estatal de Meteorología",
+      "headline": "Aviso de costeros de nivel amarillo. Costa - Ampurdán",
+      "description": "Viento del norte y noroeste de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 m.",
+      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
+      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
+      "level": "amarillo",
+      "phenomenon": null,
+      "probability": {
+        "min": 40,
+        "max": 70,
+        "text": "40%-70%"
+      },
+      "areas": [
+        {
+          "name": "Costa - Ampurdán",
+          "zoneCode": "691703C",
+          "polygons": [
+            [
+              [
+                41.82,
+                3.08
+              ],
+              [
+                41.83,
+                3.09
+              ],
+              [
+                41.85,
+                3.15
+              ],
+              [
+                41.89,
+                3.2
+              ],
+              [
+                41.97,
+                3.23
+              ],
+              [
+                42.0,
+                3.2
+              ],
+              [
+                42.05,
+                3.2
+              ],
+              [
+                42.06,
+                3.21
+              ],
+              [
+                42.12,
+                3.17
+              ],
+              [
+                42.13,
+                3.13
+              ],
+              [
+                42.17,
+                3.11
+              ],
+              [
+                42.22,
+                3.12
+              ],
+              [
+                42.26,
+                3.16
+              ],
+              [
+                42.23,
+                3.22
+              ],
+              [
+                42.25,
+                3.28
+              ],
+              [
+                42.28,
+                3.28
+              ],
+              [
+                42.32,
+                3.31
+              ],
+              [
+                42.34,
+                3.27
+              ],
+              [
+                42.34,
+                3.24
+              ],
+              [
+                42.36,
+                3.16
+              ],
+              [
+                42.41,
+                3.16
+              ],
+              [
+                42.44,
+                3.18
+              ],
+              [
+                42.43,
+                3.25
+              ],
+              [
+                42.44,
+                3.71
+              ],
+              [
+                42.41,
+                3.75
+              ],
+              [
+                42.35,
+                3.77
+              ],
+              [
+                42.29,
+                3.77
+              ],
+              [
+                42.22,
+                3.75
+              ],
+              [
+                42.16,
+                3.72
+              ],
+              [
+                42.09,
+                3.67
+              ],
+              [
+                41.94,
+                3.68
+              ],
+              [
+                41.88,
+                3.67
+              ],
+              [
+                41.82,
+                3.64
+              ],
+              [
+                41.72,
+                3.58
+              ],
+              [
+                41.66,
+                3.52
+              ],
+              [
+                41.61,
+                3.46
+              ],
+              [
+                41.82,
+                3.08
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.49.0.0.724.0.ES.20261226175924.674701NINI28231798307964",
+      "sender": "http://www.aemet.es",
+      "sent": "2026-12-26T17:59:24+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -14981,12 +13037,12 @@
       "urgency": "Future",
       "severity": "Moderate",
       "certainty": "Likely",
-      "effective": "2026-12-26T11:29:52+01:00",
-      "onset": "2026-12-28T00:00:00+01:00",
-      "expires": "2026-12-28T11:59:59+01:00",
+      "effective": "2026-12-26T18:59:24+01:00",
+      "onset": "2026-12-28T22:00:00+01:00",
+      "expires": "2026-12-28T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nieblas de nivel amarillo. Meseta de Valladolid",
-      "description": "Visibilidad: 100 m. Pueden ser engelantes.",
+      "description": "Visibilidad: 100 m.",
       "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
       "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
       "level": "amarillo",
@@ -15458,9 +13514,9 @@
       ]
     },
     {
-      "id": "2.49.0.0.724.0.ES.20261226102952.674902NINI28111798280992",
+      "id": "2.49.0.0.724.0.ES.20261226175924.674902NINI28231798307964",
       "sender": "http://www.aemet.es",
-      "sent": "2026-12-26T10:29:52+00:00",
+      "sent": "2026-12-26T17:59:24+00:00",
       "status": "Actual",
       "messageType": "Alert",
       "language": "es-ES",
@@ -15468,12 +13524,12 @@
       "urgency": "Future",
       "severity": "Moderate",
       "certainty": "Likely",
-      "effective": "2026-12-26T11:29:52+01:00",
-      "onset": "2026-12-28T00:00:00+01:00",
-      "expires": "2026-12-28T11:59:59+01:00",
+      "effective": "2026-12-26T18:59:24+01:00",
+      "onset": "2026-12-28T22:00:00+01:00",
+      "expires": "2026-12-28T23:59:59+01:00",
       "senderName": "AEMET. Agencia Estatal de Meteorología",
       "headline": "Aviso de nieblas de nivel amarillo. Meseta de Zamora",
-      "description": "Visibilidad: 100 m. Pueden ser engelantes.",
+      "description": "Visibilidad: 100 m.",
       "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
       "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
       "level": "amarillo",
@@ -15928,805 +13984,6 @@
               [
                 42.12,
                 -6.29
-              ]
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2.49.0.0.724.0.ES.20261226102952.691701VIRM28051798280992",
-      "sender": "http://www.aemet.es",
-      "sent": "2026-12-26T10:29:52+00:00",
-      "status": "Actual",
-      "messageType": "Update",
-      "language": "es-ES",
-      "event": "Aviso de vientos de nivel amarillo",
-      "urgency": "Future",
-      "severity": "Moderate",
-      "certainty": "Likely",
-      "effective": "2026-12-26T11:29:52+01:00",
-      "onset": "2026-12-28T00:00:00+01:00",
-      "expires": "2026-12-28T05:59:59+01:00",
-      "senderName": "AEMET. Agencia Estatal de Meteorología",
-      "headline": "Aviso de vientos de nivel amarillo. Pirineo de Girona",
-      "description": "Rachas máximas: 80 km/h. Viento del noroeste. Se alcanzará el umbral en cotas altas.",
-      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-      "level": "amarillo",
-      "phenomenon": null,
-      "probability": {
-        "min": 40,
-        "max": 70,
-        "text": "40%-70%"
-      },
-      "areas": [
-        {
-          "name": "Pirineo de Girona",
-          "zoneCode": "691701",
-          "polygons": [
-            [
-              [
-                42.49,
-                1.73
-              ],
-              [
-                42.49,
-                1.81
-              ],
-              [
-                42.45,
-                1.89
-              ],
-              [
-                42.45,
-                1.94
-              ],
-              [
-                42.38,
-                1.97
-              ],
-              [
-                42.35,
-                2.01
-              ],
-              [
-                42.36,
-                2.09
-              ],
-              [
-                42.38,
-                2.12
-              ],
-              [
-                42.41,
-                2.13
-              ],
-              [
-                42.43,
-                2.17
-              ],
-              [
-                42.42,
-                2.21
-              ],
-              [
-                42.44,
-                2.26
-              ],
-              [
-                42.43,
-                2.31
-              ],
-              [
-                42.4,
-                2.36
-              ],
-              [
-                42.39,
-                2.42
-              ],
-              [
-                42.34,
-                2.48
-              ],
-              [
-                42.33,
-                2.54
-              ],
-              [
-                42.36,
-                2.57
-              ],
-              [
-                42.35,
-                2.61
-              ],
-              [
-                42.34,
-                2.68
-              ],
-              [
-                42.39,
-                2.67
-              ],
-              [
-                42.42,
-                2.72
-              ],
-              [
-                42.42,
-                2.8
-              ],
-              [
-                42.46,
-                2.84
-              ],
-              [
-                42.47,
-                2.87
-              ],
-              [
-                42.46,
-                2.92
-              ],
-              [
-                42.48,
-                2.95
-              ],
-              [
-                42.47,
-                2.98
-              ],
-              [
-                42.45,
-                2.99
-              ],
-              [
-                42.43,
-                2.95
-              ],
-              [
-                42.4,
-                2.92
-              ],
-              [
-                42.38,
-                2.85
-              ],
-              [
-                42.37,
-                2.8
-              ],
-              [
-                42.33,
-                2.73
-              ],
-              [
-                42.28,
-                2.72
-              ],
-              [
-                42.27,
-                2.67
-              ],
-              [
-                42.3,
-                2.66
-              ],
-              [
-                42.29,
-                2.6
-              ],
-              [
-                42.26,
-                2.58
-              ],
-              [
-                42.25,
-                2.6
-              ],
-              [
-                42.22,
-                2.58
-              ],
-              [
-                42.23,
-                2.5
-              ],
-              [
-                42.2,
-                2.48
-              ],
-              [
-                42.2,
-                2.45
-              ],
-              [
-                42.11,
-                2.47
-              ],
-              [
-                42.07,
-                2.47
-              ],
-              [
-                42.07,
-                2.41
-              ],
-              [
-                42.12,
-                2.37
-              ],
-              [
-                42.12,
-                2.32
-              ],
-              [
-                42.14,
-                2.27
-              ],
-              [
-                42.13,
-                2.15
-              ],
-              [
-                42.15,
-                2.01
-              ],
-              [
-                42.19,
-                2.06
-              ],
-              [
-                42.26,
-                2.03
-              ],
-              [
-                42.29,
-                2.07
-              ],
-              [
-                42.31,
-                2.02
-              ],
-              [
-                42.3,
-                1.98
-              ],
-              [
-                42.32,
-                1.9
-              ],
-              [
-                42.31,
-                1.84
-              ],
-              [
-                42.33,
-                1.83
-              ],
-              [
-                42.37,
-                1.85
-              ],
-              [
-                42.37,
-                1.81
-              ],
-              [
-                42.42,
-                1.81
-              ],
-              [
-                42.44,
-                1.73
-              ],
-              [
-                42.49,
-                1.73
-              ]
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2.49.0.0.724.0.ES.20261226102952.692502VIRM28051798280992",
-      "sender": "http://www.aemet.es",
-      "sent": "2026-12-26T10:29:52+00:00",
-      "status": "Actual",
-      "messageType": "Update",
-      "language": "es-ES",
-      "event": "Aviso de vientos de nivel amarillo",
-      "urgency": "Future",
-      "severity": "Moderate",
-      "certainty": "Likely",
-      "effective": "2026-12-26T11:29:52+01:00",
-      "onset": "2026-12-28T00:00:00+01:00",
-      "expires": "2026-12-28T05:59:59+01:00",
-      "senderName": "AEMET. Agencia Estatal de Meteorología",
-      "headline": "Aviso de vientos de nivel amarillo. Pirineo de Lleida",
-      "description": "Rachas máximas: 80 km/h. Viento del noroeste. Se alcanzará el umbral en cotas altas.",
-      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-      "level": "amarillo",
-      "phenomenon": null,
-      "probability": {
-        "min": 40,
-        "max": 70,
-        "text": "40%-70%"
-      },
-      "areas": [
-        {
-          "name": "Pirineo de Lleida",
-          "zoneCode": "692502",
-          "polygons": [
-            [
-              [
-                42.08,
-                0.68
-              ],
-              [
-                42.12,
-                0.7
-              ],
-              [
-                42.17,
-                0.7
-              ],
-              [
-                42.25,
-                0.74
-              ],
-              [
-                42.35,
-                0.76
-              ],
-              [
-                42.39,
-                0.75
-              ],
-              [
-                42.44,
-                0.71
-              ],
-              [
-                42.47,
-                0.7
-              ],
-              [
-                42.5,
-                0.73
-              ],
-              [
-                42.53,
-                0.73
-              ],
-              [
-                42.55,
-                0.75
-              ],
-              [
-                42.61,
-                0.77
-              ],
-              [
-                42.62,
-                0.81
-              ],
-              [
-                42.61,
-                0.84
-              ],
-              [
-                42.63,
-                0.89
-              ],
-              [
-                42.59,
-                0.92
-              ],
-              [
-                42.59,
-                0.94
-              ],
-              [
-                42.69,
-                0.98
-              ],
-              [
-                42.73,
-                1.02
-              ],
-              [
-                42.79,
-                1.04
-              ],
-              [
-                42.77,
-                1.11
-              ],
-              [
-                42.73,
-                1.13
-              ],
-              [
-                42.71,
-                1.17
-              ],
-              [
-                42.72,
-                1.22
-              ],
-              [
-                42.72,
-                1.36
-              ],
-              [
-                42.65,
-                1.42
-              ],
-              [
-                42.6,
-                1.44
-              ],
-              [
-                42.56,
-                1.43
-              ],
-              [
-                42.51,
-                1.47
-              ],
-              [
-                42.5,
-                1.44
-              ],
-              [
-                42.44,
-                1.45
-              ],
-              [
-                42.43,
-                1.52
-              ],
-              [
-                42.45,
-                1.56
-              ],
-              [
-                42.47,
-                1.66
-              ],
-              [
-                42.49,
-                1.66
-              ],
-              [
-                42.49,
-                1.73
-              ],
-              [
-                42.44,
-                1.73
-              ],
-              [
-                42.42,
-                1.81
-              ],
-              [
-                42.37,
-                1.81
-              ],
-              [
-                42.37,
-                1.85
-              ],
-              [
-                42.33,
-                1.83
-              ],
-              [
-                42.31,
-                1.84
-              ],
-              [
-                42.28,
-                1.69
-              ],
-              [
-                42.24,
-                1.7
-              ],
-              [
-                42.21,
-                1.68
-              ],
-              [
-                42.19,
-                1.74
-              ],
-              [
-                42.15,
-                1.71
-              ],
-              [
-                42.11,
-                1.71
-              ],
-              [
-                42.11,
-                1.69
-              ],
-              [
-                42.11,
-                1.65
-              ],
-              [
-                42.13,
-                1.58
-              ],
-              [
-                42.1,
-                1.53
-              ],
-              [
-                42.09,
-                1.47
-              ],
-              [
-                42.11,
-                1.43
-              ],
-              [
-                42.11,
-                1.39
-              ],
-              [
-                42.08,
-                1.38
-              ],
-              [
-                42.08,
-                1.33
-              ],
-              [
-                42.12,
-                1.33
-              ],
-              [
-                42.13,
-                1.28
-              ],
-              [
-                42.09,
-                1.21
-              ],
-              [
-                42.08,
-                1.16
-              ],
-              [
-                42.12,
-                1.14
-              ],
-              [
-                42.06,
-                1.1
-              ],
-              [
-                42.04,
-                1.07
-              ],
-              [
-                42.02,
-                1.0
-              ],
-              [
-                42.02,
-                0.92
-              ],
-              [
-                42.04,
-                0.89
-              ],
-              [
-                42.04,
-                0.76
-              ],
-              [
-                42.06,
-                0.69
-              ],
-              [
-                42.08,
-                0.68
-              ]
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2.49.0.0.724.0.ES.20261226102952.691703COCO28151798280992",
-      "sender": "http://www.aemet.es",
-      "sent": "2026-12-26T10:29:52+00:00",
-      "status": "Actual",
-      "messageType": "Alert",
-      "language": "es-ES",
-      "event": "Aviso de costeros de nivel amarillo",
-      "urgency": "Future",
-      "severity": "Moderate",
-      "certainty": "Likely",
-      "effective": "2026-12-26T11:29:52+01:00",
-      "onset": "2026-12-28T09:00:00+01:00",
-      "expires": "2026-12-28T15:59:59+01:00",
-      "senderName": "AEMET. Agencia Estatal de Meteorología",
-      "headline": "Aviso de costeros de nivel amarillo. Costa - Ampurdán",
-      "description": "Viento del norte de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 m.",
-      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-      "web": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-      "level": "amarillo",
-      "phenomenon": null,
-      "probability": {
-        "min": 40,
-        "max": 70,
-        "text": "40%-70%"
-      },
-      "areas": [
-        {
-          "name": "Costa - Ampurdán",
-          "zoneCode": "691703C",
-          "polygons": [
-            [
-              [
-                41.82,
-                3.08
-              ],
-              [
-                41.83,
-                3.09
-              ],
-              [
-                41.85,
-                3.15
-              ],
-              [
-                41.89,
-                3.2
-              ],
-              [
-                41.97,
-                3.23
-              ],
-              [
-                42.0,
-                3.2
-              ],
-              [
-                42.05,
-                3.2
-              ],
-              [
-                42.06,
-                3.21
-              ],
-              [
-                42.12,
-                3.17
-              ],
-              [
-                42.13,
-                3.13
-              ],
-              [
-                42.17,
-                3.11
-              ],
-              [
-                42.22,
-                3.12
-              ],
-              [
-                42.26,
-                3.16
-              ],
-              [
-                42.23,
-                3.22
-              ],
-              [
-                42.25,
-                3.28
-              ],
-              [
-                42.28,
-                3.28
-              ],
-              [
-                42.32,
-                3.31
-              ],
-              [
-                42.34,
-                3.27
-              ],
-              [
-                42.34,
-                3.24
-              ],
-              [
-                42.36,
-                3.16
-              ],
-              [
-                42.41,
-                3.16
-              ],
-              [
-                42.44,
-                3.18
-              ],
-              [
-                42.43,
-                3.25
-              ],
-              [
-                42.44,
-                3.71
-              ],
-              [
-                42.41,
-                3.75
-              ],
-              [
-                42.35,
-                3.77
-              ],
-              [
-                42.29,
-                3.77
-              ],
-              [
-                42.22,
-                3.75
-              ],
-              [
-                42.16,
-                3.72
-              ],
-              [
-                42.09,
-                3.67
-              ],
-              [
-                41.94,
-                3.68
-              ],
-              [
-                41.88,
-                3.67
-              ],
-              [
-                41.82,
-                3.64
-              ],
-              [
-                41.72,
-                3.58
-              ],
-              [
-                41.66,
-                3.52
-              ],
-              [
-                41.61,
-                3.46
-              ],
-              [
-                41.82,
-                3.08
               ]
             ]
           ]
